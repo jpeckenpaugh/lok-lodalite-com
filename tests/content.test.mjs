@@ -14,8 +14,8 @@ test("shipped content pack validates cleanly", () => {
   assert.deepEqual(content.errors, []);
   const { sections, registry } = content;
   assert.equal(registry.all("vocations").length, 4);
-  assert.equal(registry.all("areas").length, 19);
-  assert.equal(registry.all("npcs").length, 37);
+  assert.equal(registry.all("areas").length, 25);
+  assert.equal(registry.all("npcs").length, 46);
   assert.ok(registry.get("areas", "silverbrook_farmhouse"));
   assert.equal(registry.get("creatures", "farm_sheep").tactic, undefined);
   assert.equal(registry.get("creatures", "wild_boar").tactic, "charge");
@@ -26,7 +26,7 @@ test("shipped content pack validates cleanly", () => {
   assert.ok(registry.get("areas", "havenreach_inn"));
   assert.ok(registry.get("areas", "havenreach_guild"));
   assert.ok(registry.get("areas", "havenreach_bank"));
-  assert.equal(registry.all("quests").length, 8);
+  assert.equal(registry.all("quests").length, 12);
   assert.ok(registry.get("areas", "havenreach"));
   assert.ok(registry.get("areas", "moonfang_ridge"));
   assert.ok(registry.get("creatures", "alpha_wolf"));
@@ -39,6 +39,17 @@ test("shipped content pack validates cleanly", () => {
   assert.equal(registry.get("creatures", "tidebound_hierophant").tactic, "boss");
   assert.ok(registry.get("shops", "saltwind_market").stock.includes("greater_health_potion"));
   assert.ok(registry.get("shops", "coral_harbor_smith").stock.includes("tideforged_blade"));
+  // Southern machine-workshop pack.
+  for (const id of ["cinderworks", "cinderworks_clinic", "slagfall_quarry", "foundry_yard", "boiler_deeps", "titan_assembly"]) {
+    assert.ok(registry.get("areas", id), `missing southern area ${id}`);
+  }
+  assert.equal(registry.get("areas", "cinderworks").safe, true);
+  assert.equal(registry.get("creatures", "ticker").disposition, "friendly");
+  assert.equal(registry.get("creatures", "iron_regent").tactic, "boss");
+  assert.ok(registry.get("shops", "cinderworks_forge").stock.includes("cindersteel_blade"));
+  assert.ok(registry.get("areas", "boiler_deeps").props.some((pr) => pr.type === "boiler"));
+  assert.ok(registry.get("areas", "titan_assembly").props.some((pr) => pr.type === "crane"));
+  assert.equal(registry.get("quests", "south_regent").rewards.some((r) => r.itemId === "heart_of_the_forge"), true);
 });
 
 test("validator reports file, id and field for duplicate ids", () => {

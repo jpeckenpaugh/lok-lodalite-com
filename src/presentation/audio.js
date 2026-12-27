@@ -213,6 +213,11 @@ export function createAudio() {
       harbor: { noiseFreq: 320, noiseType: "lowpass", noiseVol: 0.018, drone: [110, 165], droneVol: 0.011 },
       causeway: { noiseFreq: 640, noiseType: "bandpass", noiseVol: 0.034, drone: [61.5, 92.5], droneVol: 0.017 },
       abyss: { noiseFreq: 120, noiseType: "lowpass", noiseVol: 0.052, drone: [41, 61.5], droneVol: 0.024 },
+      foundry: { noiseFreq: 300, noiseType: "lowpass", noiseVol: 0.024, drone: [82, 123], droneVol: 0.014 },
+      quarry: { noiseFreq: 760, noiseType: "bandpass", noiseVol: 0.03, drone: [65, 98], droneVol: 0.014 },
+      factory: { noiseFreq: 220, noiseType: "lowpass", noiseVol: 0.04, drone: [61.5, 92.5], droneVol: 0.02 },
+      boiler: { noiseFreq: 340, noiseType: "bandpass", noiseVol: 0.036, drone: [49, 73.5], droneVol: 0.022 },
+      engine: { noiseFreq: 150, noiseType: "lowpass", noiseVol: 0.05, drone: [43.5, 65], droneVol: 0.026 },
     };
     const p = presets[theme] || presets.town;
     const gain = ctx.createGain();

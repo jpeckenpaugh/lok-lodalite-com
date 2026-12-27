@@ -55,5 +55,38 @@
       "greater_mana_potion",
       "arrows"
     ]
+  },
+  {
+    "id": "cinderworks_supply",
+    "name": "Della's Supply Depot",
+    "greeting": "Pressure flasks, field rations, and arrows by the quiver. If you're heading down a shaft, stock up first.",
+    "buyRate": 0.5,
+    "stock": [
+      "health_potion",
+      "mana_potion",
+      "greater_health_potion",
+      "greater_mana_potion",
+      "superior_health_potion",
+      "superior_mana_potion",
+      "arrows"
+    ]
+  },
+  {
+    "id": "cinderworks_forge",
+    "name": "Brann's Artificer Forge",
+    "greeting": "Cindersteel, boiler plate, and a few trinkets that hum when the boilers wake. Let's fit you out.",
+    "buyRate": 0.5,
+    "stock": [
+      "cindersteel_blade",
+      "steamstring_bow",
+      "arc_coil_staff",
+      "forgewarden_maul",
+      "slagplate_vest",
+      "aegis_gear_shield",
+      "ember_loop_charm",
+      "superior_health_potion",
+      "superior_mana_potion",
+      "arrows"
+    ]
   }
 ]

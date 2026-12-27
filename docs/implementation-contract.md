@@ -13,8 +13,8 @@ Coordinator contract for the single-player browser proof of concept in this repo
   - `npm test` → `node --test tests/*.test.mjs`
   - `npm run check` → validate + tests
 - Browser tests (optional, use Playwright-core resolved from a sibling install or env):
-  `tests/browser-smoke.mjs`, `tests/browser-journey.mjs`, `tests/browser-eastern.mjs`
-  (not part of `npm test`).
+  `tests/browser-smoke.mjs`, `tests/browser-journey.mjs`, `tests/browser-eastern.mjs`,
+  `tests/browser-southern.mjs` (not part of `npm test`).
 
 ## Directory & ownership
 
@@ -61,7 +61,8 @@ Validation reports source file, field and ID for every error.
 - **tiles**: `{ id, name, walkable }` — semantic tiles drawn by presentation.
 - **appearances**: `{ id, name, shape, colors: { primary, secondary, accent, detail } }`.
   Shapes (`APPEARANCE_SHAPES`): `humanoid | quadruped | wolf | small | bird | spirit |
-  construct | rat | rabbit | deer | boar | tortoise | crawler | imp | sheep | crab | serpent`.
+  construct | rat | rabbit | deer | boar | tortoise | crawler | imp | sheep | crab | serpent |
+  titan`.
 - **effects**: `{ id, kind, ... }` with reusable kinds:
   - `damage`: `{ min, max, perLevel? }`
   - `heal`: `{ amount, perLevel? }` (self)
@@ -137,18 +138,24 @@ Validation reports source file, field and ID for every error.
   44×32 with eight buildings and six enterable interiors (`havenreach_temple`, `_trade`,
   `_forge`, `_inn`, `_guild`, `_bank`).
   - `theme` must be one of `AREA_THEMES`: `town | farm | meadow | woods | cave | ridge |
-    coast | marsh | harbor | causeway | abyss | interior_wood | interior_temple |
-    interior_forge`. Each theme has a renderer palette/ambient setup and audio ambience.
+    coast | marsh | harbor | causeway | abyss | foundry | quarry | factory | boiler | engine |
+    interior_wood | interior_temple | interior_forge`. Each theme has a renderer
+    palette/ambient setup and audio ambience.
   - Bundled semantic tiles include all base terrain plus `dock` (walkable wooden pier /
-    boardwalk) and `coral` (non-walkable reef decoration), both procedurally drawn.
+    boardwalk), `coral` (non-walkable reef decoration), `iron_plate` and `grate` (walkable
+    industrial floors), `rail` (walkable ore track) and `slag` (non-walkable molten pool),
+    all procedurally drawn. Industrial props include `boiler`, `gear_pile`, `steam_vent` and
+    `crane` in addition to `PROP_TYPES`.
   - Map rows are rectangular; every char must exist in `legend`; legend tiles must resolve.
   - Spawn positions of entities/objects/transitions and target coordinates must be in bounds on
     walkable tiles; spawn zones must be in bounds and contain at least `count` walkable tiles.
   - Safe areas may not contain hostile spawns. Town transitions to unfinished gates are
-    `blocked: true` with `blockedText`, plus guards. The East Gate is open to `saltwind_shore`;
-    the South and West gates remain sealed previews. The eastern coast consists of
-    `saltwind_shore`, `tidewash_marsh`, `coral_harbor`, `sunken_causeway`,
-    `tidebound_hollow` and the walk-in `coral_harbor_shrine`.
+    `blocked: true` with `blockedText`, plus guards. The East Gate is open to `saltwind_shore`
+    and the South Gate is open to `cinderworks`; the West Gate remains a sealed preview. The
+    eastern coast consists of `saltwind_shore`, `tidewash_marsh`, `coral_harbor`,
+    `sunken_causeway`, `tidebound_hollow` and the walk-in `coral_harbor_shrine`. The southern
+    works consist of `cinderworks`, the walk-in `cinderworks_clinic`, `slagfall_quarry`,
+    `foundry_yard`, `boiler_deeps` and `titan_assembly`.
 - **progression**: `{ maxLevel, xpToNext: [thresholds per level], levelUpFullRestore: true,
   backpackSlots, moveIntervalTicks, deathRespawnArea }` (`xpToNext[level-1]` = XP needed to go
   from `level` to `level+1`; length `maxLevel - 1`).
@@ -224,9 +231,9 @@ Validation reports source file, field and ID for every error.
   (Attack Space, Ability 1, Ability 2, Health Potion 3, Mana Potion 4, Interact E, Cycle Target
   Tab), worn equipment, backpack list, quest tracker. Keyboard + mouse clicks for HUD actions.
 - Controls: arrows/WASD move; Space attack; `1` first ability; `2` second ability (level 3);
-  `3` health potion; `4` mana potion; `E` interact/talk/open; `Tab` cycle target; `Esc` close
-  modal/help; click creature to target, click inventory item to use/equip, click equipment to
-  unequip; `Sound: On/Off` toggles procedural audio.
+  `3` health potion (auto-selects carried tier); `4` mana potion (auto-selects carried tier); `E` interact/talk/open;
+  `Tab` cycle target; `Esc` close modal/help; click creature to target, click inventory item
+  to use/equip, click equipment to unequip; `Sound: On/Off` toggles procedural audio.
 - Screens/modals: vocation choice (title/create), NPC dialogue with action buttons, shop
   (buy/sell), defeat overlay with “Wake at Temple”, help/controls, save indicator. No tutorial
   overlay; guard/landmark/signs teach the north road.
@@ -234,7 +241,10 @@ Validation reports source file, field and ID for every error.
   32 px, camera follows player, nearest-neighbor scaling, area themes vary palettes, ambient
   particles and audio beds. Creature health bars, target highlight, floating damage/heal
   numbers, NPC/object labels. Eastern additions include `crab` and `serpent` creature shapes,
-  `dock`/`coral` tiles, the `boat` prop, five coastal palettes and themed ambience.
+  `dock`/`coral` tiles, the `boat` prop, five coastal palettes and themed ambience. Southern
+  additions include the `titan` boss silhouette, `iron_plate`/`grate`/`rail`/`slag` tiles,
+  `boiler`/`gear_pile`/`steam_vent`/`crane` props, five industrial palettes and themed
+  embers/steam ambience.
 - Save: automatic after area change, combat rewards/level-up, loot, trades, quest events, and
   every 5 s during play; also on `beforeunload`. Title offers Continue when a save exists.
 - Build in Havenreach; prefer clarity and reliability over effects. Defer broad device testing.
@@ -250,6 +260,7 @@ Validation reports source file, field and ID for every error.
 | 4 · Northern campaign | Level 8 reachable via play, quest chain, Alpha Wolf boss, reward + eastern hint | full headless route test |
 | 5 · Playability | Browser journeys, tuning, readability, polish | browser smoke + human playtest notes |
 | 6 · Eastern coast | Levels 9–16 reachable via play through Saltwind Shore, Tidewash Marsh, Coral Harbor, Sunken Causeway and Tidebound Hollow; Tidebound Hierophant boss | full eastern campaign test for all vocations + browser eastern check |
+| 7 · Southern works | Levels 17–24 reachable via play through Cinderworks, Slagfall Quarry, Foundry Yard, Boiler Deeps and Titan Assembly; Iron Regent boss | full southern campaign test for all vocations + browser southern check |
 
 ## Dispatch notes
 

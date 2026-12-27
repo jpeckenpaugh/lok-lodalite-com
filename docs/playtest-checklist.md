@@ -64,5 +64,24 @@ Please record what you actually did and anything confusing, unfair, or broken.
     Coral Harbor to Havenreach. Check labels, tile art, lighting/ambience and any overlapping
     names in the new areas.
 
+## Southern works (levels 17–24)
+
+16. Return to Havenreach and take the **South Gate** to Cinderworks. Meet Foreman Hester,
+    check Quartermaster Della's supplies, browse Artificer Brann's cindersteel gear, rest at
+    Mender Ysolde in the Steamclinic, and greet Ticker. Is the hub readable and useful?
+17. Take the south road to Slagfall Quarry: check in with Rigger Otis and clear four scrap
+    hounds. Do the rails, slag pools, camp and hound/crawler telegraphs read clearly?
+18. Follow the east rail to Foundry Yard, clear coil crawlers and cinder wisps, and report to
+    Forge-Mistress Kael. Does the factory floor feel distinct from the quarry and earlier
+    regions?
+19. Descend to Boiler Deeps: drive off steam serpents, break slag golems, and recover two
+    pressure cores from gear sentinels. Are the catwalk fights fair, and are potion hotkeys
+    using your best available tier?
+20. Enter Titan Assembly and defeat the **Iron Regent**. Does the new titan silhouette,
+    furnace core, telegraphs and enrage phase feel boss-worthy without being unfair?
+21. Confirm you reach level 24, receive the Heart of the Forge, and can return to Havenreach.
+    Check labels, tile/prop art, lighting/ambience and overlapping names in the southern
+    areas; note that only the West Gate remains sealed.
+
 Report format: step, what happened, device/browser, smallest proposed fix (if any), and
 whether you'd retest. Screenshots welcome.

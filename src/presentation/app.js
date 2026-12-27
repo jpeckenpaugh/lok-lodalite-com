@@ -7,7 +7,7 @@ import {
   loadGameFromStorage,
   clearSave,
 } from "../persistence/save.js";
-import { getDerivedStats } from "../player/character.js";
+import { getDerivedStats, selectPotionItem } from "../player/character.js";
 import {
   getAreaDef,
   getNpcPlacementAt,
@@ -460,12 +460,16 @@ export function createApp({ registry, document: doc = document, window: win = wi
         if (abilityId) dispatchCommand(state, registry, { type: "ability", abilityId });
         break;
       }
-      case "health_potion":
-        dispatchCommand(state, registry, { type: "use_item", itemId: "health_potion" });
+      case "health_potion": {
+        const itemId = selectPotionItem(state.player, "health") || "health_potion";
+        dispatchCommand(state, registry, { type: "use_item", itemId });
         break;
-      case "mana_potion":
-        dispatchCommand(state, registry, { type: "use_item", itemId: "mana_potion" });
+      }
+      case "mana_potion": {
+        const itemId = selectPotionItem(state.player, "mana") || "mana_potion";
+        dispatchCommand(state, registry, { type: "use_item", itemId });
         break;
+      }
       case "interact":
         dispatchCommand(state, registry, { type: "interact" });
         break;

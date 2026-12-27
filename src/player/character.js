@@ -248,6 +248,26 @@ export function useConsumable(registry, character, itemId) {
   };
 }
 
+const HEALTH_POTION_IDS = ["health_potion", "greater_health_potion", "superior_health_potion"];
+const MANA_POTION_IDS = ["mana_potion", "greater_mana_potion", "superior_mana_potion"];
+
+export function potionIdsFor(kind) {
+  return kind === "mana" ? MANA_POTION_IDS : HEALTH_POTION_IDS;
+}
+
+export function countPotions(character, kind) {
+  return potionIdsFor(kind).reduce((total, itemId) => total + countItem(character, itemId), 0);
+}
+
+/** Lowest-tier potion currently carried (so hotkeys use basic doses before rare ones). */
+export function selectPotionItem(character, kind) {
+  const ids = potionIdsFor(kind);
+  for (const itemId of ids) {
+    if (countItem(character, itemId) > 0) return itemId;
+  }
+  return null;
+}
+
 export function addGold(character, amount) {
   const gain = Math.max(0, Math.floor(amount || 0));
   character.gold += gain;

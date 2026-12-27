@@ -129,7 +129,7 @@
         "y": 15,
         "lines": [
           "HAVENREACH \u2014 MARKET SQUARE. North gate: Silverbrook Farms and the northern road.",
-          "East gate: open to Saltwind Shore and Coral Harbor via the tide road. South and West gates remain sealed.",
+          "East gate: Saltwind Shore and Coral Harbor. South gate: Cinderworks and the machine workshops. West gate remains sealed.",
           "North lane: Temple of the Dawn, Guildhall, Tobin's Trading Post, Bank of Havenreach. South side: The Silver Stag, Hagar's Forge."
         ]
       },
@@ -173,7 +173,8 @@
         "x": 23,
         "y": 29,
         "lines": [
-          "SOUTH GATE \u2014 Barred. The machine workshops beyond are not yet open to travelers."
+          "SOUTH GATE \u2014 Open to Cinderworks and the southern machine workshops.",
+          "Mind the boiler vents. Foreman Hester keeps the works and can point travelers toward honest work."
         ]
       },
       {
@@ -225,13 +226,11 @@
         "id": "south_gate",
         "x": 22,
         "y": 31,
-        "label": "South Gate \u2014 Sealed",
-        "blocked": true,
-        "blockedText": "The South Gate is barred. Beyond it lie the machine workshops \u2014 not yet open in this expedition.",
+        "label": "South Gate \u2014 Cinderworks",
         "target": {
-          "area": "havenreach",
-          "x": 22,
-          "y": 29
+          "area": "cinderworks",
+          "x": 20,
+          "y": 2
         }
       },
       {
@@ -4553,6 +4552,1562 @@
           "area": "coral_harbor",
           "x": 16,
           "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "cinderworks",
+    "name": "Cinderworks",
+    "region": "south",
+    "safe": true,
+    "theme": "foundry",
+    "levelRange": [
+      17,
+      18
+    ],
+    "dangerLabel": "Safe \u2014 workshop town",
+    "ambientText": "Brass chimneys breathe pale steam over cobbles and iron plate. Somewhere below, a great boiler hums like a sleeping bellows.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRRRR",
+      "R...................=..................R",
+      "R.TT.T...........L..=..L.......T.......R",
+      "R............WWWWWWW=x..............T..R",
+      "R...WWWWWWW.xWWWWWWW=...WWWWWW.......T.R",
+      "R...WWWWWWW..WWWWWWW=x..WWWWWW.........R",
+      "R...WWWWWWW..WWWWWWW=...WWWWWW.........R",
+      "R...WWWWWWW..WWWDWWW=...WWWWWW.........R",
+      "R...WWWWWWW.....=...=...WWWWWW.........R",
+      "R......=........=..L=L.xx.=..x.L.......R",
+      "R......=........=...=.....=.....WWWWWW.R",
+      "R......=........=...=.....=.....WWWWWW.R",
+      "R.T....=======LSSSSSSSSSSSSL....WWWWWW.R",
+      "R.............SxSBBSSSSxSBBSx...WWWWWW.R",
+      "R.............SSSSSSSSSSSSSS....WWWWWW.R",
+      "R.............SxSSSSSSSSSSSS=======....R",
+      "R...WWWWWWW...SSSSSSSOOSSSxS..L........R",
+      "R...WWWWWWW...SSSSSSSOOSSSSS...........R",
+      "R...WWWWWWW...SSSSSSSSSSSSSS..x........R",
+      "R...WWWWWWW...SSSSSSSSSSSSSS...........R",
+      "R...WWWWWWW...SSSBBSSSSSSBBS...........R",
+      "R......=......LSSSSSSSSSSSSL..x......T.R",
+      "R.T....==============...............T..R",
+      "R..................L=L.................R",
+      "R...................=..................R",
+      "R.................x.=..........x....x..R",
+      "R...T...............=.............T....R",
+      "RRRRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "G": "grate",
+      "r": "rail",
+      "X": "slag",
+      "~": "water",
+      "s": "sand",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith"
+    },
+    "spawn": {
+      "x": 20,
+      "y": 2
+    },
+    "zones": {
+      "ticker_plaza": {
+        "x": 20,
+        "y": 18,
+        "w": 5,
+        "h": 3
+      }
+    },
+    "spawns": [
+      {
+        "id": "ticker",
+        "zone": "ticker_plaza",
+        "creature": "ticker",
+        "count": 1,
+        "respawnTicks": 900
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "foreman_hester",
+        "x": 12,
+        "y": 11
+      },
+      {
+        "npcId": "quartermaster_della",
+        "x": 25,
+        "y": 9
+      },
+      {
+        "npcId": "artificer_brann",
+        "x": 33,
+        "y": 16
+      },
+      {
+        "npcId": "clerk_fenwick",
+        "x": 22,
+        "y": 14
+      },
+      {
+        "npcId": "stoker_gus",
+        "x": 30,
+        "y": 23
+      }
+    ],
+    "objects": [
+      {
+        "id": "cinderworks_notice",
+        "type": "sign",
+        "name": "Cinderworks Notice Board",
+        "x": 19,
+        "y": 11,
+        "lines": [
+          "CINDERWORKS \u2014 North gate: Havenreach. South gate: Slagfall Quarry and the deep works.",
+          "Foreman Hester keeps the Gearworks Hall on the west side. Della's Supply Depot and Brann's Artificer Forge stock the town. The Steamclinic is open day and night."
+        ]
+      },
+      {
+        "id": "cinderworks_chest",
+        "type": "chest",
+        "name": "Boilerman's Strongbox",
+        "x": 35,
+        "y": 22,
+        "lootTable": "cinderworks_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "boiler_0_30_18",
+        "type": "boiler",
+        "x": 30,
+        "y": 18
+      },
+      {
+        "id": "gear_pile_1_29_9",
+        "type": "gear_pile",
+        "x": 29,
+        "y": 9
+      },
+      {
+        "id": "steam_vent_2_21_5",
+        "type": "steam_vent",
+        "x": 21,
+        "y": 5
+      },
+      {
+        "id": "crane_3_18_25",
+        "type": "crane",
+        "x": 18,
+        "y": 25
+      },
+      {
+        "id": "crate_4_23_9",
+        "type": "crate",
+        "x": 23,
+        "y": 9
+      },
+      {
+        "id": "barrel_5_24_9",
+        "type": "barrel",
+        "x": 24,
+        "y": 9
+      },
+      {
+        "id": "cart_6_28_13",
+        "type": "cart",
+        "x": 28,
+        "y": 13
+      },
+      {
+        "id": "bench_7_15_15",
+        "type": "bench",
+        "x": 15,
+        "y": 15
+      },
+      {
+        "id": "bench_8_26_16",
+        "type": "bench",
+        "x": 26,
+        "y": 16
+      },
+      {
+        "id": "planter_9_15_13",
+        "type": "planter",
+        "x": 15,
+        "y": 13
+      },
+      {
+        "id": "planter_10_23_13",
+        "type": "planter",
+        "x": 23,
+        "y": 13
+      },
+      {
+        "id": "banner_11_12_4",
+        "type": "banner",
+        "x": 12,
+        "y": 4
+      },
+      {
+        "id": "banner_12_21_3",
+        "type": "banner",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "gear_pile_13_30_21",
+        "type": "gear_pile",
+        "x": 30,
+        "y": 21
+      },
+      {
+        "id": "crate_14_36_25",
+        "type": "crate",
+        "x": 36,
+        "y": 25
+      },
+      {
+        "id": "barrel_15_31_25",
+        "type": "barrel",
+        "x": 31,
+        "y": 25
+      }
+    ],
+    "buildings": [
+      {
+        "id": "gearworks_hall",
+        "name": "Gearworks Hall",
+        "style": "guild",
+        "x": 4,
+        "y": 4,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 8
+        },
+        "roof": "#8a5a3a"
+      },
+      {
+        "id": "steamclinic",
+        "name": "Steamclinic",
+        "style": "temple",
+        "x": 13,
+        "y": 3,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 16,
+          "y": 7
+        },
+        "roof": "#a86a4a"
+      },
+      {
+        "id": "supply_depot",
+        "name": "Supply Depot",
+        "style": "trade",
+        "x": 24,
+        "y": 4,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 26,
+          "y": 8
+        },
+        "roof": "#4f6f78"
+      },
+      {
+        "id": "artificer_forge",
+        "name": "Artificer Forge",
+        "style": "forge",
+        "x": 32,
+        "y": 10,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 34,
+          "y": 14
+        },
+        "roof": "#65504a"
+      },
+      {
+        "id": "copper_kettle",
+        "name": "The Copper Kettle",
+        "style": "inn",
+        "x": 4,
+        "y": 16,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 20
+        },
+        "roof": "#8a4a3a"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_town",
+        "x": 20,
+        "y": 0,
+        "label": "North \u2014 Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 22,
+          "y": 29
+        }
+      },
+      {
+        "id": "to_quarry",
+        "x": 20,
+        "y": 27,
+        "label": "South \u2014 Slagfall Quarry",
+        "target": {
+          "area": "slagfall_quarry",
+          "x": 19,
+          "y": 1
+        }
+      },
+      {
+        "id": "door_clinic",
+        "x": 16,
+        "y": 7,
+        "label": "Enter the Steamclinic",
+        "target": {
+          "area": "cinderworks_clinic",
+          "x": 15,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "cinderworks_clinic",
+    "name": "Steamclinic",
+    "region": "south",
+    "safe": true,
+    "theme": "interior_forge",
+    "levelRange": [
+      17,
+      18
+    ],
+    "dangerLabel": "Safe \u2014 clinic interior",
+    "ambientText": "Warm steam curls from copper pipes. Cots line the walls, each one neatly made, and the boiler ticks like a steady heart.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSxxSSxSSSSSxSSSSSSSSSS#",
+      "#SSSSSSSSSSSSxxSxxSSSxSSSSSSS#",
+      "#SSSxSSSSSSSSSSSSSSSSSxSSxSSS#",
+      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
+      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
+      "#SSSxSSSSSSSIIIIIISSSSSSSxSSS#",
+      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
+      "#SSSSSSSSSSSIIIIIISxSSSSSSSSS#",
+      "#SSSxSSSSSSSIIIIIISSSSSSSxSSS#",
+      "#SSSSSSSSSSSIIIIIISSSSxSSSSSS#",
+      "#SSSSSSSxSSSIIIIIISSSSSSSSSSS#",
+      "#SSSSSSSSSSSIIIIIISSSxSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSxxSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "mender_ysolde",
+        "x": 15,
+        "y": 6
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "bed_0_4_5",
+        "type": "bed",
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": "bed_1_4_8",
+        "type": "bed",
+        "x": 4,
+        "y": 8
+      },
+      {
+        "id": "bed_2_4_11",
+        "type": "bed",
+        "x": 4,
+        "y": 11
+      },
+      {
+        "id": "bed_3_25_5",
+        "type": "bed",
+        "x": 25,
+        "y": 5
+      },
+      {
+        "id": "bed_4_25_8",
+        "type": "bed",
+        "x": 25,
+        "y": 8
+      },
+      {
+        "id": "bed_5_25_11",
+        "type": "bed",
+        "x": 25,
+        "y": 11
+      },
+      {
+        "id": "counter_6_13_4",
+        "type": "counter",
+        "x": 13,
+        "y": 4
+      },
+      {
+        "id": "counter_7_14_4",
+        "type": "counter",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "id": "counter_8_16_4",
+        "type": "counter",
+        "x": 16,
+        "y": 4
+      },
+      {
+        "id": "counter_9_17_4",
+        "type": "counter",
+        "x": 17,
+        "y": 4
+      },
+      {
+        "id": "candle_stand_10_12_3",
+        "type": "candle_stand",
+        "x": 12,
+        "y": 3
+      },
+      {
+        "id": "candle_stand_11_18_3",
+        "type": "candle_stand",
+        "x": 18,
+        "y": 3
+      },
+      {
+        "id": "boiler_12_21_4",
+        "type": "boiler",
+        "x": 21,
+        "y": 4
+      },
+      {
+        "id": "steam_vent_13_22_5",
+        "type": "steam_vent",
+        "x": 22,
+        "y": 5
+      },
+      {
+        "id": "shelf_14_8_3",
+        "type": "shelf",
+        "x": 8,
+        "y": 3
+      },
+      {
+        "id": "shelf_15_9_3",
+        "type": "shelf",
+        "x": 9,
+        "y": 3
+      },
+      {
+        "id": "gear_pile_16_21_14",
+        "type": "gear_pile",
+        "x": 21,
+        "y": 14
+      },
+      {
+        "id": "crate_17_22_15",
+        "type": "crate",
+        "x": 22,
+        "y": 15
+      },
+      {
+        "id": "barrel_18_23_15",
+        "type": "barrel",
+        "x": 23,
+        "y": 15
+      },
+      {
+        "id": "plant_19_8_13",
+        "type": "plant",
+        "x": 8,
+        "y": 13
+      },
+      {
+        "id": "plant_20_22_12",
+        "type": "plant",
+        "x": 22,
+        "y": 12
+      },
+      {
+        "id": "bedroll_21_19_10",
+        "type": "bedroll",
+        "x": 19,
+        "y": 10
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_clinic",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Cinderworks",
+        "target": {
+          "area": "cinderworks",
+          "x": 16,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "slagfall_quarry",
+    "name": "Slagfall Quarry",
+    "region": "south",
+    "safe": false,
+    "theme": "quarry",
+    "levelRange": [
+      17,
+      19
+    ],
+    "dangerLabel": "High \u2014 scrap hounds and coil crawlers",
+    "ambientText": "Rusted rails cut through red stone and smoking slag pools. Metal jaws clatter somewhere beyond the cutting pits.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRRR",
+      "R..................=.................R",
+      "R..................=..............R..R",
+      "R..............RR..=..R............R.R",
+      "R..................=.........X.......R",
+      "R........X.........=......XXXXXX.....R",
+      "R....XXXXX.......xL=......XXXXXX.....R",
+      "R....XXXXX.........=......XXXXXX.....R",
+      "R...rXXXXXrrrrrrrr.=..........X......R",
+      "R.....X............=.................R",
+      "R.R................=................RR",
+      "R..................=.................R",
+      "R..................=..............x..R",
+      "R..................=...L.........L...R",
+      "R.R................===================",
+      "R..R..............x=.................R",
+      "R..................=..rrrrrrrrrrrrr..R",
+      "R..................=............x....R",
+      "R..............x..L=..........X.....RR",
+      "R..........X.......=xSSxS..XXXXXX....R",
+      "R.......XXXXXX....x=SxSSx..XXXXXX....R",
+      "R.......XXXXXX.....=SSSSS..XXXXXX....R",
+      "R.......XXXXXX.....=xSSSx....X.......R",
+      "R.........X........=.................R",
+      "R.R..............................R...R",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "G": "grate",
+      "r": "rail",
+      "X": "slag",
+      "~": "water",
+      "s": "sand",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith"
+    },
+    "spawn": {
+      "x": 19,
+      "y": 2
+    },
+    "zones": {
+      "hound_yard": {
+        "x": 2,
+        "y": 3,
+        "w": 10,
+        "h": 8
+      },
+      "crawler_pit": {
+        "x": 25,
+        "y": 3,
+        "w": 11,
+        "h": 8
+      },
+      "hound_gulch": {
+        "x": 3,
+        "y": 16,
+        "w": 11,
+        "h": 8
+      },
+      "crawler_ledge": {
+        "x": 27,
+        "y": 16,
+        "w": 9,
+        "h": 8
+      }
+    },
+    "spawns": [
+      {
+        "id": "quarry_hounds_upper",
+        "zone": "hound_yard",
+        "creature": "scrap_hound",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "quarry_crawlers_pit",
+        "zone": "crawler_pit",
+        "creature": "coil_crawler",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "quarry_hounds_lower",
+        "zone": "hound_gulch",
+        "creature": "scrap_hound",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "quarry_crawlers_ledge",
+        "zone": "crawler_ledge",
+        "creature": "coil_crawler",
+        "count": 3,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "rigger_otis",
+        "x": 22,
+        "y": 21
+      }
+    ],
+    "objects": [
+      {
+        "id": "quarry_sign",
+        "type": "sign",
+        "name": "Slagfall Quarry Marker",
+        "x": 18,
+        "y": 13,
+        "lines": [
+          "SLAGFALL QUARRY \u2014 North: Cinderworks. East rail: Foundry Yard.",
+          "Scrap hounds run the upper and lower tracks. Coil crawlers nest in the cutting pits. Mind the slag pools."
+        ]
+      },
+      {
+        "id": "quarry_chest",
+        "type": "chest",
+        "name": "Rigger's Lockbox",
+        "x": 33,
+        "y": 23,
+        "lootTable": "quarry_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "tent_0_20_19",
+        "type": "tent",
+        "x": 20,
+        "y": 19
+      },
+      {
+        "id": "campfire_1_21_20",
+        "type": "campfire",
+        "x": 21,
+        "y": 20
+      },
+      {
+        "id": "table_2_23_19",
+        "type": "table",
+        "x": 23,
+        "y": 19
+      },
+      {
+        "id": "crate_3_24_20",
+        "type": "crate",
+        "x": 24,
+        "y": 20
+      },
+      {
+        "id": "bench_4_20_22",
+        "type": "bench",
+        "x": 20,
+        "y": 22
+      },
+      {
+        "id": "barrel_5_24_22",
+        "type": "barrel",
+        "x": 24,
+        "y": 22
+      },
+      {
+        "id": "crane_6_18_15",
+        "type": "crane",
+        "x": 18,
+        "y": 15
+      },
+      {
+        "id": "steam_vent_7_17_6",
+        "type": "steam_vent",
+        "x": 17,
+        "y": 6
+      },
+      {
+        "id": "gear_pile_8_34_12",
+        "type": "gear_pile",
+        "x": 34,
+        "y": 12
+      },
+      {
+        "id": "boiler_9_15_18",
+        "type": "boiler",
+        "x": 15,
+        "y": 18
+      },
+      {
+        "id": "cart_10_18_20",
+        "type": "cart",
+        "x": 18,
+        "y": 20
+      },
+      {
+        "id": "log_11_32_17",
+        "type": "log",
+        "x": 32,
+        "y": 17
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_cinderworks",
+        "x": 19,
+        "y": 0,
+        "label": "North \u2014 Cinderworks",
+        "target": {
+          "area": "cinderworks",
+          "x": 20,
+          "y": 26
+        }
+      },
+      {
+        "id": "to_foundry",
+        "x": 37,
+        "y": 14,
+        "label": "East \u2014 Foundry Yard",
+        "target": {
+          "area": "foundry_yard",
+          "x": 1,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "foundry_yard",
+    "name": "Foundry Yard",
+    "region": "south",
+    "safe": false,
+    "theme": "factory",
+    "levelRange": [
+      19,
+      21
+    ],
+    "dangerLabel": "High \u2014 coil crawlers and cinder wisps",
+    "ambientText": "Furnace light stains the smoke orange. Iron walkways ring underfoot while cinder wisps drift from the smelter vents.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "R....................................R",
+      "R.TR................................TR",
+      "R............WWWWWWWWW...T.........T.R",
+      "R..WWWWWWW...WWWWWWWWW...............R",
+      "R..WWWWWWW...WWWWWWWWW.....WWWWWWW...R",
+      "R..WWWWWWW...WWWWWWWWW.....WWWWWWW...R",
+      "R..WWWWWWW...WWWWWWWWW.....WWWWWWW...R",
+      "R..WWWWWWW...WWWWWWWWW.....WWWWWWW...R",
+      "R..WWWWWWW.xIIIII=IIIIIx...WWWWWWW...R",
+      "R..........IxxIxx=IIxIII...WWWWWWW...R",
+      "R..........IIIIII=xIIxII......=......R",
+      "R..........IIIIII=IIIIxI.R....=...x.TR",
+      "R....L.....LIIIII=IIIxLI.....L=......R",
+      "===============================....xTR",
+      "R..................=....x............R",
+      "R...........T.....x=............L....R",
+      "R.................L=.................R",
+      "R.............XXX..=........X.......xR",
+      "R...WWWWWWW...XXX..=.......XXXXXXX...R",
+      "R...WWWWWWW...XXX..=.......XXXXXXX...R",
+      "R.R.WWWWWWW........=.......XXXXXXX...R",
+      "R...WWWWWWW........=.......XXXXXXX...R",
+      "R..LWWWWWWW........=.L..........X....R",
+      "R......=...........=.................R",
+      "R....xx=============.................R",
+      "R.xR........T......=....T..........R.R",
+      "RRRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "G": "grate",
+      "r": "rail",
+      "X": "slag",
+      "~": "water",
+      "s": "sand",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith"
+    },
+    "spawn": {
+      "x": 2,
+      "y": 14
+    },
+    "zones": {
+      "wisp_vents": {
+        "x": 25,
+        "y": 11,
+        "w": 11,
+        "h": 6
+      },
+      "crawler_row": {
+        "x": 20,
+        "y": 17,
+        "w": 7,
+        "h": 9
+      }
+    },
+    "spawns": [
+      {
+        "id": "yard_crawlers",
+        "zone": "crawler_row",
+        "creature": "coil_crawler",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "yard_wisps",
+        "zone": "wisp_vents",
+        "creature": "cinder_wisp",
+        "count": 4,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "forge_mistress_kael",
+        "x": 14,
+        "y": 12
+      }
+    ],
+    "objects": [
+      {
+        "id": "foundry_sign",
+        "type": "sign",
+        "name": "Foundry Yard Board",
+        "x": 2,
+        "y": 13,
+        "lines": [
+          "FOUNDRY YARD \u2014 West: Slagfall Quarry. South stairs: Boiler Deeps. East passage: the Titan Assembly.",
+          "Forge-Mistress Kael directs the yard from the iron apron. Coil crawlers prowl the floor; cinder wisps drift from the smelter vents."
+        ]
+      },
+      {
+        "id": "foundry_chest",
+        "type": "chest",
+        "name": "Smelter Cache",
+        "x": 35,
+        "y": 25,
+        "lootTable": "foundry_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "forge_0_12_10",
+        "type": "forge",
+        "x": 12,
+        "y": 10
+      },
+      {
+        "id": "anvil_1_13_10",
+        "type": "anvil",
+        "x": 13,
+        "y": 10
+      },
+      {
+        "id": "weapon_rack_2_15_10",
+        "type": "weapon_rack",
+        "x": 15,
+        "y": 10
+      },
+      {
+        "id": "table_3_16_10",
+        "type": "table",
+        "x": 16,
+        "y": 10
+      },
+      {
+        "id": "boiler_4_21_11",
+        "type": "boiler",
+        "x": 21,
+        "y": 11
+      },
+      {
+        "id": "gear_pile_5_20_10",
+        "type": "gear_pile",
+        "x": 20,
+        "y": 10
+      },
+      {
+        "id": "crate_6_22_12",
+        "type": "crate",
+        "x": 22,
+        "y": 12
+      },
+      {
+        "id": "barrel_7_21_13",
+        "type": "barrel",
+        "x": 21,
+        "y": 13
+      },
+      {
+        "id": "steam_vent_8_18_11",
+        "type": "steam_vent",
+        "x": 18,
+        "y": 11
+      },
+      {
+        "id": "banner_9_11_9",
+        "type": "banner",
+        "x": 11,
+        "y": 9
+      },
+      {
+        "id": "banner_10_23_9",
+        "type": "banner",
+        "x": 23,
+        "y": 9
+      },
+      {
+        "id": "crane_11_24_15",
+        "type": "crane",
+        "x": 24,
+        "y": 15
+      },
+      {
+        "id": "cart_12_18_16",
+        "type": "cart",
+        "x": 18,
+        "y": 16
+      },
+      {
+        "id": "boiler_13_35_14",
+        "type": "boiler",
+        "x": 35,
+        "y": 14
+      },
+      {
+        "id": "steam_vent_14_34_12",
+        "type": "steam_vent",
+        "x": 34,
+        "y": 12
+      },
+      {
+        "id": "gear_pile_15_2_26",
+        "type": "gear_pile",
+        "x": 2,
+        "y": 26
+      },
+      {
+        "id": "crate_16_5_25",
+        "type": "crate",
+        "x": 5,
+        "y": 25
+      },
+      {
+        "id": "barrel_17_6_25",
+        "type": "barrel",
+        "x": 6,
+        "y": 25
+      },
+      {
+        "id": "steam_vent_18_36_18",
+        "type": "steam_vent",
+        "x": 36,
+        "y": 18
+      }
+    ],
+    "buildings": [
+      {
+        "id": "clocktower",
+        "name": "Old Bell Works",
+        "style": "guild",
+        "x": 3,
+        "y": 4,
+        "w": 7,
+        "h": 6,
+        "door": {
+          "x": 6,
+          "y": 9
+        },
+        "roof": "#6d5a50"
+      },
+      {
+        "id": "foundry_hall",
+        "name": "Foundry Hall",
+        "style": "forge",
+        "x": 13,
+        "y": 3,
+        "w": 9,
+        "h": 6,
+        "door": {
+          "x": 17,
+          "y": 8
+        },
+        "roof": "#7a4a3a"
+      },
+      {
+        "id": "smelter",
+        "name": "The Smelter",
+        "style": "forge",
+        "x": 27,
+        "y": 5,
+        "w": 7,
+        "h": 6,
+        "door": {
+          "x": 30,
+          "y": 10
+        },
+        "roof": "#5f5550"
+      },
+      {
+        "id": "side_workshop",
+        "name": "Side Workshop",
+        "style": "house",
+        "x": 4,
+        "y": 19,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 23
+        },
+        "roof": "#7a5a45"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_quarry",
+        "x": 0,
+        "y": 14,
+        "label": "West \u2014 Slagfall Quarry",
+        "target": {
+          "area": "slagfall_quarry",
+          "x": 36,
+          "y": 14
+        }
+      },
+      {
+        "id": "to_boiler",
+        "x": 19,
+        "y": 27,
+        "label": "South \u2014 Boiler Deeps",
+        "target": {
+          "area": "boiler_deeps",
+          "x": 18,
+          "y": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "boiler_deeps",
+    "name": "Boiler Deeps",
+    "region": "south",
+    "safe": false,
+    "theme": "boiler",
+    "levelRange": [
+      21,
+      23
+    ],
+    "dangerLabel": "High \u2014 steam serpents, slag golems and gear sentinels",
+    "ambientText": "Scalding mist pours off dark coolant. Iron catwalks clang above the boilers, and something heavy shifts beneath the grates.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRR",
+      "R~~~~~~~~~~~~~~~IIIIx~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~IIIII~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~IIIII~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~xIIII~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~LI~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~II~~~~~~~~~~~~~~~R",
+      "R~IIIIIxLIxIIIIIIIIIIIILIIIIIIxIII~R",
+      "R~IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII==",
+      "R~IIIIIIIIIILIIIIIIIIIIIIIxLIIIIII~R",
+      "R~~~II~~~~~~~~~~~GG~~~~~~~~~~II~~~~R",
+      "R~~~II~~~~~~~~~~~GG~~~~~~~~~~II~~~~R",
+      "R~~~II~~~~~~~~~~~GG~~~~~~~~~~II~~~~R",
+      "R~xIIIIIx~~~~xGGGGGGx~~~~~IIIIIIx~~R",
+      "R~IILIIII~~~~GGGGGGGG~~~~~IIIIIII~~R",
+      "R~IIIIIII~~~~GGGGGGGx~~~~~IIIIIII~~R",
+      "R~IIIIIII~~~~GGGGGGGG~~~~~IIIILII~~R",
+      "R~xIIIIII~~~~GGGGGGGG~~~~~xIIIIIx~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "G": "grate",
+      "r": "rail",
+      "X": "slag",
+      "~": "water",
+      "s": "sand",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith"
+    },
+    "spawn": {
+      "x": 18,
+      "y": 2
+    },
+    "zones": {
+      "slag_platform": {
+        "x": 2,
+        "y": 18,
+        "w": 7,
+        "h": 5
+      },
+      "sentinel_platform": {
+        "x": 26,
+        "y": 18,
+        "w": 7,
+        "h": 5
+      },
+      "serpent_grate": {
+        "x": 13,
+        "y": 18,
+        "w": 8,
+        "h": 5
+      }
+    },
+    "spawns": [
+      {
+        "id": "boiler_golems",
+        "zone": "slag_platform",
+        "creature": "slag_golem",
+        "count": 3,
+        "respawnTicks": 420
+      },
+      {
+        "id": "boiler_sentinels",
+        "zone": "sentinel_platform",
+        "creature": "gear_sentinel",
+        "count": 2,
+        "respawnTicks": 420
+      },
+      {
+        "id": "boiler_serpents",
+        "zone": "serpent_grate",
+        "creature": "steam_serpent",
+        "count": 3,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "sentry_halden",
+        "x": 16,
+        "y": 2
+      }
+    ],
+    "objects": [
+      {
+        "id": "boiler_sign",
+        "type": "sign",
+        "name": "Boiler Deeps Warning",
+        "x": 3,
+        "y": 13,
+        "lines": [
+          "BOILER DEEPS \u2014 North: Foundry Yard. East: Titan Assembly.",
+          "Stay on the iron catwalks. Steam serpents strike from the center grate; slag golems hold the west platform and gear sentinels guard the east."
+        ]
+      },
+      {
+        "id": "boiler_chest",
+        "type": "chest",
+        "name": "Pressure Locker",
+        "x": 20,
+        "y": 22,
+        "lootTable": "boiler_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "gear_pile_0_20_1",
+        "type": "gear_pile",
+        "x": 20,
+        "y": 1
+      },
+      {
+        "id": "steam_vent_1_16_4",
+        "type": "steam_vent",
+        "x": 16,
+        "y": 4
+      },
+      {
+        "id": "steam_vent_2_10_12",
+        "type": "steam_vent",
+        "x": 10,
+        "y": 12
+      },
+      {
+        "id": "gear_pile_3_26_14",
+        "type": "gear_pile",
+        "x": 26,
+        "y": 14
+      },
+      {
+        "id": "crane_4_30_12",
+        "type": "crane",
+        "x": 30,
+        "y": 12
+      },
+      {
+        "id": "boiler_5_7_12",
+        "type": "boiler",
+        "x": 7,
+        "y": 12
+      },
+      {
+        "id": "boiler_6_2_18",
+        "type": "boiler",
+        "x": 2,
+        "y": 18
+      },
+      {
+        "id": "gear_pile_7_8_18",
+        "type": "gear_pile",
+        "x": 8,
+        "y": 18
+      },
+      {
+        "id": "steam_vent_8_2_22",
+        "type": "steam_vent",
+        "x": 2,
+        "y": 22
+      },
+      {
+        "id": "gear_pile_9_32_18",
+        "type": "gear_pile",
+        "x": 32,
+        "y": 18
+      },
+      {
+        "id": "steam_vent_10_26_22",
+        "type": "steam_vent",
+        "x": 26,
+        "y": 22
+      },
+      {
+        "id": "crane_11_32_22",
+        "type": "crane",
+        "x": 32,
+        "y": 22
+      },
+      {
+        "id": "steam_vent_12_13_18",
+        "type": "steam_vent",
+        "x": 13,
+        "y": 18
+      },
+      {
+        "id": "gear_pile_13_20_20",
+        "type": "gear_pile",
+        "x": 20,
+        "y": 20
+      },
+      {
+        "id": "steam_vent_14_20_18",
+        "type": "steam_vent",
+        "x": 20,
+        "y": 18
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_foundry",
+        "x": 18,
+        "y": 0,
+        "label": "North \u2014 Foundry Yard",
+        "target": {
+          "area": "foundry_yard",
+          "x": 19,
+          "y": 26
+        }
+      },
+      {
+        "id": "to_titan",
+        "x": 35,
+        "y": 13,
+        "label": "East \u2014 Titan Assembly",
+        "target": {
+          "area": "titan_assembly",
+          "x": 1,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "titan_assembly",
+    "name": "Titan Assembly",
+    "region": "south",
+    "safe": false,
+    "theme": "engine",
+    "levelRange": [
+      23,
+      24
+    ],
+    "dangerLabel": "Extreme \u2014 the Iron Regent",
+    "ambientText": "A vast engine turns slowly in the dark, lit by orange seams. Pistons breathe in unison, and a single furnace heart beats at the center of the floor.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~IIIILIIIIIILIIII~~~~~~~~~R",
+      "R~~~~~~~~~IxIIIIIIIIIIIIxI~~~~~~~~~R",
+      "R~~~~~~~~~IIHIIIIIIIIIIHII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIIIIIIIIIIII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIIIIIIIIIIII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIxIIIIIIIIII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIIGGGGIIIIII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIIGGGGIIIIII~~~~~~~~~R",
+      "RILxIIIIIIILIIIIGGGGIIIILI~~~~~~~~~R",
+      "=IIIIIIIIIIIIIIIGGGGIIIIII~~~~~~~~~R",
+      "RIIIIIIxLIIIIIIIIIIIxIIIII~~~~~~~~~R",
+      "R~~~~~~~~~IIIIIIIIIIIIIIII~~~~~~~~~R",
+      "R~xIIIIII~IIHIIIIIIIIIIHII~~IIIIx~~R",
+      "R~IIIIIIIIIxIIIIIIIIIIIIxIIIIIIII~~R",
+      "R~IIIIIIIIIIIILIIIIIILIIIIIIIIIII~~R",
+      "R~IIIIIIII~~~~~~~~~~~~~~~~IIIIIII~~R",
+      "R~IIIIIII~~~~~~~~~~~~~~~~~~~IIIII~~R",
+      "R~IIIIIIx~~~~~~~~~~~~~~~~~~~xIIII~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "I": "iron_plate",
+      "G": "grate",
+      "r": "rail",
+      "X": "slag",
+      "~": "water",
+      "s": "sand",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith"
+    },
+    "spawn": {
+      "x": 2,
+      "y": 14
+    },
+    "zones": {
+      "regent_engine": {
+        "x": 11,
+        "y": 6,
+        "w": 14,
+        "h": 13
+      }
+    },
+    "spawns": [
+      {
+        "id": "iron_regent",
+        "zone": "regent_engine",
+        "creature": "iron_regent",
+        "count": 1,
+        "unique": true
+      }
+    ],
+    "npcs": [],
+    "objects": [
+      {
+        "id": "assembly_sign",
+        "type": "sign",
+        "name": "Titan Assembly Warning",
+        "x": 5,
+        "y": 14,
+        "lines": [
+          "TITAN ASSEMBLY \u2014 West: Boiler Deeps. The Iron Regent waits at the central engine.",
+          "When the Regent's furnace howls and it vents white heat, keep moving. Side caches lie on the outer platforms."
+        ]
+      },
+      {
+        "id": "assembly_chest",
+        "type": "chest",
+        "name": "Machinist's Cache",
+        "x": 3,
+        "y": 22,
+        "lootTable": "assembly_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "boiler_0_11_6",
+        "type": "boiler",
+        "x": 11,
+        "y": 6
+      },
+      {
+        "id": "gear_pile_1_24_6",
+        "type": "gear_pile",
+        "x": 24,
+        "y": 6
+      },
+      {
+        "id": "steam_vent_2_11_18",
+        "type": "steam_vent",
+        "x": 11,
+        "y": 18
+      },
+      {
+        "id": "crane_3_24_18",
+        "type": "crane",
+        "x": 24,
+        "y": 18
+      },
+      {
+        "id": "banner_4_3_13",
+        "type": "banner",
+        "x": 3,
+        "y": 13
+      },
+      {
+        "id": "banner_5_7_15",
+        "type": "banner",
+        "x": 7,
+        "y": 15
+      },
+      {
+        "id": "boiler_6_2_17",
+        "type": "boiler",
+        "x": 2,
+        "y": 17
+      },
+      {
+        "id": "gear_pile_7_8_22",
+        "type": "gear_pile",
+        "x": 8,
+        "y": 22
+      },
+      {
+        "id": "steam_vent_8_32_17",
+        "type": "steam_vent",
+        "x": 32,
+        "y": 17
+      },
+      {
+        "id": "crane_9_28_22",
+        "type": "crane",
+        "x": 28,
+        "y": 22
+      },
+      {
+        "id": "steam_vent_10_15_10",
+        "type": "steam_vent",
+        "x": 15,
+        "y": 10
+      },
+      {
+        "id": "gear_pile_11_20_15",
+        "type": "gear_pile",
+        "x": 20,
+        "y": 15
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_boiler",
+        "x": 0,
+        "y": 14,
+        "label": "West \u2014 Boiler Deeps",
+        "target": {
+          "area": "boiler_deeps",
+          "x": 34,
+          "y": 13
         }
       }
     ]

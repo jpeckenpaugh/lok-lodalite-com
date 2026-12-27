@@ -1,5 +1,5 @@
 // DOM HUD: status bars, objective tracker, action bar, equipment, backpack, log.
-import { getDerivedStats, countItem, backpackSlots } from "../player/character.js";
+import { getDerivedStats, countItem, countPotions, selectPotionItem, backpackSlots } from "../player/character.js";
 import { getActiveQuests, objectiveProgress, getQuestStatus } from "../player/quests.js";
 import { xpNeededForNext } from "../player/progression.js";
 import { EQUIP_SLOTS } from "../content/schema.js";
@@ -147,8 +147,11 @@ export function createHud({ root, registry, onAction }) {
       }
       return `Speak with ${npc?.name || "the quest giver"} in ${areaName} to take on “${quest.name}”.`;
     }
+    if (state.quests?.south_regent?.status === "turned_in") {
+      return "The northern, eastern and southern roads are at peace. The western fairy woods remain sealed for now.";
+    }
     if (state.quests?.east_hierophant?.status === "turned_in") {
-      return "The eastern coast is at peace. The western fairy woods remain sealed for now.";
+      return "The eastern coast is at peace. The southern roads are open; the western fairy woods remain sealed.";
     }
     if (state.quests?.q4_moonfang_alpha?.status === "turned_in") {
       return "The northern road is safe. The East Gate is open to Saltwind Shore and the eastern coast.";
@@ -208,8 +211,10 @@ export function createHud({ root, registry, onAction }) {
     const p = state.player;
     const stats = getDerivedStats(registry, p);
     const vdef = registry.get("vocations", p.vocation);
-    const hpCount = countItem(p, "health_potion");
-    const mpCount = countItem(p, "mana_potion");
+    const hpCount = countPotions(p, "health");
+    const mpCount = countPotions(p, "mana");
+    const nextHeal = registry.get("items", selectPotionItem(p, "health"))?.consumable?.healHp || 32;
+    const nextRestore = registry.get("items", selectPotionItem(p, "mana"))?.consumable?.restoreMp || 24;
     const target = state.targetId ? findEntity(state, state.targetId) : null;
     const targetName = target && target.alive ? registry.get("creatures", target.defId)?.name : null;
     const abilityButtons = (vdef?.abilities || []).slice(0, 2).map((abilityId, index) => {
@@ -256,7 +261,7 @@ export function createHud({ root, registry, onAction }) {
         action: "health_potion",
         key: "3",
         label: "Health Potion",
-        meta: `x${hpCount} · +32 HP`,
+        meta: `x${hpCount} · +${nextHeal} HP`,
         disabled: state.dead || hpCount <= 0,
         ready: hpCount > 0,
       },
@@ -264,7 +269,7 @@ export function createHud({ root, registry, onAction }) {
         action: "mana_potion",
         key: "4",
         label: "Mana Potion",
-        meta: `x${mpCount} · +24 MP`,
+        meta: `x${mpCount} · +${nextRestore} MP`,
         disabled: state.dead || mpCount <= 0,
         ready: mpCount > 0,
       },

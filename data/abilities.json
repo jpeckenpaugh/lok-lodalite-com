@@ -395,5 +395,200 @@
     "effects": [
       "hierophant_wave_damage"
     ]
+  },
+  {
+    "id": "scrap_hound_bite",
+    "name": "Scrap Bite",
+    "description": "A scrap hound clamps down with jagged iron jaws.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "scrap_hound_bite_damage"
+    ]
+  },
+  {
+    "id": "scrap_hound_lunge",
+    "name": "Rust Lunge",
+    "description": "The hound springs forward in a shower of sparks.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3600,
+    "windupMs": 500,
+    "manaCost": 0,
+    "effects": [
+      "scrap_hound_lunge_damage"
+    ]
+  },
+  {
+    "id": "coil_crawler_bite",
+    "name": "Coil Bite",
+    "description": "A copper-jawed crawler snaps at close range.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "coil_crawler_bite_damage"
+    ]
+  },
+  {
+    "id": "coil_crawler_lash",
+    "name": "Arc Lash",
+    "description": "The crawler whips a live cable across the floor.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3200,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "coil_crawler_lash_damage"
+    ]
+  },
+  {
+    "id": "cinder_wisp_bolt",
+    "name": "Ember Bolt",
+    "description": "A stinging bolt of furnace flame.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2100,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "cinder_wisp_bolt_damage"
+    ]
+  },
+  {
+    "id": "cinder_wisp_burst",
+    "name": "Flare Burst",
+    "description": "The wisp flares white-hot around itself.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4200,
+    "windupMs": 650,
+    "manaCost": 0,
+    "effects": [
+      "cinder_wisp_burst_damage"
+    ]
+  },
+  {
+    "id": "slag_golem_fist",
+    "name": "Slag Fist",
+    "description": "A molten-iron fist crashes down.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1700,
+    "windupMs": 400,
+    "manaCost": 0,
+    "effects": [
+      "slag_golem_fist_damage"
+    ]
+  },
+  {
+    "id": "slag_golem_charge",
+    "name": "Furnace Charge",
+    "description": "The golem lurches forward in a rush of heat.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4000,
+    "windupMs": 650,
+    "manaCost": 0,
+    "effects": [
+      "slag_golem_charge_damage"
+    ]
+  },
+  {
+    "id": "steam_serpent_bite",
+    "name": "Steam Bite",
+    "description": "A brass-scaled serpent strikes from the mist.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "steam_serpent_bite_damage"
+    ]
+  },
+  {
+    "id": "steam_serpent_breath",
+    "name": "Scald Breath",
+    "description": "The serpent vents a blistering cone of steam.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3100,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "steam_serpent_breath_damage"
+    ]
+  },
+  {
+    "id": "gear_sentinel_cleave",
+    "name": "Gear Cleave",
+    "description": "A sentinel sweeps its bladed arm in a wide arc.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1700,
+    "windupMs": 400,
+    "manaCost": 0,
+    "effects": [
+      "gear_sentinel_cleave_damage"
+    ]
+  },
+  {
+    "id": "gear_sentinel_volley",
+    "name": "Gear Volley",
+    "description": "A burst of spinning cogs fired from a shoulder rack.",
+    "target": "enemy",
+    "rangeTiles": 3,
+    "cooldownMs": 3000,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "gear_sentinel_volley_damage"
+    ]
+  },
+  {
+    "id": "iron_regent_hammer",
+    "name": "Regent's Hammer",
+    "description": "The Iron Regent brings down a piston-driven hammer.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1700,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "iron_regent_hammer_damage"
+    ]
+  },
+  {
+    "id": "iron_regent_volley",
+    "name": "Regent's Volley",
+    "description": "A salvo of superheated slugs sweeps outward.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2300,
+    "windupMs": 500,
+    "manaCost": 0,
+    "effects": [
+      "iron_regent_volley_damage"
+    ]
+  },
+  {
+    "id": "iron_regent_overdrive",
+    "name": "Overdrive",
+    "description": "The Regent vents its furnace and charges in a storm of sparks.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 5200,
+    "windupMs": 750,
+    "manaCost": 0,
+    "effects": [
+      "iron_regent_overdrive_damage"
+    ]
   }
 ]

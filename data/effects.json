@@ -185,5 +185,95 @@
     "kind": "damage",
     "min": 20,
     "max": 28
+  },
+  {
+    "id": "scrap_hound_bite_damage",
+    "kind": "damage",
+    "min": 10,
+    "max": 15
+  },
+  {
+    "id": "scrap_hound_lunge_damage",
+    "kind": "damage",
+    "min": 13,
+    "max": 19
+  },
+  {
+    "id": "coil_crawler_bite_damage",
+    "kind": "damage",
+    "min": 11,
+    "max": 16
+  },
+  {
+    "id": "coil_crawler_lash_damage",
+    "kind": "damage",
+    "min": 13,
+    "max": 19
+  },
+  {
+    "id": "cinder_wisp_bolt_damage",
+    "kind": "damage",
+    "min": 13,
+    "max": 19
+  },
+  {
+    "id": "cinder_wisp_burst_damage",
+    "kind": "damage",
+    "min": 17,
+    "max": 24
+  },
+  {
+    "id": "slag_golem_fist_damage",
+    "kind": "damage",
+    "min": 18,
+    "max": 25
+  },
+  {
+    "id": "slag_golem_charge_damage",
+    "kind": "damage",
+    "min": 22,
+    "max": 31
+  },
+  {
+    "id": "steam_serpent_bite_damage",
+    "kind": "damage",
+    "min": 16,
+    "max": 23
+  },
+  {
+    "id": "steam_serpent_breath_damage",
+    "kind": "damage",
+    "min": 15,
+    "max": 21
+  },
+  {
+    "id": "gear_sentinel_cleave_damage",
+    "kind": "damage",
+    "min": 20,
+    "max": 27
+  },
+  {
+    "id": "gear_sentinel_volley_damage",
+    "kind": "damage",
+    "min": 16,
+    "max": 23
+  },
+  {
+    "id": "iron_regent_hammer_damage",
+    "kind": "damage",
+    "min": 20,
+    "max": 29
+  },
+  {
+    "id": "iron_regent_volley_damage",
+    "kind": "damage",
+    "min": 13,
+    "max": 20
+  },
+  {
+    "id": "iron_regent_overdrive_damage",
+    "kind": "damage",
+    "min": 24,
+    "max": 35
   }
 ]

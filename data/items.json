@@ -535,5 +535,207 @@
     "type": "treasure",
     "description": "A huge black pearl that shimmers like deep water.",
     "value": 60
+  },
+  {
+    "id": "cindersteel_blade",
+    "name": "Cindersteel Blade",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A forge-blackened longsword with a brass fuller. A heavy upgrade for a Fighter.",
+    "value": 280,
+    "vocations": [
+      "fighter"
+    ],
+    "weapon": {
+      "minDamage": 16,
+      "maxDamage": 21,
+      "rangeTiles": 1,
+      "cooldownMs": 760
+    }
+  },
+  {
+    "id": "steamstring_bow",
+    "name": "Steamstring Bow",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A tensioned steel bow strung with braided boiler wire. Built for long industrial shots.",
+    "value": 280,
+    "vocations": [
+      "archer"
+    ],
+    "weapon": {
+      "minDamage": 14,
+      "maxDamage": 19,
+      "rangeTiles": 6,
+      "cooldownMs": 900,
+      "ammoId": "arrows",
+      "ammoPerShot": 1
+    }
+  },
+  {
+    "id": "arc_coil_staff",
+    "name": "Arc-Coil Staff",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A copper induction coil wrapped around a stormglass rod. It broadens a Magician's mana.",
+    "value": 280,
+    "vocations": [
+      "magician"
+    ],
+    "stats": {
+      "maxMp": 16
+    },
+    "weapon": {
+      "minDamage": 12,
+      "maxDamage": 17,
+      "rangeTiles": 5,
+      "cooldownMs": 820
+    }
+  },
+  {
+    "id": "forgewarden_maul",
+    "name": "Forgewarden Maul",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A massive steam-hammer maul that glows along its seams. The weapon of a Paladin who ends fights quickly.",
+    "value": 280,
+    "vocations": [
+      "paladin"
+    ],
+    "stats": {
+      "maxMp": 12
+    },
+    "weapon": {
+      "minDamage": 15,
+      "maxDamage": 21,
+      "rangeTiles": 1,
+      "cooldownMs": 880
+    }
+  },
+  {
+    "id": "slagplate_vest",
+    "name": "Slagplate Vest",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Layered boiler plate and heat-hardened leather, built for foundry work and worse.",
+    "value": 190,
+    "stats": {
+      "defense": 5,
+      "maxHp": 20
+    }
+  },
+  {
+    "id": "aegis_gear_shield",
+    "name": "Aegis Gear Shield",
+    "type": "shield",
+    "slot": "off_hand",
+    "description": "An interlocking gear-rim shield that locks into place when braced. Favored by southern Paladins.",
+    "value": 210,
+    "vocations": [
+      "paladin"
+    ],
+    "stats": {
+      "defense": 6,
+      "maxHp": 16
+    }
+  },
+  {
+    "id": "ember_loop_charm",
+    "name": "Ember-Loop Charm",
+    "type": "relic",
+    "slot": "relic",
+    "description": "A warm brass loop set with a cinder crystal. It steadies the pulse and the mind.",
+    "value": 160,
+    "stats": {
+      "defense": 2,
+      "maxHp": 18,
+      "maxMp": 12
+    }
+  },
+  {
+    "id": "heart_of_the_forge",
+    "name": "Heart of the Forge",
+    "type": "relic",
+    "slot": "relic",
+    "description": "The Iron Regent's furnace core, still warm. It beats like a slow bellows.",
+    "value": 320,
+    "stats": {
+      "defense": 3,
+      "maxHp": 28,
+      "maxMp": 16
+    }
+  },
+  {
+    "id": "superior_health_potion",
+    "name": "Superior Health Potion",
+    "type": "consumable",
+    "icon": "H",
+    "description": "A thick amber tonic that restores 100 health.",
+    "value": 36,
+    "maxStack": 20,
+    "consumable": {
+      "healHp": 100
+    }
+  },
+  {
+    "id": "superior_mana_potion",
+    "name": "Superior Mana Potion",
+    "type": "consumable",
+    "icon": "M",
+    "description": "A bright distilled tonic that restores 70 mana.",
+    "value": 38,
+    "maxStack": 20,
+    "consumable": {
+      "restoreMp": 70
+    }
+  },
+  {
+    "id": "scrap_plate",
+    "name": "Scrap Plate",
+    "type": "material",
+    "description": "A riveted plate pried from a mangled machine.",
+    "value": 12
+  },
+  {
+    "id": "brass_gear",
+    "name": "Brass Gear",
+    "type": "material",
+    "description": "A toothed brass gear that still turns cleanly.",
+    "value": 20
+  },
+  {
+    "id": "cinder_crystal",
+    "name": "Cinder Crystal",
+    "type": "material",
+    "description": "A glowing ember trapped in a lattice of black glass.",
+    "value": 18
+  },
+  {
+    "id": "coil_wire",
+    "name": "Coil Wire",
+    "type": "material",
+    "description": "A spool of copper induction wire, still humming faintly.",
+    "value": 15
+  },
+  {
+    "id": "slag_ingot",
+    "name": "Slag Ingot",
+    "type": "treasure",
+    "description": "A dense poured ingot cooled in a sand mold.",
+    "value": 16
+  },
+  {
+    "id": "pressure_core",
+    "name": "Pressure Core",
+    "type": "material",
+    "description": "A sealed brass core that regulates a boiler's pressure. The Foundry needs these intact.",
+    "value": 30
+  },
+  {
+    "id": "regent_core",
+    "name": "Regent Core",
+    "type": "treasure",
+    "description": "A furnace core torn from the Iron Regent itself. It still ticks like a slow heart.",
+    "value": 90
   }
 ]

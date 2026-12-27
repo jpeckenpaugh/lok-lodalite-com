@@ -377,5 +377,181 @@
       "The tide otter rolls onto its back and chitters happily, showing a smooth sea-glass pebble.",
       "\"North past the docks, the marsh paths flood at high tide. Watch for bubbles in the still pools.\""
     ]
+  },
+  {
+    "id": "ticker",
+    "name": "Ticker",
+    "appearance": "ticker",
+    "family": "construct",
+    "disposition": "friendly",
+    "behavior": "wanderer",
+    "level": 2,
+    "maxHp": 22,
+    "defense": 0,
+    "xp": 0,
+    "abilities": [],
+    "aggroRadius": 0,
+    "leashRadius": 6,
+    "moveCooldownTicks": 3,
+    "size": "small",
+    "talkLines": [
+      "Ticker's tail-gear clicks a cheerful rhythm and its lens-eye brightens.",
+      "\"The boiler crew keep the south works alive,\" a nearby stoker translates. \"Mind the deep paths, traveler.\""
+    ]
+  },
+  {
+    "id": "scrap_hound",
+    "name": "Scrap Hound",
+    "appearance": "scrap_hound",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 17,
+    "maxHp": 150,
+    "defense": 4,
+    "xp": 240,
+    "abilities": [
+      "scrap_hound_bite",
+      "scrap_hound_lunge"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "pack",
+    "lootTable": "scrap_hound_loot"
+  },
+  {
+    "id": "coil_crawler",
+    "name": "Coil Crawler",
+    "appearance": "coil_crawler",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 18,
+    "maxHp": 165,
+    "defense": 4,
+    "xp": 270,
+    "abilities": [
+      "coil_crawler_bite",
+      "coil_crawler_lash"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "dart",
+    "lootTable": "coil_crawler_loot"
+  },
+  {
+    "id": "cinder_wisp",
+    "name": "Cinder Wisp",
+    "appearance": "cinder_wisp",
+    "family": "spirit",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 19,
+    "maxHp": 155,
+    "defense": 2,
+    "xp": 290,
+    "abilities": [
+      "cinder_wisp_bolt",
+      "cinder_wisp_burst"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "ranged",
+    "lootTable": "cinder_wisp_loot"
+  },
+  {
+    "id": "slag_golem",
+    "name": "Slag Golem",
+    "appearance": "slag_golem",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 21,
+    "maxHp": 320,
+    "defense": 8,
+    "xp": 450,
+    "abilities": [
+      "slag_golem_fist",
+      "slag_golem_charge"
+    ],
+    "aggroRadius": 3,
+    "leashRadius": 7,
+    "moveCooldownTicks": 3,
+    "size": "normal",
+    "tactic": "charge",
+    "lootTable": "slag_golem_loot"
+  },
+  {
+    "id": "steam_serpent",
+    "name": "Steam Serpent",
+    "appearance": "steam_serpent",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 22,
+    "maxHp": 290,
+    "defense": 5,
+    "xp": 480,
+    "abilities": [
+      "steam_serpent_bite",
+      "steam_serpent_breath"
+    ],
+    "aggroRadius": 2,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "ambush",
+    "lootTable": "steam_serpent_loot"
+  },
+  {
+    "id": "gear_sentinel",
+    "name": "Gear Sentinel",
+    "appearance": "gear_sentinel",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 23,
+    "maxHp": 360,
+    "defense": 8,
+    "xp": 560,
+    "abilities": [
+      "gear_sentinel_cleave",
+      "gear_sentinel_volley"
+    ],
+    "aggroRadius": 3,
+    "leashRadius": 8,
+    "moveCooldownTicks": 3,
+    "size": "normal",
+    "tactic": "charge",
+    "lootTable": "gear_sentinel_loot"
+  },
+  {
+    "id": "iron_regent",
+    "name": "The Iron Regent",
+    "appearance": "iron_regent",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 24,
+    "maxHp": 1100,
+    "defense": 7,
+    "xp": 3400,
+    "abilities": [
+      "iron_regent_hammer",
+      "iron_regent_volley",
+      "iron_regent_overdrive"
+    ],
+    "aggroRadius": 5,
+    "leashRadius": 16,
+    "moveCooldownTicks": 2,
+    "size": "large",
+    "tactic": "boss",
+    "lootTable": "iron_regent_loot"
   }
 ]

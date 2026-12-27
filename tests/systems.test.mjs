@@ -15,6 +15,8 @@ import {
   unequipItem,
   useConsumable,
   backpackSlots,
+  countPotions,
+  selectPotionItem,
 } from "../src/player/character.js";
 import { buyItem, sellItem, sellPrice } from "../src/player/economy.js";
 import { acceptQuest, completeQuest, getQuestStatus, syncObjectives, objectiveProgress } from "../src/player/quests.js";
@@ -394,6 +396,21 @@ test("quests gate on prerequisites, track objectives, and reward exactly once", 
   assert.equal(player.gold, goldBefore + 30, "no duplicate gold");
 });
 
+test("potion hotkey selection uses basic doses first, then advanced tiers", () => {
+  const c = createCharacter(registry, "fighter");
+  addItem(registry, c, "superior_health_potion", 1);
+  addItem(registry, c, "greater_health_potion", 1);
+  addItem(registry, c, "superior_mana_potion", 1);
+  assert.equal(selectPotionItem(c, "health"), "health_potion");
+  assert.equal(countPotions(c, "health"), 4);
+  removeItem(c, "health_potion", countItem(c, "health_potion"));
+  assert.equal(selectPotionItem(c, "health"), "greater_health_potion");
+  removeItem(c, "greater_health_potion", countItem(c, "greater_health_potion"));
+  assert.equal(selectPotionItem(c, "health"), "superior_health_potion");
+  assert.equal(selectPotionItem(c, "mana"), "superior_mana_potion");
+  assert.equal(countPotions(c, "mana"), 1);
+});
+
 test("level-up thresholds restore health and mana", () => {
   const state = createGame(registry, { seed: 8, vocation: "fighter" });
   const before = getDerivedStats(registry, state.player);
@@ -523,24 +540,30 @@ test("restoring a dead save wakes at the temple; missing content is reported", (
   assert.equal(corrupt.ok, false);
 });
 
-test("east gate opens to Saltwind Shore; south and west gates stay blocked", () => {
+test("east and south gates open to their regions while the west gate stays blocked", () => {
   const state = createGame(registry, { seed: 14, vocation: "fighter" });
   const d = createDriver(registry, state);
   const east = d.goThroughTransition("east_gate");
   assert.equal(east.ok, true);
   assert.equal(state.areaId, "saltwind_shore");
-  const back = d.goThroughTransition("to_town");
-  assert.equal(back.ok, true);
+  const backEast = d.goThroughTransition("to_town");
+  assert.equal(backEast.ok, true);
   assert.equal(state.areaId, "havenreach");
-  // West/south remain sealed previews.
-  d.goThroughTransition("south_gate");
+
+  const south = d.goThroughTransition("south_gate");
+  assert.equal(south.ok, true);
+  assert.equal(state.areaId, "cinderworks");
+  const backSouth = d.goThroughTransition("to_town");
+  assert.equal(backSouth.ok, true);
+  assert.equal(state.areaId, "havenreach");
+
+  // West remains a sealed preview.
   d.goThroughTransition("west_gate");
   assert.equal(state.areaId, "havenreach");
   const blocked = d.events.filter((e) => e.type === "transition_blocked");
-  assert.ok(blocked.length >= 2);
-  assert.ok(blocked.every((e) => !/East Gate/.test(e.text)));
+  assert.ok(blocked.length >= 1);
+  assert.ok(blocked.every((e) => /West Gate/.test(e.text)));
 });
-
 test("quest completionEffects can set a flag that opens a flagged transition", () => {
   const sections = JSON.parse(JSON.stringify(registry.sections));
   sections.effects.push({ id: "test_open_east_gate", kind: "set_flag", flag: "east_gate_open", value: true });

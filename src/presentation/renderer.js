@@ -176,6 +176,91 @@ PALETTES.abyss = {
   caveMouth: "#08151d", sand: "#7e9da2", bridge: "#587682",
   lampGlow: "#8ff2ee", crystal: "#8ff2ee", monolith: "#86b8c5", fountain: "#3f93ad",
 };
+PALETTES.foundry = {
+  ...PALETTES.town,
+  ground: "#5b5147", grassA: "#52493f", grassB: "#665b4f", flower: "#e0b45c",
+  path: "#b8a17c", pathAlt: "#9c8260", pathEdge: "#756046",
+  stone: "#a39a88", stoneAlt: "#887f70", stoneEdge: "#635c52",
+  wall: "#7b7266", wallAlt: "#595247", wallHi: "#978d7e",
+  roof: "#8a5a3a", roofAlt: "#6a432b", roofHi: "#a9744e", roofDark: "#47301f",
+  facade: "#b8aa8f", facadeDark: "#7d705b", window: "#ffd58a", door: "#3b2a1c",
+  tree: "#3a5c3e", treeHi: "#527d54", treeDark: "#243e28", trunk: "#5f4632",
+  water: "#3f6a74", waterAlt: "#5f949c", foam: "#c6e2e2",
+  rock: "#8a8176", rockAlt: "#686055", snow: "rgba(0,0,0,0)",
+  fence: "#7d6244", field: "#9c8a52", fieldAlt: "#817244",
+  caveFloor: "#3f3b44", caveFloorAlt: "#35313a", caveWall: "#25222b", caveWallAlt: "#19171e",
+  caveMouth: "#111017", sand: "#c9b68a", bridge: "#96744c",
+  lampGlow: "#ffd27a", crystal: "#8fe3ff", monolith: "#8a98a8", fountain: "#4f93a8",
+  metal: "#7a766c", metalAlt: "#56534d", metalHi: "#aba598", rust: "#a5673f", ember: "#ff9d4a", steam: "#d8e2e4",
+};
+PALETTES.quarry = {
+  ...PALETTES.farm,
+  ground: "#7a5a44", grassA: "#6f503e", grassB: "#8a6a50", flower: "#f0cf8a",
+  path: "#b0885c", pathAlt: "#976f49", pathEdge: "#6f4f34",
+  stone: "#a1866a", stoneAlt: "#876c54", stoneEdge: "#624a3c",
+  wall: "#8a7460", wallAlt: "#665344", wallHi: "#a59078",
+  roof: "#7f5238", roofAlt: "#603c29", roofHi: "#9d6d4d", roofDark: "#3f281b",
+  facade: "#b59b7c", facadeDark: "#7f6a51", window: "#ffd58a", door: "#3a2819",
+  tree: "#4f5a38", treeHi: "#6b7a49", treeDark: "#353e25", trunk: "#5d4430",
+  water: "#4a6560", waterAlt: "#6a8a84", foam: "#d4e4dc",
+  rock: "#8c715a", rockAlt: "#6b5442", snow: "rgba(0,0,0,0)",
+  fence: "#816143", field: "#9c8452", fieldAlt: "#826c43",
+  caveFloor: "#463d3b", caveFloorAlt: "#39312f", caveWall: "#282220", caveWallAlt: "#191514",
+  caveMouth: "#100d0d", sand: "#c6ad82", bridge: "#8f6c46",
+  lampGlow: "#ffd48a", crystal: "#ffb36a", monolith: "#9c8a7a", fountain: "#61827a",
+  metal: "#8a7a68", metalAlt: "#5f5348", metalHi: "#b9a88f", rust: "#b8643d", ember: "#ff9a45", steam: "#f0e4d2",
+};
+PALETTES.factory = {
+  ...PALETTES.ridge,
+  ground: "#433d3c", grassA: "#3c3636", grassB: "#4c4542", flower: "#f0b060",
+  path: "#6b5e55", pathAlt: "#5b4f47", pathEdge: "#413832",
+  stone: "#7a7067", stoneAlt: "#635a53", stoneEdge: "#463f3b",
+  wall: "#6f665e", wallAlt: "#514a44", wallHi: "#8d8277",
+  roof: "#6a4d40", roofAlt: "#4e382e", roofHi: "#8a6655", roofDark: "#34241d",
+  facade: "#948576", facadeDark: "#66594e", window: "#ffb05a", door: "#2b2019",
+  tree: "#3d4f45", treeHi: "#566f60", treeDark: "#27352e", trunk: "#4d3d30",
+  water: "#3a5b68", waterAlt: "#5a7f8b", foam: "#c4dce0",
+  rock: "#665f5a", rockAlt: "#4a4541", snow: "rgba(0,0,0,0)",
+  fence: "#6d5b49", field: "#6b5a4a", fieldAlt: "#594b3e",
+  caveFloor: "#403c3c", caveFloorAlt: "#353232", caveWall: "#272424", caveWallAlt: "#181616",
+  caveMouth: "#0f0d0d", sand: "#b09b80", bridge: "#7d644b",
+  lampGlow: "#ffb86a", crystal: "#ffb36a", monolith: "#8a8a8e", fountain: "#4f7f8a",
+  metal: "#77726b", metalAlt: "#4f4c48", metalHi: "#a19b90", rust: "#a05f3f", ember: "#ff8a3a", steam: "#c7d2d4",
+};
+PALETTES.boiler = {
+  ...PALETTES.abyss,
+  ground: "#33454c", grassA: "#2d3d44", grassB: "#3a4f56", flower: "#ffa45a",
+  path: "#566a6d", pathAlt: "#47595c", pathEdge: "#314146",
+  stone: "#668086", stoneAlt: "#52686d", stoneEdge: "#35484e",
+  wall: "#4f666b", wallAlt: "#374b50", wallHi: "#6d878b",
+  roof: "#4a5e62", roofAlt: "#34464a", roofHi: "#667d82", roofDark: "#223236",
+  facade: "#66797c", facadeDark: "#46585c", window: "#ffb05a", door: "#1d2c30",
+  tree: "#36515a", treeHi: "#4c6f77", treeDark: "#233941", trunk: "#3f4a4a",
+  water: "#1f4f5a", waterAlt: "#3b7781", foam: "#bde0e2",
+  rock: "#4f666b", rockAlt: "#3a4d52", snow: "rgba(0,0,0,0)",
+  fence: "#556467", field: "#3d5c60", fieldAlt: "#314b4f",
+  caveFloor: "#2c4a53", caveFloorAlt: "#233d45", caveWall: "#1b3037", caveWallAlt: "#102026",
+  caveMouth: "#081418", sand: "#7f9798", bridge: "#5f7a7c",
+  lampGlow: "#ffb46a", crystal: "#8ff2ee", monolith: "#84a6ae", fountain: "#3d8a94",
+  metal: "#6d8588", metalAlt: "#43565c", metalHi: "#9db5b5", rust: "#b06846", ember: "#ff9b52", steam: "#d9ecec",
+};
+PALETTES.engine = {
+  ...PALETTES.abyss,
+  ground: "#293142", grassA: "#242b3b", grassB: "#343d50", flower: "#ff8a52",
+  path: "#454c60", pathAlt: "#383f51", pathEdge: "#252b3a",
+  stone: "#5d6578", stoneAlt: "#485064", stoneEdge: "#2f3546",
+  wall: "#4d556a", wallAlt: "#343b4f", wallHi: "#6c758b",
+  roof: "#444d66", roofAlt: "#30384e", roofHi: "#616b87", roofDark: "#1e2436",
+  facade: "#626b80", facadeDark: "#434b60", window: "#ffb05a", door: "#171c2b",
+  tree: "#344152", treeHi: "#4a5b70", treeDark: "#222c3a", trunk: "#3e3d46",
+  water: "#173a52", waterAlt: "#2e637b", foam: "#a6d4e2",
+  rock: "#4a536a", rockAlt: "#363e52", snow: "rgba(0,0,0,0)",
+  fence: "#515a70", field: "#394860", fieldAlt: "#2d3a4e",
+  caveFloor: "#2a3146", caveFloorAlt: "#22283a", caveWall: "#1a1f30", caveWallAlt: "#101522",
+  caveMouth: "#070b14", sand: "#7a869c", bridge: "#58627a",
+  lampGlow: "#ff9b52", crystal: "#ff9b52", monolith: "#8f9ab5", fountain: "#3f7d9e",
+  metal: "#6b7385", metalAlt: "#3f4658", metalHi: "#9fabc0", rust: "#b35d43", ember: "#ff7a3a", steam: "#cbd5e8",
+};
 PALETTES.interior_wood = {
   ...PALETTES.town,
   ground: "#5b3e29", woodFloor: "#5d3f2a", woodFloorDark: "#46301f", woodFloorHi: "#7b5738",
@@ -293,6 +378,15 @@ const HUMAN_LOOKS = {
   reef_smith_calder: { hair: "bald", head: "bald", apron: true, weapon: "hammer" },
   ferryman_odell: { hair: "hat", head: "hat", pack: true, cape: true },
   shell_singer_lyric: { hair: "braid", head: "hair", staff: true, cape: true },
+  foreman_hester: { hair: "cap", head: "cap", apron: true },
+  quartermaster_della: { hair: "bun", head: "hair", apron: true, pack: true },
+  artificer_brann: { hair: "bald", head: "bald", apron: true, weapon: "hammer" },
+  mender_ysolde: { hair: "veil", head: "veil", staff: true },
+  rigger_otis: { hair: "helmet", head: "helmet", lamp: true, weapon: "pick" },
+  forge_mistress_kael: { hair: "braid", head: "hair", apron: true, weapon: "hammer", cape: true },
+  sentry_halden: { hair: "helm", head: "helm", weapon: "spear", shield: true, plume: "#e0a04a" },
+  clerk_fenwick: { hair: "short", head: "hair", apron: true },
+  stoker_gus: { hair: "cap", head: "cap", apron: true },
 };
 
 function drawHumanoid(ctx, cx, baseY, appearance, opts = {}) {
@@ -1293,6 +1387,112 @@ function drawSerpent(ctx, cx, baseY, appearance, opts = {}) {
   ctx.restore();
 }
 
+function drawTitan(ctx, cx, baseY, appearance, opts = {}) {
+  const c = appearance.colors;
+  const s = (opts.scale || 1) * 1.05;
+  const t = opts.time || 0;
+  const pulse = 0.65 + 0.35 * Math.sin(t / 360 + cx * 0.2);
+  ctx.save();
+  ctx.translate(0, opts.bob || 0);
+  drawShadow(ctx, cx, baseY, 17 * s, 5 * s);
+  // heavy piston legs
+  ctx.fillStyle = c.secondary;
+  ctx.fillRect(cx - 12 * s, baseY - 11 * s, 8 * s, 11 * s);
+  ctx.fillRect(cx + 4 * s, baseY - 11 * s, 8 * s, 11 * s);
+  ctx.fillStyle = shade(c.primary, -14);
+  ctx.fillRect(cx - 11 * s, baseY - 9 * s, 3 * s, 8 * s);
+  ctx.fillRect(cx + 7 * s, baseY - 9 * s, 3 * s, 8 * s);
+  ctx.fillStyle = c.accent;
+  ctx.fillRect(cx - 13 * s, baseY - 3 * s, 9 * s, 3 * s);
+  ctx.fillRect(cx + 4 * s, baseY - 3 * s, 9 * s, 3 * s);
+  // waist and broad armored torso
+  ctx.fillStyle = shade(c.secondary, -10);
+  ctx.fillRect(cx - 13 * s, baseY - 16 * s, 26 * s, 6 * s);
+  ctx.fillStyle = c.primary;
+  ctx.beginPath();
+  ctx.moveTo(cx - 16 * s, baseY - 15 * s);
+  ctx.lineTo(cx - 19 * s, baseY - 31 * s);
+  ctx.lineTo(cx - 8 * s, baseY - 36 * s);
+  ctx.lineTo(cx + 8 * s, baseY - 36 * s);
+  ctx.lineTo(cx + 19 * s, baseY - 31 * s);
+  ctx.lineTo(cx + 16 * s, baseY - 15 * s);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = shade(c.primary, 20);
+  ctx.beginPath();
+  ctx.moveTo(cx - 15 * s, baseY - 30 * s);
+  ctx.lineTo(cx - 8 * s, baseY - 35 * s);
+  ctx.lineTo(cx - 4 * s, baseY - 33 * s);
+  ctx.lineTo(cx - 11 * s, baseY - 27 * s);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = shade(c.secondary, -18);
+  ctx.fillRect(cx - 18 * s, baseY - 19 * s, 36 * s, 3 * s);
+  // shoulder cannons / pipes
+  for (const side of [-1, 1]) {
+    const bx = cx + side * 21 * s;
+    ctx.fillStyle = c.secondary;
+    ctx.beginPath();
+    ctx.roundRect(bx - 6 * s, baseY - 38 * s, 12 * s, 11 * s, 3 * s);
+    ctx.fill();
+    ctx.fillStyle = c.primary;
+    ctx.fillRect(bx - 4 * s, baseY - 41 * s, 8 * s, 4 * s);
+    ctx.fillStyle = shade(c.accent, -10);
+    ctx.fillRect(bx - 2.5 * s, baseY - 45 * s, 5 * s, 5 * s);
+    ctx.fillStyle = rgba("#ffd27a", 0.5 + 0.4 * pulse);
+    ctx.fillRect(bx - 1.5 * s, baseY - 44 * s, 3 * s, 2 * s);
+  }
+  // arms and piston fists
+  for (const side of [-1, 1]) {
+    const ax = cx + side * 20 * s;
+    ctx.fillStyle = c.secondary;
+    ctx.fillRect(ax - 5 * s, baseY - 30 * s, 10 * s, 14 * s);
+    ctx.fillStyle = c.primary;
+    ctx.fillRect(ax - 4 * s, baseY - 27 * s, 8 * s, 6 * s);
+    ctx.fillStyle = shade(c.secondary, -12);
+    ctx.beginPath();
+    ctx.roundRect(ax - 7 * s, baseY - 18 * s, 14 * s, 12 * s, 3 * s);
+    ctx.fill();
+    ctx.fillStyle = c.accent;
+    ctx.fillRect(ax - 5 * s, baseY - 17 * s, 10 * s, 2.4 * s);
+  }
+  // furnace core
+  const cg = ctx.createRadialGradient(cx, baseY - 24 * s, 0, cx, baseY - 24 * s, 13 * s);
+  cg.addColorStop(0, `rgba(255, 232, 160, ${0.85 * pulse})`);
+  cg.addColorStop(0.4, `rgba(255, 145, 70, ${0.75 * pulse})`);
+  cg.addColorStop(1, "rgba(255, 110, 40, 0)");
+  ctx.fillStyle = cg;
+  ctx.fillRect(cx - 15 * s, baseY - 39 * s, 30 * s, 30 * s);
+  ctx.fillStyle = "#2a1d19";
+  ctx.beginPath();
+  ctx.arc(cx, baseY - 24 * s, 5.8 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = c.accent;
+  ctx.beginPath();
+  ctx.arc(cx, baseY - 24 * s, 4.2 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = `rgba(255, 236, 180, ${0.55 + 0.35 * pulse})`;
+  ctx.beginPath();
+  ctx.arc(cx - 1.2 * s, baseY - 25 * s, 2.1 * s, 0, Math.PI * 2);
+  ctx.fill();
+  // head, crown and burning visor
+  ctx.fillStyle = c.secondary;
+  ctx.fillRect(cx - 8 * s, baseY - 45 * s, 16 * s, 10 * s);
+  ctx.fillStyle = c.primary;
+  ctx.fillRect(cx - 7 * s, baseY - 44 * s, 14 * s, 3 * s);
+  ctx.fillStyle = shade(c.primary, 18);
+  ctx.fillRect(cx - 11 * s, baseY - 48 * s, 4 * s, 6 * s);
+  ctx.fillRect(cx + 7 * s, baseY - 48 * s, 4 * s, 6 * s);
+  ctx.fillRect(cx - 5 * s, baseY - 51 * s, 3 * s, 8 * s);
+  ctx.fillRect(cx + 2 * s, baseY - 51 * s, 3 * s, 8 * s);
+  ctx.fillStyle = c.accent;
+  ctx.fillRect(cx - 5 * s, baseY - 40 * s, 10 * s, 2.2 * s);
+  ctx.fillStyle = rgba("#ffe6a8", 0.7 + 0.3 * pulse);
+  ctx.fillRect(cx - 4 * s, baseY - 40 * s, 3 * s, 1.6 * s);
+  ctx.fillRect(cx + 1 * s, baseY - 40 * s, 3 * s, 1.6 * s);
+  ctx.restore();
+}
+
 function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
   switch (shape) {
     case "humanoid": drawHumanoid(ctx, cx, baseY, appearance, opts); break;
@@ -1311,6 +1511,7 @@ function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
     case "quadruped": drawBoar(ctx, cx, baseY, appearance, opts); break;
     case "crab": drawCrab(ctx, cx, baseY, appearance, opts); break;
     case "serpent": drawSerpent(ctx, cx, baseY, appearance, opts); break;
+    case "titan": drawTitan(ctx, cx, baseY, appearance, opts); break;
     default: drawRat(ctx, cx, baseY, appearance, opts); break;
   }
 }
@@ -2382,6 +2583,128 @@ function drawTile(ctx, tileId, p, sx, sy, x, y, time, grid) {
       ctx.fillStyle = `rgba(210, 245, 250, ${0.35 * (1 - bubble)})`;
       ctx.beginPath();
       ctx.arc(sx + 12 + ((x * 7) % 10), sy + 24 - bubble * 16, 1.8, 0, Math.PI * 2);
+      ctx.fill();
+      break;
+    }
+    case "iron_plate": {
+      const metal = p.metal || "#77726b";
+      const metalAlt = p.metalAlt || "#4f4c48";
+      const metalHi = p.metalHi || "#a19b90";
+      ctx.fillStyle = metalAlt;
+      ctx.fillRect(sx, sy, TILE, TILE);
+      for (let qy = 0; qy < 2; qy++) {
+        for (let qx = 0; qx < 2; qx++) {
+          const px = sx + qx * 16;
+          const py = sy + qy * 16;
+          ctx.fillStyle = (qx + qy + x + y) % 4 === 0 ? shade(metal, -6) : metal;
+          ctx.fillRect(px + 1, py + 1, 14, 14);
+          ctx.fillStyle = metalHi;
+          ctx.fillRect(px + 1, py + 1, 14, 1.2);
+          ctx.fillRect(px + 1, py + 1, 1.2, 14);
+          ctx.fillStyle = "rgba(0,0,0,0.28)";
+          ctx.fillRect(px + 2, py + 14, 13, 1.2);
+          ctx.fillRect(px + 14, py + 2, 1.2, 13);
+          ctx.fillStyle = shade(metalHi, 20);
+          ctx.fillRect(px + 3, py + 3, 1.7, 1.7);
+          ctx.fillRect(px + 11.3, py + 3, 1.7, 1.7);
+          ctx.fillRect(px + 3, py + 11.3, 1.7, 1.7);
+          ctx.fillRect(px + 11.3, py + 11.3, 1.7, 1.7);
+        }
+      }
+      if (hash2(x, y, 951) > 0.7) {
+        ctx.fillStyle = rgba(p.rust || "#a05f3f", 0.35);
+        ctx.fillRect(sx + 4 + ((hash2(x, y, 952) * 18) | 0), sy + 5 + ((hash2(x, y, 953) * 18) | 0), 5, 2);
+      }
+      break;
+    }
+    case "grate": {
+      const metal = p.metal || "#77726b";
+      const metalAlt = p.metalAlt || "#4f4c48";
+      const metalHi = p.metalHi || "#a19b90";
+      ctx.fillStyle = p.caveMouth || "#111017";
+      ctx.fillRect(sx, sy, TILE, TILE);
+      const glow = 0.45 + 0.25 * Math.sin((time || 0) / 700 + x * 0.9 + y * 0.6);
+      ctx.fillStyle = rgba(p.ember || "#ff8a3a", glow * 0.55);
+      ctx.fillRect(sx + 2, sy + 2, TILE - 4, TILE - 4);
+      ctx.fillStyle = metalAlt;
+      for (let i = 0; i < 5; i++) {
+        ctx.fillRect(sx + 3 + i * 6.5, sy, 2.4, TILE);
+        ctx.fillRect(sx, sy + 3 + i * 6.5, TILE, 2.4);
+      }
+      ctx.fillStyle = metalHi;
+      for (let i = 0; i < 5; i++) {
+        ctx.fillRect(sx + 3 + i * 6.5, sy, 1, TILE);
+        ctx.fillRect(sx, sy + 3 + i * 6.5, TILE, 1);
+      }
+      ctx.strokeStyle = metal;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(sx + 1, sy + 1, TILE - 2, TILE - 2);
+      ctx.fillStyle = shade(metalHi, 24);
+      for (const [rx, ry] of [[3, 3], [28, 3], [3, 28], [28, 28]]) ctx.fillRect(sx + rx, sy + ry, 2, 2);
+      break;
+    }
+    case "rail": {
+      ctx.fillStyle = p.pathAlt || p.ground;
+      ctx.fillRect(sx, sy, TILE, TILE);
+      ctx.fillStyle = "rgba(0,0,0,0.18)";
+      ctx.fillRect(sx, sy + 5, TILE, 22);
+      // sleepers
+      for (let i = 0; i < 3; i++) {
+        const tx = sx + 3 + i * 11;
+        ctx.fillStyle = "#5b412d";
+        ctx.fillRect(tx, sy + 4, 5, 24);
+        ctx.fillStyle = "#7f6244";
+        ctx.fillRect(tx, sy + 4, 1.5, 24);
+      }
+      // twin steel rails
+      const metal = p.metal || "#77726b";
+      const metalHi = p.metalHi || "#a19b90";
+      for (const ry of [10, 21]) {
+        ctx.fillStyle = shade(metal, -32);
+        ctx.fillRect(sx, sy + ry - 1.2, TILE, 4);
+        ctx.fillStyle = metalHi;
+        ctx.fillRect(sx, sy + ry, TILE, 1.8);
+      }
+      if (hash2(x, y, 961) > 0.72) {
+        ctx.fillStyle = rgba(p.rust || "#a05f3f", 0.4);
+        ctx.fillRect(sx + 6 + ((hash2(x, y, 962) * 16) | 0), sy + 13, 4, 2);
+      }
+      break;
+    }
+    case "slag": {
+      const crust = p.rockAlt || "#3a3530";
+      ctx.fillStyle = shade(crust, -26);
+      ctx.fillRect(sx, sy, TILE, TILE);
+      ctx.fillStyle = crust;
+      for (let i = 0; i < 4; i++) {
+        const px = sx + ((hash2(x, y, 971 + i) * 22) | 0);
+        const py = sy + ((hash2(x, y, 981 + i) * 22) | 0);
+        ctx.fillRect(px, py, 6 + (i % 3) * 2, 4 + (i % 2) * 2);
+      }
+      const pulse = 0.55 + 0.3 * Math.sin((time || 0) / 650 + x * 1.2 + y * 0.8);
+      ctx.strokeStyle = rgba(p.ember || "#ff8a3a", pulse);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(sx + 3, sy + 22);
+      ctx.lineTo(sx + 11, sy + 18);
+      ctx.lineTo(sx + 14, sy + 11);
+      ctx.lineTo(sx + 24, sy + 7);
+      ctx.moveTo(sx + 14, sy + 11);
+      ctx.lineTo(sx + 19, sy + 22);
+      ctx.lineTo(sx + 28, sy + 26);
+      ctx.stroke();
+      ctx.strokeStyle = rgba("#ffe0a0", pulse * 0.6);
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(sx + 5, sy + 21);
+      ctx.lineTo(sx + 12, sy + 17);
+      ctx.moveTo(sx + 15, sy + 10);
+      ctx.lineTo(sx + 22, sy + 8);
+      ctx.stroke();
+      const bub = ((time || 0) / 900 + x * 0.4 + y * 0.2) % 1;
+      ctx.fillStyle = rgba(p.ember || "#ff8a3a", 0.55 * (1 - bub));
+      ctx.beginPath();
+      ctx.arc(sx + 10 + ((x * 5) % 12), sy + 26 - bub * 10, 2.2 * (1 - bub * 0.4), 0, Math.PI * 2);
       ctx.fill();
       break;
     }
@@ -3534,6 +3857,155 @@ function drawProp(ctx, prop, sx, sy, time) {
       ctx.stroke();
       break;
     }
+    case "boiler": {
+      drawShadow(ctx, cx, by, 15, 4);
+      // cast-iron base
+      P(cx - 14, by - 6, 28, 5, "#3c3532");
+      P(cx - 14, by - 6, 28, 1.6, "#6b5b4d");
+      // copper tank
+      ctx.fillStyle = "#8a6a44";
+      ctx.beginPath();
+      ctx.roundRect(cx - 12, by - 28, 24, 22, 5);
+      ctx.fill();
+      ctx.fillStyle = "#b28a55";
+      ctx.fillRect(cx - 9, by - 26, 6, 18);
+      ctx.fillStyle = "rgba(0,0,0,0.22)";
+      ctx.fillRect(cx + 6, by - 26, 5, 18);
+      P(cx - 12, by - 24, 24, 1.6, "#5d4630");
+      P(cx - 12, by - 14, 24, 1.6, "#5d4630");
+      // rivets
+      for (let i = 0; i < 4; i++) P(cx - 10 + i * 6, by - 21, 1.5, 1.5, "#e0bd84");
+      // top pipe and release valve
+      P(cx - 3, by - 33, 6, 6, "#5b4c40");
+      P(cx - 5, by - 35, 10, 3, "#9c7a4e");
+      P(cx + 6, by - 31, 9, 2.5, "#6b5a4a");
+      P(cx + 13, by - 34, 2.5, 6, "#c9a45c");
+      // gauge
+      ctx.fillStyle = "#e8dcc0";
+      ctx.beginPath();
+      ctx.arc(cx - 4, by - 19, 4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "#3a2c20";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.arc(cx - 4, by - 19, 4, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(cx - 4, by - 19);
+      ctx.lineTo(cx - 1 + Math.sin(t / 700 + prop.x) * 1.5, by - 22);
+      ctx.stroke();
+      // firebox
+      ctx.fillStyle = "#2a1f1a";
+      ctx.beginPath();
+      ctx.roundRect(cx + 1, by - 11, 8, 5.5, 2);
+      ctx.fill();
+      P(cx + 3, by - 9, 4, 2.4, "#ff9a45");
+      propGlow(ctx, cx, by - 8, 34, "#ff9a45", 0.25 * flick);
+      // rising steam
+      for (let i = 0; i < 3; i++) {
+        const ph = ((t / 1600 + i * 0.33 + prop.x * 0.1) % 1);
+        ctx.fillStyle = `rgba(225, 238, 240, ${(1 - ph) * 0.35})`;
+        ctx.beginPath();
+        ctx.arc(cx - 2 + Math.sin(ph * 5 + i) * 4, by - 36 - ph * 16, 2 + ph * 3.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      break;
+    }
+    case "gear_pile": {
+      drawShadow(ctx, cx, by, 14, 3.5);
+      P(cx - 13, by - 7, 26, 5, "#4d423a");
+      P(cx - 11, by - 8, 22, 2, "#7a6552");
+      const gear = (gx, gy, r, teeth, color, rot) => {
+        ctx.save();
+        ctx.translate(gx, gy);
+        ctx.rotate(rot);
+        ctx.fillStyle = color;
+        for (let i = 0; i < teeth; i++) {
+          const a = (i / teeth) * Math.PI * 2;
+          ctx.save();
+          ctx.rotate(a);
+          ctx.fillRect(-r * 0.28, -r - 2.2, r * 0.56, 4.4);
+          ctx.restore();
+        }
+        ctx.beginPath();
+        ctx.arc(0, 0, r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = shade(color, -24);
+        ctx.beginPath();
+        ctx.arc(0, 0, r * 0.42, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = shade(color, 22);
+        ctx.beginPath();
+        ctx.arc(-r * 0.1, -r * 0.1, r * 0.68, Math.PI, Math.PI * 1.6);
+        ctx.stroke();
+        ctx.restore();
+      };
+      gear(cx - 6, by - 12, 6.5, 9, "#c49a52", 0.2);
+      gear(cx + 6, by - 9, 5.2, 8, "#9a8a6c", -0.3);
+      gear(cx + 1, by - 17, 4.2, 7, "#b07046", 0.6);
+      P(cx - 11, by - 6, 8, 2, "#8a7a68");
+      break;
+    }
+    case "steam_vent": {
+      drawShadow(ctx, cx, by, 12, 3);
+      P(cx - 12, by - 6, 24, 6, "#3f3a36");
+      P(cx - 12, by - 6, 24, 1.6, "#75695d");
+      for (let i = 0; i < 4; i++) P(cx - 9 + i * 5, by - 4.5, 3, 3.2, "#1c1a19");
+      const heat = 0.55 + 0.3 * Math.sin(t / 520 + prop.x * 1.3);
+      for (let i = 0; i < 4; i++) {
+        const ph = ((t / 1500 + i * 0.25 + prop.x * 0.07) % 1);
+        ctx.fillStyle = `rgba(220, 232, 234, ${(1 - ph) * 0.3})`;
+        ctx.beginPath();
+        ctx.arc(cx - 8 + i * 5.5 + Math.sin(ph * 4 + i) * 3, by - 8 - ph * 22, 2.5 + ph * 4, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      propGlow(ctx, cx, by - 4, 24, "#ff8a3a", 0.16 * heat);
+      break;
+    }
+    case "crane": {
+      drawShadow(ctx, cx, by, 14, 3.5);
+      // base and mast
+      P(cx - 11, by - 6, 22, 6, "#4a413a");
+      P(cx - 11, by - 6, 22, 1.6, "#7d705f");
+      P(cx - 4, by - 32, 5, 27, "#6b5a44");
+      P(cx - 4, by - 32, 1.6, 27, "#a08252");
+      // diagonal brace
+      ctx.strokeStyle = "#5c4c3c";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(cx - 4, by - 28);
+      ctx.lineTo(cx - 15, by - 6);
+      ctx.stroke();
+      // jib
+      P(cx - 6, by - 35, 24, 4, "#7a6446");
+      P(cx - 6, by - 35, 24, 1.4, "#b08c52");
+      P(cx + 17, by - 35, 3, 6, "#4c3d2c");
+      // pulley and chain
+      ctx.fillStyle = "#c9a45c";
+      ctx.beginPath();
+      ctx.arc(cx + 15, by - 29, 3.2, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#3a3028";
+      ctx.beginPath();
+      ctx.arc(cx + 15, by - 29, 1.2, 0, Math.PI * 2);
+      ctx.fill();
+      const sway = Math.sin(t / 1100 + prop.x) * 2;
+      ctx.strokeStyle = "#8a7a68";
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(cx + 15, by - 26);
+      ctx.lineTo(cx + 15 + sway, by - 15);
+      ctx.stroke();
+      // hanging crate
+      P(cx + 10 + sway, by - 15, 10, 8, "#7a5a3c");
+      P(cx + 10 + sway, by - 15, 10, 2, "#a57d50");
+      P(cx + 11 + sway, by - 12, 8, 1.4, "#4f3a28");
+      // warning lamp
+      const blink = 0.55 + 0.35 * Math.sin(t / 430 + prop.x);
+      P(cx - 4, by - 38, 3, 3, "#ffb45a");
+      propGlow(ctx, cx - 2.5, by - 36.5, 16, "#ffb45a", 0.22 * blink);
+      break;
+    }
     default:
       break;
   }
@@ -3563,6 +4035,11 @@ export function createRenderer({ canvas, registry }) {
     harbor: { alpha: 0.14, radius: 265, color: "7, 9, 14" },
     causeway: { alpha: 0.40, radius: 215, color: "4, 8, 14" },
     abyss: { alpha: 0.64, radius: 190, color: "2, 4, 12" },
+    foundry: { alpha: 0.18, radius: 260, color: "8, 7, 10" },
+    quarry: { alpha: 0.16, radius: 265, color: "8, 6, 4" },
+    factory: { alpha: 0.34, radius: 225, color: "7, 5, 5" },
+    boiler: { alpha: 0.48, radius: 205, color: "4, 6, 9" },
+    engine: { alpha: 0.58, radius: 195, color: "4, 4, 10" },
     interior_wood: { alpha: 0.42, radius: 235, color: "5, 3, 8" },
     interior_temple: { alpha: 0.34, radius: 245, color: "6, 4, 10" },
     interior_forge: { alpha: 0.56, radius: 220, color: "6, 3, 6" },
@@ -3888,6 +4365,8 @@ export function createRenderer({ canvas, registry }) {
       else if (pr.type === "candle_stand") carveLight(lx, ly, 92 * flicker, 0.85);
       else if (pr.type === "altar") carveLight(lx, ly, 96 * flicker, 0.8);
       else if (pr.type === "campfire") carveLight(lx, ly, 150 * flicker, 0.95);
+      else if (pr.type === "boiler") carveLight(lx, ly, 138 * flicker, 0.92);
+      else if (pr.type === "steam_vent") carveLight(lx, ly, 70 * flicker, 0.58);
       else if (pr.type === "mushroom") carveLight(lx, ly, 46 * flicker, 0.55);
     }
     lightCtx.globalCompositeOperation = "source-over";
@@ -3895,7 +4374,11 @@ export function createRenderer({ canvas, registry }) {
     // Soft vignette for mood.
     const vg = ctx.createRadialGradient(width / 2, height / 2, height * 0.28, width / 2, height / 2, width * 0.65);
     vg.addColorStop(0, "rgba(0,0,0,0)");
-    const vignette = area.theme === "cave" || area.theme === "abyss" ? 0.55 : area.theme === "causeway" ? 0.42 : 0.34;
+    const vignette = area.theme === "cave" || area.theme === "abyss" ? 0.55
+      : area.theme === "engine" ? 0.58
+      : area.theme === "boiler" ? 0.48
+      : area.theme === "factory" ? 0.40
+      : area.theme === "causeway" ? 0.42 : 0.34;
     vg.addColorStop(1, `rgba(0,0,0,${vignette})`);
     ctx.fillStyle = vg;
     ctx.fillRect(0, 0, width, height);
@@ -3940,6 +4423,19 @@ export function createRenderer({ canvas, registry }) {
         y = ((hash2(i, 45, 10) * height + t * 0.02 * (0.4 + seed)) % height);
         color = theme === "abyss" ? (i % 3 === 0 ? "#8ff2ee" : "#7a9ad8") : "#d7e8f0";
         w = 2; h = 2; alpha = 0.18 + 0.22 * Math.sin(t / 1000 + i);
+      } else if (theme === "foundry" || theme === "quarry" || theme === "factory" || theme === "boiler" || theme === "engine") {
+        const isEmber = theme === "factory" || theme === "engine" || (theme === "quarry" && i % 3 === 0);
+        if (isEmber) {
+          x = ((seed * width + Math.sin(t / 2400 + i * 1.3) * 30) % width + width) % width;
+          y = ((hash2(i, 47, 11) * height - t * 0.025 * (0.4 + seed)) % height + height) % height;
+          color = i % 2 === 0 ? "#ff9b52" : "#ffd27a";
+          w = 2; h = 2; alpha = 0.3 + 0.35 * Math.abs(Math.sin(t / 700 + i));
+        } else {
+          x = ((seed * width + t * 0.02 * (0.5 + seed)) % (width + 30)) - 15;
+          y = ((hash2(i, 49, 12) * height + Math.sin(t / 1700 + i) * 14) % height);
+          color = theme === "boiler" ? "#c9dfe0" : "#d6c6b0";
+          w = 3; h = 2; alpha = 0.14 + 0.14 * Math.sin(t / 900 + i);
+        }
       } else {
         x = ((seed * width + t * 0.008 * (0.5 + seed)) % width);
         y = ((hash2(i, 39, 7) * height - t * 0.012 * (0.4 + seed)) % height + height) % height;

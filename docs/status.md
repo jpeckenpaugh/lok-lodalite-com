@@ -2,6 +2,69 @@
 
 **Destination:** `lok.lodalite.com` static build · **Playable locally:** `python3 -m http.server 8080`
 
+## Southern machine-workshop campaign (sprint 5)
+
+The South Gate is now open to a full original industrial campaign for levels 17–24, built
+data-first on the existing primitives plus clustered industrial art/audio themes:
+
+- **New areas (6, total 25):**
+  - **Cinderworks** (40×28, foundry) — safe workshop town with Gearworks Hall, Steamclinic,
+    Supply Depot, Artificer Forge, The Copper Kettle, market plaza/fountain, Foreman Hester,
+    Quartermaster Della, Artificer Brann, Clerk Fenwick, Stoker Gus, friendly clockwork hound
+    Ticker, sign and chest.
+  - **Steamclinic** (30×18, interior) — walk-in clinic with beds, boiler, candles, counters
+    and Mender Ysolde healing.
+  - **Slagfall Quarry** (38×26, quarry) — red-rock quarry with rails, slag pools, Rigger
+    Otis's camp, scrap hounds and coil crawlers across four zones, sign and lockbox.
+  - **Foundry Yard** (38×28, factory) — foundry hall, smelter, clocktower, workshop, iron
+    apron with Forge-Mistress Kael, coil crawlers, cinder wisps, sign and cache.
+  - **Boiler Deeps** (36×26, boiler) — iron catwalks and grates over coolant with steam
+    serpents, slag golems, gear sentinels, Sentry Halden, sign and locker.
+  - **Titan Assembly** (36×26, engine) — central engine arena with side platforms/cache, the
+    unique **Iron Regent** boss (1,100 HP, three abilities, enrages) and warning sign.
+- **New quest chain (4, total 12), unlocked by `east_hierophant`:**
+  `south_quarry` (4 scrap hounds, check in with Otis) → `south_foundry` (4 coil crawlers,
+  3 cinder wisps, report to Kael) → `south_boiler` (3 steam serpents, 3 slag golems, 2
+  pressure cores consumed) → `south_regent` (defeat the Iron Regent; rewards the Heart of
+  the Forge relic).
+- **New creatures (8, total 26):** friendly Ticker; scrap hound (pack), coil crawler (dart),
+  cinder wisp (ranged), slag golem (charge), steam serpent (ambush), gear sentinel (charge,
+  always drops pressure cores), and the Iron Regent (boss). All use existing tactics/effects.
+- **New NPCs (9, total 46):** Foreman Hester, Quartermaster Della, Artificer Brann, Mender
+  Ysolde, Rigger Otis, Forge-Mistress Kael, Sentry Halden, Clerk Fenwick and Stoker Gus,
+  with custom humanoid looks, quest dialogue, guild/forge/supply services and updated town
+  gate/notice/guard/traveler text.
+- **New gear/items/tables:** cindersteel blade, steamstring bow, arc-coil staff,
+  forgewarden maul, slagplate vest, aegis gear shield, ember-loop charm, Heart of the Forge;
+  superior health/mana potions; scrap plate, brass gear, cinder crystal, coil wire, slag
+  ingot, pressure core, regent core; 12 loot tables and 2 shops (Della's Supply Depot,
+  Brann's Artificer Forge).
+- **Tuning:** level 16–24 XP thresholds are 1,400–3,000 per level; all four vocations finish
+  the full northern+eastern+southern run at **level 24** (XP 1,323–1,638) with ~850–1,350
+  gold. Enemy damage/HP and reward potions were tuned so every vocation can beat the Iron
+  Regent with reasonable gear/supply shopping.
+- **Potion hotkeys:** `3`/`4` now automatically select from carried potion tiers (basic →
+  greater → superior; HUD meta shows total count and the heal/restore of the next dose).
+- **New renderer/audio content:** `titan` boss shape, `iron_plate`/`grate`/`rail`/`slag`
+  tiles, `boiler`/`gear_pile`/`steam_vent`/`crane` props, nine NPC looks, five industrial
+  palettes (`foundry`, `quarry`, `factory`, `boiler`, `engine`), light sources, embers/steam
+  particles and procedural ambience beds.
+- **Verification:** `npm run validate` → 0 errors (`tiles=37, appearances=68, effects=45,
+  abilities=45, items=63, vocations=4, lootTables=35, creatures=26, npcs=46, shops=6,
+  dialogues=46, quests=12, areas=25`); `npm test` → **43 passed, 0 failed** (~2 s), including
+  all four vocations completing all three regional campaigns to level 24; browser smoke,
+  northern journey, eastern check and new `tests/browser-southern.mjs` pass with no console
+  errors; new areas visually inspected via canvas screenshots.
+
+### Deployment state
+
+- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
+  `https://lok.lodalite.com/` passed browser smoke.
+- Eastern coast expansion was committed as `527c641` and pushed as `8c8b28c`; GitHub Pages
+  rebuilt and the live site passed smoke, northern journey and eastern browser checks.
+- Southern works are present in the working tree for local playtest at
+  `http://127.0.0.1:8080/` (not yet committed/pushed pending review).
+
 ## Eastern coast campaign (sprint 4)
 
 The East Gate is now open and leads to a full original coastal campaign for levels 9–16,
@@ -55,13 +118,6 @@ tiles and creature shapes):
   all four vocations completing the full northern+eastern campaign to **level 16** with
   ~380–545 gold; browser smoke, full northern browser journey and new
   `tests/browser-eastern.mjs` all pass with no console errors.
-
-### Deployment state
-
-- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
-  `https://lok.lodalite.com/` passed browser smoke.
-- Eastern coast expansion was committed as `527c641` and pushed to `origin/main`; GitHub
-  Pages rebuilt and the live site passed smoke and eastern browser checks.
 
 ## Combat depth & POC acceptance pass (sprint 3)
 
@@ -186,33 +242,38 @@ A focused craft pass addressed the feel first:
 | 4 · Northern campaign | **Done** | Full headless route from creation through Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang Ridge, four-quest chain, Alpha Wolf, reward + eastern-coast hint, level 8 reached. |
 | 5 · Playability | **In progress** | Browser smoke/journey/eastern checks pass with no console/page errors; autosave/reload, dialogue, shop, sign and help modals visually checked. **Human playtest pending** using `docs/playtest-checklist.md`. |
 | 6 · Eastern coast | **Done and deployed** | Full original eastern pack: 6 areas, 4-quest chain, 7 NPCs, 7 creatures, gear, shops, boss, themes/art/audio; all four vocations reach level 16; browser eastern check passes. |
+| 7 · Southern works | **Done (local, pending review)** | Full southern pack: 6 areas, 4-quest chain, 9 NPCs, 8 creatures, gear, shops, Iron Regent boss, 5 themes/tiles/props/art/audio; all four vocations reach level 24; browser southern check passes. |
 
 ## Verification commands
 
-- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (19 areas,
-  8 quests, 37 NPCs).
-- `npm test` — 39 headless tests, 0 failures (~1 s): content validation, all four vocations
-  completing the full northern campaign (level 8) and eastern campaign (level 16), second
-  abilities/AoE/unlock rules, deterministic combat/RNG/loot, ranges/cooldowns/ammo/mana,
-  inventory/equipment/backpack, shops, quest gating/idempotency/fetch consumption,
-  level-up restore, death/respawn, save round-trip + dead-save + missing-content handling,
-  open East Gate + sealed south/west gates, content-only quest flag triggers, friendly/smith
-  flows, unique boss persistence, eastern content flow, full northern route with mid-run
-  save/reload.
+- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (25 areas,
+  12 quests, 46 NPCs, 68 appearances, 37 tiles).
+- `npm test` — 43 headless tests, 0 failures (~2 s): content validation, all four vocations
+  completing the full northern campaign (level 8), eastern campaign (level 16) and southern
+  campaign (level 24), second abilities/AoE/unlock rules, deterministic combat/RNG/loot,
+  ranges/cooldowns/ammo/mana, inventory/equipment/backpack, potion tier selection, shops,
+  quest gating/idempotency/fetch consumption, level-up restore, death/respawn, save
+  round-trip + dead-save + missing-content handling, open East/South gates + sealed west
+  gate, content-only quest flag triggers, friendly/smith flows, unique boss persistence,
+  eastern and southern content flows, full northern route with mid-run save/reload.
 - `tests/browser-smoke.mjs` — optional Playwright smoke (new game, movement, sign, help,
   title/continue, no browser errors).
 - `tests/browser-journey.mjs` — optional full northern UI journey, finishing at level 8.
 - `tests/browser-eastern.mjs` — optional eastern UI check: East Gate, Lysa, Maris' shop,
   crab combat, marsh/harbor transitions, Nerissa turn-in, Tide shrine heal, Calder's forge.
+- `tests/browser-southern.mjs` — optional southern UI check: South Gate, Hester's quest,
+  Della's supplies, Brann's forge, Steamclinic heal, superior potion hotkey, quarry travel
+  and a real scrap hound fight.
 
 ## Known gaps / deferred
 
-- Human playtest feedback (combat feel, route clarity, balance, readability, eastern tuning)
-  not yet collected.
+- Human playtest feedback (combat feel, route clarity, balance, readability, eastern and
+  southern tuning) not yet collected.
 - No touch/mobile controls; broad device/performance sweeps deferred as planned.
-- Southern and Western regions remain blocked gate previews; the West fairy woods are future
-  scope. The eastern coast is playable.
-- Eastern coast expansion is deployed live at `527c641` (after sprint-3 POC at `2b0024e`).
+- The Western fairy-woods region remains a blocked gate preview; the northern, eastern and
+  southern regions are playable.
+- Sprint 3 POC, eastern coast and status are deployed live (`2b0024e`, `527c641`, `8c8b28c`);
+  southern works remain uncommitted in the working tree pending review/playtest.
 
 ## Independent audit (verification agent G)
 

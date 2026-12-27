@@ -41,6 +41,7 @@ export const APPEARANCE_SHAPES = [
   "sheep",
   "crab",
   "serpent",
+  "titan",
 ];
 
 export const ITEM_TYPES = [
@@ -114,6 +115,10 @@ export const PROP_TYPES = [
   "mushroom",
   "bedroll",
   "boat",
+  "boiler",
+  "gear_pile",
+  "steam_vent",
+  "crane",
 ];
 export const CREATURE_TACTICS = ["swarm", "charge", "pack", "dart", "ambush", "ranged", "boss"];
 export const AREA_THEMES = [
@@ -128,6 +133,11 @@ export const AREA_THEMES = [
   "harbor",
   "causeway",
   "abyss",
+  "foundry",
+  "quarry",
+  "factory",
+  "boiler",
+  "engine",
   "interior_wood",
   "interior_temple",
   "interior_forge",

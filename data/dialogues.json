@@ -44,8 +44,8 @@
   {
     "id": "dialogue_guard_sena",
     "lines": [
-      "South gate stays shut. The machine workshops beyond are no place for a level one blade.",
-      "The watch captain says the gears are stirring again."
+      "South gate's open now. The road leads to Cinderworks and the machine workshops beyond.",
+      "The furnaces run hot down there. Talk to Foreman Hester before you go poking around the quarry."
     ]
   },
   {
@@ -132,7 +132,7 @@
     "id": "dialogue_clerk_sylvie",
     "lines": [
       "Tobin keeps us busy sorting potions, arrows and traveler's odds and ends. He buys pelts, tusks and tails too \u2014 fair rates, no haggling.",
-      "The eastern coast is open now that the East Gate stands unbarred. Tobin says sea-trade from Coral Harbor will double Havenreach's market in a season."
+      "The eastern coast and southern works are both open now. Tobin says trade from Coral Harbor and Cinderworks will double Havenreach's market in a season."
     ]
   },
   {
@@ -153,7 +153,7 @@
     "id": "dialogue_traveler_garrick",
     "lines": [
       "I carried letters up from Saltwind Shore before the East Gate opened. You can smell salt on the east wind some mornings.",
-      "Now the East Gate stands open and sea-folk trade at Coral Harbor. The south and west gates stay sealed, though \u2014 no telling when those roads will clear."
+      "Now the East Gate and South Gate both stand open. Only the West Gate stays sealed \u2014 no telling when the fairy woods will clear."
     ]
   },
   {
@@ -174,7 +174,7 @@
     "id": "dialogue_banker_quill",
     "lines": [
       "Coin is safest where the ledgers are kept. We hold merchant accounts here, though a traveling adventurer need only keep their purse close.",
-      "With the East Gate open, this bank will need a second vault. Sea-trade caravans from Coral Harbor are already asking about the north road's safety."
+      "With the East Gate and South Gate open, this bank will need a second vault. Sea-trade and foundry caravans are already asking about the north road's safety."
     ]
   },
   {
@@ -266,6 +266,69 @@
     "lines": [
       "I sing the harbor's oldest songs \u2014 of drowned bells, of the Tidebound Hierophant beneath the hollow, and of the fairies who dance in the western woods.",
       "When you've laid the Hierophant's storm to rest, come back and I'll write a verse with your name in it."
+    ]
+  },
+  {
+    "id": "dialogue_foreman_hester",
+    "lines": [
+      "Welcome to Cinderworks. Mind the steam vents unless you fancy a boiled boot.",
+      "The quarry hounds and the yard machines have been acting up since the deep boilers started singing. If you're steady with a blade, I have work."
+    ]
+  },
+  {
+    "id": "dialogue_quartermaster_della",
+    "lines": [
+      "Field flasks, arrows, and dry boots. Everything a southern expedition needs before it goes underground.",
+      "I buy scrap, gears and crystals too. If it came out of a machine, someone here can use it."
+    ]
+  },
+  {
+    "id": "dialogue_artificer_brann",
+    "lines": [
+      "Tideforged holds an edge, but cindersteel keeps it in a furnace. Have a look at the rack.",
+      "Paladin or no, that gear shield will turn a sentinel's arm better than oak."
+    ]
+  },
+  {
+    "id": "dialogue_mender_ysolde",
+    "lines": [
+      "The clinic never closes; the boilers see to that. Rest here and let the steam take the ache out of your bones.",
+      "No coin needed. Just come back with your gear in one piece."
+    ]
+  },
+  {
+    "id": "dialogue_rigger_otis",
+    "lines": [
+      "This quarry used to ship ore north every day. Now the hounds run the tracks and the crawlers nest in the cutting pits.",
+      "Follow the rails east to the Foundry Yard. Forge-Mistress Kael keeps the furnaces lit \u2014 she'll know what's stirring below."
+    ]
+  },
+  {
+    "id": "dialogue_forge_mistress_kael",
+    "lines": [
+      "The Foundry Yard runs hot enough to soften steel, but the machines below have stopped listening to gauges.",
+      "Boiler Deeps lie south. Watch the catwalks \u2014 the steam serpents strike from the mist."
+    ]
+  },
+  {
+    "id": "dialogue_sentry_halden",
+    "lines": [
+      "Boiler Deeps ahead. Stay on the iron and keep an eye on the pressure vents.",
+      "Something big is moving in the Titan Assembly beyond. I've heard it hammering through the floor."
+    ]
+  },
+  {
+    "id": "dialogue_clerk_fenwick",
+    "lines": [
+      "Cinderworks runs on schedules, ledgers and a great deal of steam. Foreman Hester keeps the whole works from shaking apart.",
+      "If you find pressure cores, don't sell them to the scrap bin. The boiler crews need every one they can get."
+    ]
+  },
+  {
+    "id": "dialogue_stoker_gus",
+    "lines": [
+      "Pressure's holding for now. The needle only dances when the deep boilers start up by themselves.",
+      "Ticker's been restless too. Machines know when something's wrong before we do."
     ]
   }
 ]

@@ -286,8 +286,8 @@ export function createOverlays({ root, registry, getState }) {
              <li><kbd>Space</kbd><span>Basic attack with your equipped weapon</span></li>
              <li><kbd>1</kbd><span>First vocation ability</span></li>
              <li><kbd>2</kbd><span>Second vocation ability (unlocks at level 3)</span></li>
-             <li><kbd>3</kbd><span>Drink a Health Potion</span></li>
-             <li><kbd>4</kbd><span>Drink a Mana Potion</span></li>
+             <li><kbd>3</kbd><span>Drink a Health Potion (auto-selects carried tier)</span></li>
+             <li><kbd>4</kbd><span>Drink a Mana Potion (auto-selects carried tier)</span></li>
              <li><kbd>E</kbd><span>Talk, read signs, open chests, rest</span></li>
              <li><kbd>Tab</kbd><span>Cycle attack targets; click an enemy to target</span></li>
              <li><kbd>Esc</kbd><span>Close dialogs and shops</span></li>

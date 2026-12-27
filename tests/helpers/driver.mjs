@@ -177,8 +177,8 @@ function buildDriver(registry, state, events) {
     const ratio = state.player.hp / derived.maxHp;
     const vdef = registry.get("vocations", state.player.vocation);
     // Restore mana when low so casters and healers can keep using abilities.
-    if (derived.maxMp > 0 && state.player.mp / derived.maxMp < 0.25) {
-      for (const potion of ["mana_potion", "greater_mana_potion"]) {
+    if (derived.maxMp > 0 && state.player.mp / derived.maxMp < 0.3) {
+      for (const potion of ["superior_mana_potion", "greater_mana_potion", "mana_potion"]) {
         if (countItem(state.player, potion) > 0) {
           send({ type: "use_item", itemId: potion });
           drainNew();
@@ -197,13 +197,17 @@ function buildDriver(registry, state, events) {
       }
     }
     const missing = derived.maxHp - state.player.hp;
-    const potion = missing >= 60 && countItem(state.player, "greater_health_potion") > 0
-      ? "greater_health_potion"
-      : countItem(state.player, "health_potion") > 0
-        ? "health_potion"
-        : countItem(state.player, "greater_health_potion") > 0
-          ? "greater_health_potion"
-          : null;
+    const potion = missing >= 90 && countItem(state.player, "superior_health_potion") > 0
+      ? "superior_health_potion"
+      : missing >= 55 && countItem(state.player, "greater_health_potion") > 0
+        ? "greater_health_potion"
+        : countItem(state.player, "health_potion") > 0
+          ? "health_potion"
+          : countItem(state.player, "superior_health_potion") > 0
+            ? "superior_health_potion"
+            : countItem(state.player, "greater_health_potion") > 0
+              ? "greater_health_potion"
+              : null;
     if (potion) {
       send({ type: "use_item", itemId: potion });
       drainNew();

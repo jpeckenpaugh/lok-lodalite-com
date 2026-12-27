@@ -523,5 +523,293 @@
         "chance": 1.0
       }
     ]
+  },
+  {
+    "id": "scrap_hound_loot",
+    "gold": {
+      "min": 12,
+      "max": 20
+    },
+    "entries": [
+      {
+        "itemId": "scrap_plate",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "brass_gear",
+        "min": 1,
+        "max": 1,
+        "chance": 0.35
+      },
+      {
+        "itemId": "health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.08
+      }
+    ]
+  },
+  {
+    "id": "coil_crawler_loot",
+    "gold": {
+      "min": 14,
+      "max": 24
+    },
+    "entries": [
+      {
+        "itemId": "coil_wire",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "cinder_crystal",
+        "min": 1,
+        "max": 1,
+        "chance": 0.35
+      },
+      {
+        "itemId": "greater_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.08
+      }
+    ]
+  },
+  {
+    "id": "cinder_wisp_loot",
+    "gold": {
+      "min": 16,
+      "max": 26
+    },
+    "entries": [
+      {
+        "itemId": "cinder_crystal",
+        "min": 1,
+        "max": 1,
+        "chance": 0.9
+      },
+      {
+        "itemId": "greater_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.1
+      }
+    ]
+  },
+  {
+    "id": "slag_golem_loot",
+    "gold": {
+      "min": 24,
+      "max": 36
+    },
+    "entries": [
+      {
+        "itemId": "slag_ingot",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "brass_gear",
+        "min": 1,
+        "max": 1,
+        "chance": 0.5
+      },
+      {
+        "itemId": "greater_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "steam_serpent_loot",
+    "gold": {
+      "min": 26,
+      "max": 40
+    },
+    "entries": [
+      {
+        "itemId": "brass_gear",
+        "min": 1,
+        "max": 1,
+        "chance": 0.9
+      },
+      {
+        "itemId": "coil_wire",
+        "min": 1,
+        "max": 2,
+        "chance": 0.5
+      },
+      {
+        "itemId": "greater_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.1
+      }
+    ]
+  },
+  {
+    "id": "gear_sentinel_loot",
+    "gold": {
+      "min": 30,
+      "max": 48
+    },
+    "entries": [
+      {
+        "itemId": "pressure_core",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "scrap_plate",
+        "min": 1,
+        "max": 2,
+        "chance": 0.8
+      },
+      {
+        "itemId": "greater_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "iron_regent_loot",
+    "gold": {
+      "min": 120,
+      "max": 180
+    },
+    "entries": [
+      {
+        "itemId": "regent_core",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.9
+      }
+    ]
+  },
+  {
+    "id": "cinderworks_chest_loot",
+    "gold": {
+      "min": 25,
+      "max": 40
+    },
+    "entries": [
+      {
+        "itemId": "greater_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "arrows",
+        "min": 15,
+        "max": 15,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "quarry_chest_loot",
+    "gold": {
+      "min": 30,
+      "max": 45
+    },
+    "entries": [
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "arrows",
+        "min": 20,
+        "max": 20,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "foundry_chest_loot",
+    "gold": {
+      "min": 40,
+      "max": 60
+    },
+    "entries": [
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "boiler_chest_loot",
+    "gold": {
+      "min": 55,
+      "max": 80
+    },
+    "entries": [
+      {
+        "itemId": "superior_health_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      },
+      {
+        "itemId": "arrows",
+        "min": 25,
+        "max": 25,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "assembly_chest_loot",
+    "gold": {
+      "min": 80,
+      "max": 120
+    },
+    "entries": [
+      {
+        "itemId": "superior_health_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_mana_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      }
+    ]
   }
 ]

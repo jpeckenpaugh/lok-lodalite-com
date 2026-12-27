@@ -291,5 +291,79 @@
     "role": "flavor",
     "dialogueId": "dialogue_shell_singer_lyric",
     "motion": "playing"
+  },
+  {
+    "id": "foreman_hester",
+    "name": "Foreman Hester",
+    "appearance": "npc_foreman",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_foreman_hester",
+    "motion": "idle"
+  },
+  {
+    "id": "quartermaster_della",
+    "name": "Quartermaster Della",
+    "appearance": "npc_quartermaster",
+    "role": "merchant",
+    "dialogueId": "dialogue_quartermaster_della",
+    "shopId": "cinderworks_supply",
+    "motion": "idle"
+  },
+  {
+    "id": "artificer_brann",
+    "name": "Artificer Brann",
+    "appearance": "npc_artificer",
+    "role": "smith",
+    "dialogueId": "dialogue_artificer_brann",
+    "shopId": "cinderworks_forge",
+    "motion": "working"
+  },
+  {
+    "id": "mender_ysolde",
+    "name": "Mender Ysolde",
+    "appearance": "npc_mender",
+    "role": "temple",
+    "dialogueId": "dialogue_mender_ysolde",
+    "motion": "praying"
+  },
+  {
+    "id": "rigger_otis",
+    "name": "Rigger Otis",
+    "appearance": "npc_rigger",
+    "role": "flavor",
+    "dialogueId": "dialogue_rigger_otis",
+    "motion": "idle"
+  },
+  {
+    "id": "forge_mistress_kael",
+    "name": "Forge-Mistress Kael",
+    "appearance": "npc_forge_mistress",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_forge_mistress_kael",
+    "motion": "working"
+  },
+  {
+    "id": "sentry_halden",
+    "name": "Sentry Halden",
+    "appearance": "npc_sentry",
+    "role": "guard",
+    "dialogueId": "dialogue_sentry_halden",
+    "motion": "idle"
+  },
+  {
+    "id": "clerk_fenwick",
+    "name": "Clerk Fenwick",
+    "appearance": "npc_clerk",
+    "role": "flavor",
+    "dialogueId": "dialogue_clerk_fenwick",
+    "motion": "idle"
+  },
+  {
+    "id": "stoker_gus",
+    "name": "Stoker Gus",
+    "appearance": "npc_stoker",
+    "role": "flavor",
+    "dialogueId": "dialogue_stoker_gus",
+    "motion": "working"
   }
 ]

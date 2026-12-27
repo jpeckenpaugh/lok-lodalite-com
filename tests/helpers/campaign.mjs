@@ -296,3 +296,192 @@ export function runEasternCampaign(registry, vocation, { seed = 4242 } = {}) {
     state,
   };
 }
+
+const SOUTHERN_JUNK = [
+  ...EASTERN_JUNK, "sunken_sigil", "scrap_plate", "brass_gear", "cinder_crystal",
+  "coil_wire", "slag_ingot", "regent_core",
+];
+const OLD_SOUTH_GEAR = [
+  "tideforged_blade", "tidecaller_bow", "stormglass_staff", "reefbreaker_maul",
+  "brineweave_vest", "guardian_shell_shield", "tideglass_charm", "moonfang_charm",
+];
+const SOUTHERN_GEAR = {
+  fighter: ["cindersteel_blade", "slagplate_vest"],
+  archer: ["steamstring_bow", "slagplate_vest"],
+  magician: ["arc_coil_staff", "slagplate_vest"],
+  paladin: ["forgewarden_maul", "aegis_gear_shield", "slagplate_vest"],
+};
+
+export function runSouthernCampaign(registry, vocation, { seed = 4242 } = {}) {
+  const east = runEasternCampaign(registry, vocation, { seed });
+  if (!east.ok) return { ok: false, where: `east: ${east.where}`, vocation, state: east.state };
+  const state = east.state;
+  const d = createDriver(registry, state);
+  const fail = (where, extra = {}) => ({ ok: false, where, vocation, ...extra, state });
+
+  const travel = (transitionId) => {
+    const res = d.goThroughTransition(transitionId);
+    if (!res.ok) return fail(`travel ${transitionId}`, { res });
+    return null;
+  };
+  // Coral Harbor -> Tidewash Marsh -> Saltwind Shore -> Havenreach -> Cinderworks.
+  for (const id of ["to_marsh", "to_shore", "to_town", "south_gate"]) {
+    const err = travel(id);
+    if (err) return err;
+  }
+
+  const sellJunk = (shopId, extra = []) => {
+    for (const itemId of [...SOUTHERN_JUNK, ...extra]) {
+      const quantity = countItem(state.player, itemId);
+      if (quantity > 0) d.send({ type: "shop_sell", shopId, itemId, quantity });
+    }
+  };
+  const buyUp = (shopId, itemId, target) => {
+    while (countItem(state.player, itemId) < target) {
+      const item = registry.get("items", itemId);
+      if (!item || state.player.gold < item.value) break;
+      if (!d.send({ type: "shop_buy", shopId, itemId, quantity: 1 }).ok) break;
+    }
+  };
+  const restock = () => {
+    const talk = d.talkToNpc("artificer_brann");
+    if (!talk.ok) return false;
+    sellJunk("cinderworks_forge", OLD_SOUTH_GEAR);
+    for (const itemId of SOUTHERN_GEAR[vocation]) {
+      if (Object.values(state.player.equipment).includes(itemId) || countItem(state.player, itemId) > 0) continue;
+      const item = registry.get("items", itemId);
+      if (!item) continue;
+      if (state.player.gold >= item.value) {
+        const bought = d.send({ type: "shop_buy", shopId: "cinderworks_forge", itemId, quantity: 1 });
+        if (bought.ok) d.send({ type: "equip", itemId });
+      }
+    }
+    if (state.player.equipment.relic !== "ember_loop_charm" && countItem(state.player, "ember_loop_charm") === 0) {
+      const charm = registry.get("items", "ember_loop_charm");
+      if (charm && state.player.gold >= charm.value) {
+        const bought = d.send({ type: "shop_buy", shopId: "cinderworks_forge", itemId: "ember_loop_charm", quantity: 1 });
+        if (bought.ok) {
+          d.send({ type: "equip", itemId: "ember_loop_charm" });
+          sellJunk("cinderworks_forge", ["tideglass_charm", "moonfang_charm"]);
+        }
+      }
+    }
+    sellJunk("cinderworks_forge", OLD_SOUTH_GEAR);
+    buyUp("cinderworks_forge", "superior_health_potion", 6);
+    if (vocation === "magician" || vocation === "paladin") buyUp("cinderworks_forge", "superior_mana_potion", 5);
+    if (vocation === "archer") buyUp("cinderworks_forge", "arrows", 190);
+    return true;
+  };
+
+  // --- Cinderworks: accept quarry quest, gear up, head south ---
+  let talk = d.talkToNpc("foreman_hester");
+  if (!talk.ok) return fail("talk to Foreman Hester", { talk });
+  let res = d.send({ type: "accept_quest", questId: "south_quarry" });
+  if (!res.ok) return fail("accept south_quarry", { res });
+  if (!restock()) return fail("restock at Artificer Brann");
+
+  let err = travel("to_quarry");
+  if (err) return err;
+  talk = d.talkToNpc("rigger_otis");
+  if (!talk.ok) return fail("talk to Rigger Otis", { talk });
+  let kr = d.killCount("scrap_hound", 4);
+  if (state.dead && !kr.ok) return fail("died to scrap hounds", { kr });
+  if (!kr.ok) return fail("kill scrap hounds", { kr });
+
+  err = travel("to_cinderworks");
+  if (err) return err;
+  talk = d.talkToNpc("foreman_hester");
+  if (!talk.ok) return fail("turn in south_quarry", { talk });
+  res = d.send({ type: "complete_quest", questId: "south_quarry" });
+  if (!res.ok) return fail("complete south_quarry", { res });
+  if (!restock()) return fail("second restock at Artificer Brann");
+  talk = d.talkToNpc("foreman_hester");
+  if (!talk.ok) return fail("talk to Hester for south_foundry", { talk });
+  res = d.send({ type: "accept_quest", questId: "south_foundry" });
+  if (!res.ok) return fail("accept south_foundry", { res });
+
+  // --- Foundry Yard: crawlers and cinder wisps, turn in to Kael ---
+  for (const id of ["to_quarry", "to_foundry"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+  kr = d.killCount("coil_crawler", 4);
+  if (state.dead && !kr.ok) return fail("died to coil crawlers", { kr });
+  if (!kr.ok) return fail("kill coil crawlers", { kr });
+  kr = d.killCount("cinder_wisp", 3);
+  if (state.dead && !kr.ok) return fail("died to cinder wisps", { kr });
+  if (!kr.ok) return fail("kill cinder wisps", { kr });
+  talk = d.talkToNpc("forge_mistress_kael");
+  if (!talk.ok) return fail("turn in south_foundry", { talk });
+  res = d.send({ type: "complete_quest", questId: "south_foundry" });
+  if (!res.ok) return fail("complete south_foundry", { res });
+  talk = d.talkToNpc("forge_mistress_kael");
+  if (!talk.ok) return fail("talk to Kael for south_boiler", { talk });
+  res = d.send({ type: "accept_quest", questId: "south_boiler" });
+  if (!res.ok) return fail("accept south_boiler", { res });
+
+  // Restock in town before descending into the Boiler Deeps.
+  for (const id of ["to_quarry", "to_cinderworks"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+  if (!restock()) return fail("restock before Boiler Deeps");
+  for (const id of ["to_quarry", "to_foundry", "to_boiler"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+
+  // --- Boiler Deeps: serpents, golems and two pressure cores from sentinels ---
+  kr = d.killCount("steam_serpent", 3);
+  if (state.dead && !kr.ok) return fail("died to steam serpents", { kr });
+  if (!kr.ok) return fail("kill steam serpents", { kr });
+  kr = d.killCount("slag_golem", 3);
+  if (state.dead && !kr.ok) return fail("died to slag golems", { kr });
+  if (!kr.ok) return fail("kill slag golems", { kr });
+  kr = d.killCount("gear_sentinel", 2);
+  if (state.dead && !kr.ok) return fail("died to gear sentinels", { kr });
+  if (!kr.ok) return fail("kill gear sentinels", { kr });
+  if (countItem(state.player, "pressure_core") < 2) return fail("missing pressure cores");
+
+  err = travel("to_foundry");
+  if (err) return err;
+  talk = d.talkToNpc("forge_mistress_kael");
+  if (!talk.ok) return fail("turn in south_boiler", { talk });
+  res = d.send({ type: "complete_quest", questId: "south_boiler" });
+  if (!res.ok) return fail("complete south_boiler", { res });
+  talk = d.talkToNpc("forge_mistress_kael");
+  if (!talk.ok) return fail("talk to Kael for south_regent", { talk });
+  res = d.send({ type: "accept_quest", questId: "south_regent" });
+  if (!res.ok) return fail("accept south_regent", { res });
+
+  // --- Titan Assembly: the Iron Regent ---
+  for (const id of ["to_boiler", "to_titan"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+  kr = d.killCount("iron_regent", 1, { maxTicks: 60000 });
+  if (state.dead && !kr.ok) return fail("died to the Iron Regent", { kr });
+  if (!kr.ok) return fail("kill the Iron Regent", { kr });
+  for (const id of ["to_boiler", "to_foundry"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+  talk = d.talkToNpc("forge_mistress_kael");
+  if (!talk.ok) return fail("turn in south_regent", { talk });
+  res = d.send({ type: "complete_quest", questId: "south_regent" });
+  if (!res.ok) return fail("complete south_regent", { res });
+
+  const allTurnedIn = ["south_quarry", "south_foundry", "south_boiler", "south_regent"].every(
+    (id) => state.quests[id]?.status === "turned_in"
+  );
+  return {
+    ok: allTurnedIn && !state.dead,
+    vocation,
+    level: state.player.level,
+    xp: state.player.xp,
+    gold: state.player.gold,
+    hp: state.player.hp,
+    maxHp: getDerivedStats(registry, state.player).maxHp,
+    state,
+  };
+}

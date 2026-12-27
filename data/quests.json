@@ -436,5 +436,241 @@
     "turnedInText": [
       "The tide bells are ringing across Coral Harbor in thanks. The eastern coast belongs to the living again."
     ]
+  },
+  {
+    "id": "south_quarry",
+    "name": "Cinder and Smoke",
+    "summary": "Foreman Hester asks you to clear scrap hounds from Slagfall Quarry and check in with Rigger Otis.",
+    "giverNpcId": "foreman_hester",
+    "turnInNpcId": "foreman_hester",
+    "prerequisites": [
+      "east_hierophant"
+    ],
+    "objectives": [
+      {
+        "id": "clear_hounds",
+        "type": "kill",
+        "targetId": "scrap_hound",
+        "count": 4,
+        "label": "Clear scrap hounds from Slagfall Quarry"
+      },
+      {
+        "id": "meet_otis",
+        "type": "talk",
+        "targetId": "rigger_otis",
+        "count": 1,
+        "label": "Check in with Rigger Otis at the quarry camp"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 950
+      },
+      {
+        "type": "gold",
+        "amount": 95
+      },
+      {
+        "type": "item",
+        "itemId": "superior_health_potion",
+        "quantity": 2
+      }
+    ],
+    "offerText": [
+      "You've the look of someone who can handle a pack of iron-jawed hounds. Slagfall Quarry is just south of the gate, and those scrap hounds have been tearing up the rails.",
+      "Clear four of them, then find Rigger Otis at the quarry camp. He'll tell you what's next."
+    ],
+    "progressText": [
+      "Scrap hounds run in packs along the quarry tracks. Rigger Otis keeps his camp near the middle of the dig."
+    ],
+    "completeText": [
+      "Four hounds down and Otis still has his boots. Good work.",
+      "The noise is coming from the Foundry Yard now. Head east from the quarry and speak with Forge-Mistress Kael \u2014 she needs those crawlers and wisps thinned out."
+    ],
+    "turnedInText": [
+      "Otis will keep the camp kettle on for you. The Foundry Yard is east of the quarry."
+    ]
+  },
+  {
+    "id": "south_foundry",
+    "name": "The Foundry Floor",
+    "summary": "Foreman Hester asks you to clear coil crawlers and cinder wisps from the Foundry Yard and report to Forge-Mistress Kael.",
+    "giverNpcId": "foreman_hester",
+    "turnInNpcId": "forge_mistress_kael",
+    "prerequisites": [
+      "south_quarry"
+    ],
+    "objectives": [
+      {
+        "id": "clear_crawlers",
+        "type": "kill",
+        "targetId": "coil_crawler",
+        "count": 4,
+        "label": "Clear coil crawlers from the Foundry Yard"
+      },
+      {
+        "id": "clear_wisps",
+        "type": "kill",
+        "targetId": "cinder_wisp",
+        "count": 3,
+        "label": "Scatter cinder wisps from the forge vents"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 1300
+      },
+      {
+        "type": "gold",
+        "amount": 120
+      },
+      {
+        "type": "item",
+        "itemId": "superior_health_potion",
+        "quantity": 3
+      },
+      {
+        "type": "item",
+        "itemId": "arrows",
+        "quantity": 25
+      }
+    ],
+    "offerText": [
+      "The Foundry Yard lies east of the quarry. Coil crawlers have taken the floor and cinder wisps are drifting out of the vents.",
+      "Thin them out and report to Forge-Mistress Kael. She's been holding the furnaces with a skeleton crew."
+    ],
+    "progressText": [
+      "Coil crawlers nest around the yard floor. Cinder wisps hover near the forge vents and cast ember bolts from range."
+    ],
+    "completeText": [
+      "So Hester sent you. Good \u2014 the yard's been too hot to work since the crawlers moved in.",
+      "The boiler pumps below are building pressure without anyone touching the valves. We need to go down and see what's driving them."
+    ],
+    "turnedInText": [
+      "The floor crews can work again. Boiler Deeps lie south of the yard."
+    ]
+  },
+  {
+    "id": "south_boiler",
+    "name": "Pressure's Rising",
+    "summary": "Forge-Mistress Kael asks you to clear the Boiler Deeps and recover pressure cores from its gear sentinels.",
+    "giverNpcId": "forge_mistress_kael",
+    "turnInNpcId": "forge_mistress_kael",
+    "prerequisites": [
+      "south_foundry"
+    ],
+    "objectives": [
+      {
+        "id": "clear_serpents",
+        "type": "kill",
+        "targetId": "steam_serpent",
+        "count": 3,
+        "label": "Drive steam serpents from the boiler catwalks"
+      },
+      {
+        "id": "clear_golems",
+        "type": "kill",
+        "targetId": "slag_golem",
+        "count": 3,
+        "label": "Break the slag golems guarding the pumps"
+      },
+      {
+        "id": "gather_cores",
+        "type": "fetch",
+        "itemId": "pressure_core",
+        "count": 2,
+        "consume": true,
+        "label": "Recover pressure cores from gear sentinels"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 1900
+      },
+      {
+        "type": "gold",
+        "amount": 160
+      },
+      {
+        "type": "item",
+        "itemId": "superior_health_potion",
+        "quantity": 4
+      },
+      {
+        "type": "item",
+        "itemId": "superior_mana_potion",
+        "quantity": 3
+      }
+    ],
+    "offerText": [
+      "The Boiler Deeps are south of the yard. Steam serpents prowl the catwalks, slag golems hold the pumps, and gear sentinels carry the pressure cores we need to stabilize the system.",
+      "Bring me three serpents, three golems and two pressure cores. Then we can talk about what's waiting in the Titan Assembly."
+    ],
+    "progressText": [
+      "The steam serpents and gear sentinels are deepest in the Boiler Deeps. Each sentinel carries a pressure core in its chest."
+    ],
+    "completeText": [
+      "Two intact pressure cores... and the catwalks are quiet. That's more than I dared hope for.",
+      "The gauges still climb. Something in the Titan Assembly is drawing the whole works dry. It calls itself the Iron Regent, and it has to be stopped."
+    ],
+    "turnedInText": [
+      "The pumps are steady for the first time in weeks. The Titan Assembly lies east of the Boiler Deeps."
+    ]
+  },
+  {
+    "id": "south_regent",
+    "name": "The Iron Regent",
+    "summary": "Forge-Mistress Kael asks you to enter the Titan Assembly and shut down the Iron Regent.",
+    "giverNpcId": "forge_mistress_kael",
+    "turnInNpcId": "forge_mistress_kael",
+    "prerequisites": [
+      "south_boiler"
+    ],
+    "objectives": [
+      {
+        "id": "slay_regent",
+        "type": "kill",
+        "targetId": "iron_regent",
+        "count": 1,
+        "label": "Defeat the Iron Regent in the Titan Assembly"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 3400
+      },
+      {
+        "type": "gold",
+        "amount": 240
+      },
+      {
+        "type": "item",
+        "itemId": "heart_of_the_forge",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "superior_health_potion",
+        "quantity": 2
+      }
+    ],
+    "offerText": [
+      "The Titan Assembly is the heart of the southern works. The Iron Regent has claimed it and turned every machine down there against us.",
+      "Go east from the Boiler Deeps and shut it down. When it starts to howl and vent, don't stand still."
+    ],
+    "progressText": [
+      "Enter the Titan Assembly east of the Boiler Deeps. The Iron Regent guards the central engine."
+    ],
+    "completeText": [
+      "The whole works just went quiet. You actually did it \u2014 the southern machinery is ours again.",
+      "Take the Heart of the Forge. It's the Regent's own core, and it's still warm. Only the western fairy woods remain sealed beyond Havenreach now."
+    ],
+    "turnedInText": [
+      "The southern boilers are singing steady again. Cinderworks and Havenreach both owe you a debt."
+    ]
   }
 ]

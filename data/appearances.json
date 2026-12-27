@@ -570,5 +570,181 @@
       "accent": "#8ff2ee",
       "detail": "#cfd8e8"
     }
+  },
+  {
+    "id": "scrap_hound",
+    "name": "Scrap Hound",
+    "shape": "wolf",
+    "colors": {
+      "primary": "#8a7058",
+      "secondary": "#4b3b30",
+      "accent": "#e08a4a",
+      "detail": "#ffd27a"
+    }
+  },
+  {
+    "id": "coil_crawler",
+    "name": "Coil Crawler",
+    "shape": "crawler",
+    "colors": {
+      "primary": "#5f7f8a",
+      "secondary": "#2f4852",
+      "accent": "#f2c05a",
+      "detail": "#9af2e8"
+    }
+  },
+  {
+    "id": "cinder_wisp",
+    "name": "Cinder Wisp",
+    "shape": "imp",
+    "colors": {
+      "primary": "#c95a3a",
+      "secondary": "#7a2f24",
+      "accent": "#ffd05a",
+      "detail": "#ffe9a8"
+    }
+  },
+  {
+    "id": "slag_golem",
+    "name": "Slag Golem",
+    "shape": "construct",
+    "colors": {
+      "primary": "#6d5b55",
+      "secondary": "#3d3330",
+      "accent": "#f08a4a",
+      "detail": "#ffd27a"
+    }
+  },
+  {
+    "id": "steam_serpent",
+    "name": "Steam Serpent",
+    "shape": "serpent",
+    "colors": {
+      "primary": "#7a9a9a",
+      "secondary": "#3f5f66",
+      "accent": "#e8c77a",
+      "detail": "#d8fbff"
+    }
+  },
+  {
+    "id": "gear_sentinel",
+    "name": "Gear Sentinel",
+    "shape": "construct",
+    "colors": {
+      "primary": "#8a7a5a",
+      "secondary": "#4a3f32",
+      "accent": "#e0b45c",
+      "detail": "#9ff2ee"
+    }
+  },
+  {
+    "id": "iron_regent",
+    "name": "The Iron Regent",
+    "shape": "titan",
+    "colors": {
+      "primary": "#8d7a6a",
+      "secondary": "#4a3d38",
+      "accent": "#e05a3a",
+      "detail": "#ffd27a"
+    }
+  },
+  {
+    "id": "ticker",
+    "name": "Ticker",
+    "shape": "construct",
+    "colors": {
+      "primary": "#b08a4a",
+      "secondary": "#5f4628",
+      "accent": "#7ff2e0",
+      "detail": "#fff0b0"
+    }
+  },
+  {
+    "id": "npc_foreman",
+    "name": "Foreman",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#8a5a3a",
+      "secondary": "#3f2f25",
+      "accent": "#e0b45c",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_quartermaster",
+    "name": "Quartermaster",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#3f6f78",
+      "secondary": "#253f48",
+      "accent": "#d8b25a",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_artificer",
+    "name": "Artificer",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7a5a46",
+      "secondary": "#3a2c24",
+      "accent": "#e08a4a",
+      "detail": "#d8b08a"
+    }
+  },
+  {
+    "id": "npc_mender",
+    "name": "Mender",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#d8d0bc",
+      "secondary": "#6a7f78",
+      "accent": "#c9a45c",
+      "detail": "#e7cfb0"
+    }
+  },
+  {
+    "id": "npc_rigger",
+    "name": "Rigger",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#8a704a",
+      "secondary": "#4a3928",
+      "accent": "#e0a04a",
+      "detail": "#d0a888"
+    }
+  },
+  {
+    "id": "npc_forge_mistress",
+    "name": "Forge-Mistress",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6a4a42",
+      "secondary": "#302220",
+      "accent": "#e0b45c",
+      "detail": "#d8b090"
+    }
+  },
+  {
+    "id": "npc_sentry",
+    "name": "Sentry",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5a6f78",
+      "secondary": "#30434f",
+      "accent": "#e0a04a",
+      "detail": "#d8b494"
+    }
+  },
+  {
+    "id": "npc_stoker",
+    "name": "Stoker",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6f5a48",
+      "secondary": "#3a3028",
+      "accent": "#e08a4a",
+      "detail": "#c9a280"
+    }
   }
 ]

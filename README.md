@@ -5,7 +5,9 @@ Havenreach, leave by the north gate, fight real-time in the world, bring loot ho
 and push through the northern campaign to level 8 and the Alpha Wolf of Moonfang Ridge.
 Then take the opened East Gate to the coastal campaign — Saltwind Shore, Tidewash Marsh,
 Coral Harbor, Sunken Causeway and Tidebound Hollow — and face the Tidebound Hierophant on
-the way to level 16.
+the way to level 16. Finally, unseal the South Gate and descend into the machine workshops
+of Cinderworks, Slagfall Quarry, Foundry Yard, Boiler Deeps and Titan Assembly to shut down
+the Iron Regent on the way to level 24.
 
 Live destination (GitHub Pages): `https://lok.lodalite.com/` (`CNAME`).
 Everything is **original** code, data, maps and procedural Canvas pixel art under the MIT
@@ -26,7 +28,8 @@ The dev server is needed because the game fetches its JSON content pack (`./data
   Magician (staff, Fire Bolt), Paladin (mace + shield, Minor Heal). You start at level 1
   with working gear, a backpack, potions/gold, and no mandatory draft or tutorial overlay.
 - **Controls:** `WASD`/Arrows move · `Space` attack · `1` first ability · `2` second ability
-  (unlocks at level 3) · `3` health potion · `4` mana potion · `E` talk/read/open/rest ·
+  (unlocks at level 3) · `3` health potion (auto-selects carried tier) · `4` mana potion (auto-selects carried tier) ·
+  `E` talk/read/open/rest ·
   `Tab` cycle target · click an enemy to target · click backpack items to use/equip ·
   `Esc` closes dialogs and opens help. `Sound: On/Off` toggles procedural Web Audio.
   Enemy attacks telegraph with a wind-up bar and target ring — step out of range before it
@@ -39,9 +42,9 @@ The dev server is needed because the game fetches its JSON content pack (`./data
   loot to Tobin in the Trading Post, heal at the Temple of the Dawn, then continue north
   across the Meadows' bridge past the monolith ring and peddler camp, through the Whispering
   Woods camp and mossy stone ring, across the Blackroot Caves stream bridge, and up to
-  Moonfang Ridge's frost ring where the Alpha Wolf enrages at half health. South and West
-  gates remain guarded, sealed previews; the East Gate opens to the eastern coast (the
-  quest chain there unlocks after the Alpha Wolf falls).
+  Moonfang Ridge's frost ring where the Alpha Wolf enrages at half health. The West Gate
+  remains a guarded, sealed preview; the East and South gates open to their regions (their
+  quest chains unlock after the previous campaign's boss falls).
 - **Eastern coast (levels 9–16):** Cross the East Gate to **Saltwind Shore** (crab
   hunting, Harborwarden Lysa, Merchant Maris), follow the boardwalks through **Tidewash
   Marsh** (lurkers, brine wisps, Ferryman Odell) to **Coral Harbor** (Tide-Speaker Nerissa,
@@ -49,6 +52,12 @@ The dev server is needed because the game fetches its JSON content pack (`./data
   Lyric), cross the **Sunken Causeway** (reef eels, sunken sentinels), and enter the
   **Tidebound Hollow** to defeat the enraged Tidebound Hierophant. Four new quests reward
   XP, gold, greater potions, arrows and the Heart of the Tide relic.
+- **Southern works (levels 17–24):** Pass through the South Gate to **Cinderworks**
+  (Foreman Hester, Quartermaster Della, Artificer Brann, the walk-in Steamclinic and the
+  friendly clockwork hound Ticker). Hunt scrap hounds and coil crawlers through **Slagfall
+  Quarry** and **Foundry Yard**, descend into the catwalks and coolant of **Boiler Deeps**
+  for steam serpents, slag golems, gear sentinels and pressure cores, then enter **Titan
+  Assembly** to defeat the **Iron Regent** and claim the Heart of the Forge.
 - **Saving:** Progress saves automatically to `localStorage` under
   `lok.lodalite.com.save.v1`; use **Title** to continue or start over. Reloading a defeated
   save wakes you at the temple.
@@ -66,7 +75,7 @@ through the bottom doorway to return to the street.
 ## Content & architecture
 
 - `data/` — the JSON content pack: tiles, appearances, effects, abilities, items, vocations,
-  loot tables, creatures, NPCs, shops, dialogues, quests, 19 areas, progression. All
+  loot tables, creatures, NPCs, shops, dialogues, quests, 25 areas, progression. All
   definitions have stable IDs and are validated together.
 - `src/content/` — schema constants, registry, validator, browser loader (no DOM in rules).
 - `src/world/` — area grids, collision, deterministic spawn placement, transitions, BFS pathing.
@@ -79,8 +88,8 @@ through the bottom doorway to return to the street.
 - `docs/implementation-contract.md` — interfaces, data schema, commands/events, ownership.
 - `docs/assets.md` — asset provenance (original procedural art; no third-party imports).
 - `tools/validate-content.mjs` — content validation CLI with file/field/ID diagnostics.
-- `tests/` — Node headless systems/route/content/campaign tests (39) and optional browser
-  smoke, full northern journey and eastern coast journey scripts.
+- `tests/` — Node headless systems/route/content/campaign tests (43) and optional browser
+  smoke, full northern journey, eastern coast and southern works journey scripts.
 
 ## Checks
 
@@ -98,6 +107,7 @@ python3 -m http.server 8080
 NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-smoke.mjs
 NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-journey.mjs
 NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-eastern.mjs
+NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-southern.mjs
 ```
 
 `browser-smoke.mjs` checks start/move/sign/help/continue and no console errors.
@@ -105,13 +115,17 @@ NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-eastern.mjs
 death/respawn, real transitions, keyboard combat through the Alpha Wolf, finishing at level 8.
 `browser-eastern.mjs` covers the East Gate, Maris' shop, crab combat, Tidewash Marsh,
 Coral Harbor, the Tide shrine, Calder's forge and no console errors.
+`browser-southern.mjs` covers the South Gate, Hester's quest, Della's supplies, Brann's
+forge, the Steamclinic, superior-potion hotkey fallback, Slagfall Quarry and a scrap hound
+fight with no console errors.
 
 ## Scope of this POC
 
 Playable northern campaign (Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang
-Ridge, levels 1–8) and eastern coastal campaign (Saltwind Shore → Tidewash Marsh → Coral
-Harbor → Sunken Causeway → Tidebound Hollow, levels 9–16), four vocations, real-time combat
-with tactics and telegraphed attacks, loot/economy, two quest chains, two bosses, local
-saves, death/respawn. Deferred by design: southern and western regions (the West fairy
-woods remain a sealed preview), multiplayer, housing, pets, procedural generation, and
-broad mobile/device sweeps.
+Ridge, levels 1–8), eastern coastal campaign (Saltwind Shore → Tidewash Marsh → Coral
+Harbor → Sunken Causeway → Tidebound Hollow, levels 9–16) and southern machine-workshop
+campaign (Cinderworks → Slagfall Quarry → Foundry Yard → Boiler Deeps → Titan Assembly,
+levels 17–24), four vocations, real-time combat with tactics and telegraphed attacks,
+loot/economy, three quest chains, three bosses, local saves, death/respawn. Deferred by
+design: the western fairy woods (the West gate remains a sealed preview), multiplayer,
+housing, pets, procedural generation, and broad mobile/device sweeps.

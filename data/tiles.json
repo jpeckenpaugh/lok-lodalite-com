@@ -163,5 +163,25 @@
     "id": "coral",
     "name": "Coral Reef",
     "walkable": false
+  },
+  {
+    "id": "iron_plate",
+    "name": "Iron Plate",
+    "walkable": true
+  },
+  {
+    "id": "grate",
+    "name": "Iron Grate",
+    "walkable": true
+  },
+  {
+    "id": "rail",
+    "name": "Ore Rail",
+    "walkable": true
+  },
+  {
+    "id": "slag",
+    "name": "Molten Slag",
+    "walkable": false
   }
 ]
