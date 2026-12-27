@@ -1,0 +1,14 @@
+{
+  "name": "lok-lodalite-com",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lokarta — a single-player browser RPG proof of concept for lok.lodalite.com",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node tools/validate-content.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run validate && npm test",
+    "serve": "python3 -m http.server 8080"
+  }
+}

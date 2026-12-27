@@ -1,0 +1,219 @@
+[
+  {
+    "id": "dialogue_captain_orla",
+    "lines": [
+      "The north road is quiet for now. Keep your blade close and your eyes on the tree line.",
+      "If you're looking for work, I keep a board of troubles right here at the gate."
+    ]
+  },
+  {
+    "id": "dialogue_merchant_tobin",
+    "lines": [
+      "Potions, arrows, field rations \u2014 if it fits in a pack, I sell it.",
+      "Bring me anything shiny from the wilds and I'll pay fair coin. Tails, pelts, tusks \u2014 all of it."
+    ]
+  },
+  {
+    "id": "dialogue_smith_hagar",
+    "lines": [
+      "My forge has turned out sturdier steel since the last caravan. Have a look.",
+      "Old gear? I'll buy scrap and good steel alike."
+    ]
+  },
+  {
+    "id": "dialogue_sister_elowen",
+    "lines": [
+      "The Dawn keeps its lamp lit for every traveler who returns through the gate.",
+      "Rest here if you are hurt. No coin is asked of the weary."
+    ]
+  },
+  {
+    "id": "dialogue_innkeeper_merta",
+    "lines": [
+      "The Silver Stag has a warm hearth and a better stew.",
+      "You look like someone who sleeps with one eye on the north road."
+    ]
+  },
+  {
+    "id": "dialogue_guard_borin",
+    "lines": [
+      "East gate is sealed while the coastal levees are checked.",
+      "When it opens, the tide-folk and salt markets of the eastern shore will be a day's walk that way."
+    ]
+  },
+  {
+    "id": "dialogue_guard_sena",
+    "lines": [
+      "South gate stays shut. The machine workshops beyond are no place for a level one blade.",
+      "The watch captain says the gears are stirring again."
+    ]
+  },
+  {
+    "id": "dialogue_guard_pell",
+    "lines": [
+      "West gate's closed. The enchanted woods past it belong to the fairies now.",
+      "Even the road signs have started answering back."
+    ]
+  },
+  {
+    "id": "dialogue_shepherd_ilse",
+    "lines": [
+      "The field rats are bold as brass, nested in the fence corners and bold enough to steal from the storehouse.",
+      "Captain Orla at the north gate sent you? Good. Clear four of them out and tell her the farms are safe again.",
+      "My cousin Holt keeps the farmhouse on the lane, and the old scarecrow hasn't frightened a rat in weeks."
+    ]
+  },
+  {
+    "id": "dialogue_ranger_tamsin",
+    "lines": [
+      "These woods answer every footfall. The wolves have grown bold along the old trail \u2014 Bren's camp is just south of us.",
+      "Past the standing stones lies a cave mouth in the northeast rock face. Whatever you do in there, keep a reliable way back in sight.",
+      "There's an old stone ring northwest of here, off the trail. Quiet, mossy, and easy to miss if you only watch the path."
+    ]
+  },
+  {
+    "id": "dialogue_miner_bram",
+    "lines": [
+      "Lost my lantern to the crawlers and my nerve right after. Glad to see a friendly face \u2014 mind the bridge, the stream runs cold.",
+      "Their nests glow with glowcap. Fetch some if you can \u2014 and clear the crawlers off the north tunnel."
+    ]
+  },
+  {
+    "id": "dialogue_warden_corwin",
+    "lines": [
+      "Moonfang Ridge. The alpha's howl has kept the whole ridge awake for a fortnight \u2014 Scout Maddox can tell you how it fights.",
+      "If you're the one who cleared the caves, you might be the one to end it. Rest by the fire first."
+    ]
+  },
+  {
+    "id": "dialogue_elder_marlow",
+    "lines": [
+      "Havenreach has stood at these crossroads for three hundred years. The old folk say the four gates were built facing four different seas.",
+      "The Temple of the Dawn lies west along the north lane, the Guildhall and trading post beyond the square, and Hagar's forge and the Silver Stag watch the southern road.",
+      "If you mean to walk the north road, speak with Captain Orla by the north gate. Silverbrook Farms lie just beyond the wall."
+    ]
+  },
+  {
+    "id": "dialogue_baker_bess",
+    "lines": [
+      "Fresh loaves in the morning, day-old loaves for the road \u2014 either way, you'll want to stop at Tobin's counter before you head north.",
+      "The farmers can barely keep their grain from the field rats. Captain Orla at the north gate is looking for anyone with a steady sword arm."
+    ]
+  },
+  {
+    "id": "dialogue_child_nell",
+    "lines": [
+      "I saw the fountain sparkle this morning! Gran says a coin tossed in brings luck, but I only have buttons.",
+      "Have you seen the big wolf? Toby says it lives up on the ridge where the old standing stones are. I'm not allowed past the gate anyway."
+    ]
+  },
+  {
+    "id": "dialogue_stablehand_toby",
+    "lines": [
+      "The north road's decent enough for a cart as far as the farms, then the lanes narrow and the wildlife gets bold.",
+      "Boars don't care for company and wolves hunt in packs. If you hear teeth in the pines, that's Ranger Tamsin's stretch \u2014 she'll know what's what."
+    ]
+  },
+  {
+    "id": "dialogue_herbalist_mae",
+    "lines": [
+      "The temple sisters tend the spirit; I tend the garden. Lavender for calm, comfrey for bruises, and a prayer for everything else.",
+      "Glowcap only grows in damp dark places \u2014 Blackroot Caves, if the miners' stories are true. The crawlers there hoard it on their nests."
+    ]
+  },
+  {
+    "id": "dialogue_acolyte_fenn",
+    "lines": [
+      "The Dawn never asks a coin of the wounded. Sister Elowen keeps the altar lit day and night \u2014 rest here whenever you are hurt.",
+      "Walk in the light, traveler. Even in the dark tunnels beyond the farms, a small flame is enough to find the way home."
+    ]
+  },
+  {
+    "id": "dialogue_clerk_sylvie",
+    "lines": [
+      "Tobin keeps us busy sorting potions, arrows and traveler's odds and ends. He buys pelts, tusks and tails too \u2014 fair rates, no haggling.",
+      "The northern traders still murmur about the eastern coast. Tobin says when the tide gates open, Havenreach's market will double in a season."
+    ]
+  },
+  {
+    "id": "dialogue_apprentice_pip",
+    "lines": [
+      "Master Hagar says I'm not to touch the good steel until I can keep the bellows steady. One day I'll forge a sword for a hero!",
+      "He sells sturdy blades and armor \u2014 if your gear's looking worn, bring your coin to the counter. And mind the sparks."
+    ]
+  },
+  {
+    "id": "dialogue_bard_wren",
+    "lines": [
+      "Four gates, four winds, four stories \u2014 I'll sing them all for a copper and a warm corner by the hearth.",
+      "They say Moonfang Ridge keeps the oldest stones in the north. A wolf as grey as moonlight guards them, and the coast beyond hides sea-folk in the mist."
+    ]
+  },
+  {
+    "id": "dialogue_traveler_garrick",
+    "lines": [
+      "I carried letters up from the coast before the tide gates closed. You can smell salt on the east wind some mornings.",
+      "The watch keeps the other gates sealed for now. When they open, I'd wager the first road east will be paved in sea-trade and old songs."
+    ]
+  },
+  {
+    "id": "dialogue_guildmaster_edric",
+    "lines": [
+      "The Guildhall keeps the watch rosters, road maps and honest work for travelers. Our board by the wall lists what the north road needs.",
+      "Find Captain Orla outside the north gate for the watch's business. If you're heading beyond the farms, Ranger Tamsin and the cave miner make good guides."
+    ]
+  },
+  {
+    "id": "dialogue_guild_scout_lyra",
+    "lines": [
+      "Fresh tracks came down from Moonfang Ridge last night. The alpha is bold, and the ridge imps are restless.",
+      "Blackroot Caves are the only safe way through the high country. Keep a reliable way back in sight, and don't let the crawlers corner you."
+    ]
+  },
+  {
+    "id": "dialogue_banker_quill",
+    "lines": [
+      "Coin is safest where the ledgers are kept. We hold merchant accounts here, though a traveling adventurer need only keep their purse close.",
+      "When the eastern tide gates open, this bank will need a second vault. Sea-trade caravans are already asking about the north road's safety."
+    ]
+  },
+  {
+    "id": "dialogue_teller_odile",
+    "lines": [
+      "Every coin is counted twice and written once. You'd be surprised how many fortunes pass through Havenreach without ever leaving the ledger.",
+      "The temple takes nothing for healing, and the watch pays honest coin for cleared roads. Spend wisely out there."
+    ]
+  },
+  {
+    "id": "dialogue_farmer_holt",
+    "lines": [
+      "Ilse's out with the flock, but this farmhouse is always open to honest travelers. Warm your hands at the hearth.",
+      "The field rats have been at our grain since the old scarecrow fell over. Captain Orla's offer still stands, I'd wager.",
+      "If you're heading north, mind the stray boy on the lane \u2014 he's forever chasing rabbits toward the meadows."
+    ]
+  },
+  {
+    "id": "dialogue_peddler_lorcan",
+    "lines": [
+      "Lorcan's the name \u2014 pots, pins, ribbons and rumors, all carried on my back. No shop today, just a fire and a story.",
+      "The old stones west of the stream hum when the wind turns. Some say they mark the road to the ridge, if you can read them.",
+      "Cross the bridge north of here, then follow the trail through the Whispering Woods. Ranger Tamsin keeps the trail; she'll know the way to the caves."
+    ]
+  },
+  {
+    "id": "dialogue_woodcutter_bren",
+    "lines": [
+      "The pines whisper louder when the wolves are restless. I keep my axe sharp and my campfire between me and the dark.",
+      "Four wolves prowling the west clearing is too many. The ranger's looking for someone to thin them out, then the cave mouth lies northeast.",
+      "There's an old stone ring up northwest, away from the trail. Strange place \u2014 I leave offerings of mushrooms and keep to my wood."
+    ]
+  },
+  {
+    "id": "dialogue_ridge_scout_maddox",
+    "lines": [
+      "Warden Corwin's fire is the only warm thing on this ridge. The rest is wind, stone, and the old monoliths.",
+      "The Alpha Wolf hunts the standing stones north of camp. Watch its shoulders \u2014 when it coils low, it's about to lunge. Don't stand still.",
+      "When it drops low and howls, it fights harder. Put your back to open ground and keep a potion in reach."
+    ]
+  }
+]

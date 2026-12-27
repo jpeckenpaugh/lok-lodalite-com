@@ -1,0 +1,3160 @@
+[
+  {
+    "id": "havenreach",
+    "name": "Havenreach",
+    "region": "town",
+    "safe": true,
+    "theme": "town",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 the town watch guards every wall",
+    "ambientText": "Cobbles ring with cart wheels and trade talk beneath the lanterns of Market Square.",
+    "map": [
+      "######################G#####################",
+      "#.....................=....................#",
+      "#.TT..................=..................TT#",
+      "#.T..WWWWWWWWW.WWWWW..=..WWWWWWW..WWWWWWWT.#",
+      "#....WWWWWWWWW.WWWWW..=..WWWWWWW..WWWWWWW..#",
+      "#....WWWWWWWWW.WWWWW..=..WWWWWWW..WWWWWWW..#",
+      "#....WWWWWWWWW.WWWWW.L=L.WWWWWWW..WWWWWWW..#",
+      "#....WWWWDWWWW.WWDWW..=..WWWDWWW..WWWDWWW..#",
+      "#...=====================================..#",
+      "#.T......x.x,,,,T.....=...x...x.x.........T#",
+      "#.TTWWWWWWW,x,,,,....L=L.......WWWWWWW....T#",
+      "#..xWWWWWWWT,,,,T.....=.......xWWWWWWW.....#",
+      "#.x.WWWWWWW......SSSSSSSSSSS..xWWWWWWW.....#",
+      "#...WWWWWWW.....LSSSSSSSSBBSL..WWWWWWW.....#",
+      "#.L.WWWDWWW......SSSSOOSSSSS...WWWDWWW...L.#",
+      "#...=======.T....SSSSOOSSSxS...=======x....#",
+      "G================SSSSSSSSSSS===============G",
+      "#................SxSSSSSSSSS...............#",
+      "#................SSSSSSSSSSS...............#",
+      "#.............T.LSBBSSSSSSSSL.T............#",
+      "#................SSSSSSSSSSS...............#",
+      "#...WWWWWW............=........WWWWWW......#",
+      "#...WWWWWW...........L=L.......WWWWWW......#",
+      "#...WWWWWW............=........WWWWWW......#",
+      "#...WWWWWW............=........WWWWWW......#",
+      "#..=======================================.#",
+      "#.TT,,,,,,T,T.........=...............,,,,T#",
+      "#.,,~~~~~,,x,.........=...............,T,T,#",
+      "#.,,~~~~~x,,,.........=...............,,,,,#",
+      "#.T,~~~~~,,,T.........=...............,T,T,#",
+      "#....................L=L..............,,,,,#",
+      "######################G#####################"
+    ],
+    "legend": {
+      "#": "wall",
+      ".": "grass",
+      ",": "meadow",
+      "=": "cobble",
+      "S": "stone_floor",
+      "D": "doorway",
+      "G": "gate",
+      "W": "roof",
+      "~": "water",
+      "T": "tree",
+      "f": "fence",
+      "h": "hedge",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 23,
+      "y": 15
+    },
+    "respawn": {
+      "x": 9,
+      "y": 8
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "captain_orla",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "npcId": "guard_borin",
+        "x": 41,
+        "y": 15
+      },
+      {
+        "npcId": "guard_sena",
+        "x": 21,
+        "y": 29
+      },
+      {
+        "npcId": "guard_pell",
+        "x": 2,
+        "y": 15
+      },
+      {
+        "npcId": "elder_marlow",
+        "x": 13,
+        "y": 10
+      },
+      {
+        "npcId": "baker_bess",
+        "x": 25,
+        "y": 12
+      },
+      {
+        "npcId": "child_nell",
+        "x": 25,
+        "y": 19
+      },
+      {
+        "npcId": "stablehand_toby",
+        "x": 38,
+        "y": 24
+      },
+      {
+        "npcId": "herbalist_mae",
+        "x": 6,
+        "y": 9
+      }
+    ],
+    "objects": [
+      {
+        "id": "havenreach_notice",
+        "type": "sign",
+        "name": "Havenreach Notice Board",
+        "x": 24,
+        "y": 15,
+        "lines": [
+          "HAVENREACH \u2014 MARKET SQUARE. North gate: Silverbrook Farms and the northern road.",
+          "North lane, west to east: Temple of the Dawn (healing), Havenreach Guildhall, Tobin's Trading Post (supplies), Bank of Havenreach.",
+          "South side: The Silver Stag inn west of the square, Hagar's Forge east of it. East, South and West gates are sealed by order of the watch."
+        ]
+      },
+      {
+        "id": "north_road_sign",
+        "type": "sign",
+        "name": "North Road Sign",
+        "x": 23,
+        "y": 2,
+        "lines": [
+          "NORTH GATE \u2014 Silverbrook Farms. Shepherd Ilse keeps her flock past the south fence line.",
+          "Mind the field rats in the crop rows. They bite."
+        ]
+      },
+      {
+        "id": "market_sign",
+        "type": "sign",
+        "name": "Market Square Board",
+        "x": 27,
+        "y": 13,
+        "lines": [
+          "MARKET SQUARE \u2014 Fresh stalls under the lanterns. Tobin's Trading Post is north-east; Hagar's Forge is south-east.",
+          "Temple of the Dawn is west along the north lane. The Silver Stag inn lies south-west."
+        ]
+      },
+      {
+        "id": "east_gate_sign",
+        "type": "sign",
+        "name": "East Gate Notice",
+        "x": 41,
+        "y": 17,
+        "lines": [
+          "EAST GATE \u2014 Closed by order of the watch while the coastal levees are inspected.",
+          "The eastern coast and its tide markets await a later expedition."
+        ]
+      },
+      {
+        "id": "south_gate_sign",
+        "type": "sign",
+        "name": "South Gate Notice",
+        "x": 23,
+        "y": 29,
+        "lines": [
+          "SOUTH GATE \u2014 Barred. The machine workshops beyond are not yet open to travelers."
+        ]
+      },
+      {
+        "id": "west_gate_sign",
+        "type": "sign",
+        "name": "West Gate Notice",
+        "x": 2,
+        "y": 17,
+        "lines": [
+          "WEST GATE \u2014 Sealed. The enchanted woods belong to the fairies now."
+        ]
+      },
+      {
+        "id": "temple_plaque",
+        "type": "sign",
+        "name": "Temple Plaque",
+        "x": 10,
+        "y": 9,
+        "lines": [
+          "TEMPLE OF THE DAWN \u2014 'Come in from the dark.'",
+          "Sister Elowen offers healing to any traveler, without coin."
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "north_gate",
+        "x": 22,
+        "y": 0,
+        "label": "North Gate \u2014 Silverbrook Farms",
+        "target": {
+          "area": "farms",
+          "x": 16,
+          "y": 22
+        }
+      },
+      {
+        "id": "east_gate",
+        "x": 43,
+        "y": 16,
+        "label": "East Gate \u2014 Sealed",
+        "blocked": true,
+        "blockedText": "The East Gate is sealed while the coastal levees are inspected. The eastern coast awaits a later expedition.",
+        "target": {
+          "area": "havenreach",
+          "x": 41,
+          "y": 16
+        }
+      },
+      {
+        "id": "south_gate",
+        "x": 22,
+        "y": 31,
+        "label": "South Gate \u2014 Sealed",
+        "blocked": true,
+        "blockedText": "The South Gate is barred. Beyond it lie the machine workshops \u2014 not yet open in this expedition.",
+        "target": {
+          "area": "havenreach",
+          "x": 22,
+          "y": 29
+        }
+      },
+      {
+        "id": "west_gate",
+        "x": 0,
+        "y": 16,
+        "label": "West Gate \u2014 Sealed",
+        "blocked": true,
+        "blockedText": "The West Gate is sealed. The fairy woods beyond are closed to travelers for now.",
+        "target": {
+          "area": "havenreach",
+          "x": 2,
+          "y": 16
+        }
+      },
+      {
+        "id": "door_temple",
+        "x": 9,
+        "y": 7,
+        "label": "Enter the Temple of the Dawn",
+        "target": {
+          "area": "havenreach_temple",
+          "x": 15,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_guild",
+        "x": 17,
+        "y": 7,
+        "label": "Enter the Guildhall",
+        "target": {
+          "area": "havenreach_guild",
+          "x": 15,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_trade",
+        "x": 28,
+        "y": 7,
+        "label": "Enter Tobin's Trading Post",
+        "target": {
+          "area": "havenreach_trade",
+          "x": 15,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_bank",
+        "x": 37,
+        "y": 7,
+        "label": "Enter the Bank of Havenreach",
+        "target": {
+          "area": "havenreach_bank",
+          "x": 15,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_inn",
+        "x": 7,
+        "y": 14,
+        "label": "Enter The Silver Stag",
+        "target": {
+          "area": "havenreach_inn",
+          "x": 15,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_forge",
+        "x": 34,
+        "y": 14,
+        "label": "Enter Hagar's Forge",
+        "target": {
+          "area": "havenreach_forge",
+          "x": 15,
+          "y": 14
+        }
+      }
+    ],
+    "buildings": [
+      {
+        "id": "temple",
+        "name": "Temple of the Dawn",
+        "style": "temple",
+        "x": 5,
+        "y": 3,
+        "w": 9,
+        "h": 5,
+        "door": {
+          "x": 9,
+          "y": 7
+        },
+        "roof": "#5f70a8"
+      },
+      {
+        "id": "guild",
+        "name": "Havenreach Guildhall",
+        "style": "guild",
+        "x": 15,
+        "y": 3,
+        "w": 5,
+        "h": 5,
+        "door": {
+          "x": 17,
+          "y": 7
+        },
+        "roof": "#3f5a78"
+      },
+      {
+        "id": "trade",
+        "name": "Tobin's Trading Post",
+        "style": "trade",
+        "x": 25,
+        "y": 3,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 28,
+          "y": 7
+        },
+        "roof": "#4e8f6a"
+      },
+      {
+        "id": "bank",
+        "name": "Bank of Havenreach",
+        "style": "bank",
+        "x": 34,
+        "y": 3,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 37,
+          "y": 7
+        },
+        "roof": "#3f6470"
+      },
+      {
+        "id": "inn",
+        "name": "The Silver Stag",
+        "style": "inn",
+        "x": 4,
+        "y": 10,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 14
+        },
+        "roof": "#a8543c"
+      },
+      {
+        "id": "forge",
+        "name": "Hagar's Forge",
+        "style": "forge",
+        "x": 31,
+        "y": 10,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 34,
+          "y": 14
+        },
+        "roof": "#4a5263"
+      },
+      {
+        "id": "cottage_west",
+        "name": "Thatcher's Cottage",
+        "style": "house",
+        "x": 4,
+        "y": 21,
+        "w": 6,
+        "h": 4,
+        "door": {
+          "x": 6,
+          "y": 24
+        },
+        "roof": "#b06a3f"
+      },
+      {
+        "id": "cottage_east",
+        "name": "Weaver's Cottage",
+        "style": "house",
+        "x": 31,
+        "y": 21,
+        "w": 6,
+        "h": 4,
+        "door": {
+          "x": 34,
+          "y": 24
+        },
+        "roof": "#8d5a78"
+      }
+    ],
+    "props": [
+      {
+        "id": "temple_statue",
+        "type": "statue",
+        "x": 9,
+        "y": 9
+      },
+      {
+        "id": "garden_bench",
+        "type": "bench",
+        "x": 12,
+        "y": 10
+      },
+      {
+        "id": "garden_planter",
+        "type": "planter",
+        "x": 11,
+        "y": 9
+      },
+      {
+        "id": "inn_planter",
+        "type": "planter",
+        "x": 3,
+        "y": 11
+      },
+      {
+        "id": "trade_barrel_a",
+        "type": "barrel",
+        "x": 26,
+        "y": 9
+      },
+      {
+        "id": "trade_crate_a",
+        "type": "crate",
+        "x": 30,
+        "y": 9
+      },
+      {
+        "id": "trade_barrel_b",
+        "type": "barrel",
+        "x": 32,
+        "y": 9
+      },
+      {
+        "id": "forge_crate_a",
+        "type": "crate",
+        "x": 30,
+        "y": 11
+      },
+      {
+        "id": "forge_barrel_a",
+        "type": "barrel",
+        "x": 30,
+        "y": 12
+      },
+      {
+        "id": "forge_trough",
+        "type": "trough",
+        "x": 38,
+        "y": 15
+      },
+      {
+        "id": "west_cart",
+        "type": "cart",
+        "x": 2,
+        "y": 12
+      },
+      {
+        "id": "plaza_bench_a",
+        "type": "bench",
+        "x": 18,
+        "y": 17
+      },
+      {
+        "id": "plaza_bench_b",
+        "type": "bench",
+        "x": 26,
+        "y": 15
+      },
+      {
+        "id": "park_bench",
+        "type": "bench",
+        "x": 9,
+        "y": 28
+      },
+      {
+        "id": "park_well",
+        "type": "well",
+        "x": 11,
+        "y": 27
+      }
+    ]
+  },
+  {
+    "id": "havenreach_temple",
+    "name": "Temple of the Dawn",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_temple",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Warm candlelight pools across worn flagstones. The air smells of beeswax and rain.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSxSSSSSSSSSSSSxSSSSSSS#",
+      "#SSSSSSSSxSSSxSxSxSSxSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSxxxxCCSxxxxSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSxxxxCCSxxxxSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSxSxxxxCCSxxxxxSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSxSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "sister_elowen",
+        "x": 15,
+        "y": 5
+      },
+      {
+        "npcId": "acolyte_fenn",
+        "x": 12,
+        "y": 5
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "havenreach_temple_altar_0",
+        "type": "altar",
+        "x": 15,
+        "y": 4
+      },
+      {
+        "id": "havenreach_temple_candle_stand_1",
+        "type": "candle_stand",
+        "x": 13,
+        "y": 4
+      },
+      {
+        "id": "havenreach_temple_candle_stand_2",
+        "type": "candle_stand",
+        "x": 17,
+        "y": 4
+      },
+      {
+        "id": "havenreach_temple_statue_3",
+        "type": "statue",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "havenreach_temple_statue_4",
+        "type": "statue",
+        "x": 20,
+        "y": 4
+      },
+      {
+        "id": "havenreach_temple_banner_5",
+        "type": "banner",
+        "x": 8,
+        "y": 3
+      },
+      {
+        "id": "havenreach_temple_banner_6",
+        "type": "banner",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "havenreach_temple_pew_7",
+        "type": "pew",
+        "x": 10,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_8",
+        "type": "pew",
+        "x": 11,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_9",
+        "type": "pew",
+        "x": 12,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_10",
+        "type": "pew",
+        "x": 13,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_11",
+        "type": "pew",
+        "x": 17,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_12",
+        "type": "pew",
+        "x": 18,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_13",
+        "type": "pew",
+        "x": 19,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_14",
+        "type": "pew",
+        "x": 20,
+        "y": 7
+      },
+      {
+        "id": "havenreach_temple_pew_15",
+        "type": "pew",
+        "x": 10,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_16",
+        "type": "pew",
+        "x": 11,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_17",
+        "type": "pew",
+        "x": 12,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_18",
+        "type": "pew",
+        "x": 13,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_19",
+        "type": "pew",
+        "x": 17,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_20",
+        "type": "pew",
+        "x": 18,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_21",
+        "type": "pew",
+        "x": 19,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_22",
+        "type": "pew",
+        "x": 20,
+        "y": 9
+      },
+      {
+        "id": "havenreach_temple_pew_23",
+        "type": "pew",
+        "x": 10,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_24",
+        "type": "pew",
+        "x": 11,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_25",
+        "type": "pew",
+        "x": 12,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_26",
+        "type": "pew",
+        "x": 13,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_27",
+        "type": "pew",
+        "x": 17,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_28",
+        "type": "pew",
+        "x": 18,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_29",
+        "type": "pew",
+        "x": 19,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_pew_30",
+        "type": "pew",
+        "x": 20,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_plant_31",
+        "type": "plant",
+        "x": 8,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_plant_32",
+        "type": "plant",
+        "x": 21,
+        "y": 11
+      },
+      {
+        "id": "havenreach_temple_candle_stand_33",
+        "type": "candle_stand",
+        "x": 22,
+        "y": 13
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_temple",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 9,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "havenreach_trade",
+    "name": "Tobin's Trading Post",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_wood",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Shelves of tonics, coils of rope and neatly fletched arrows crowd every wall.",
+    "map": [
+      "##############################",
+      "#............................#",
+      "#............................#",
+      "#.......xxxx......xxxx.......#",
+      "#............................#",
+      "#......x..............x......#",
+      "#......x...xxxx.xxx...x......#",
+      "#..............C.............#",
+      "#......x.......C.............#",
+      "#..............C....x........#",
+      "#..............C.............#",
+      "#.......x......C......x......#",
+      "#.......xx.....C.....x.......#",
+      "#..............C.............#",
+      "#............................#",
+      "#............................#",
+      "#............................#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "merchant_tobin",
+        "x": 15,
+        "y": 5
+      },
+      {
+        "npcId": "clerk_sylvie",
+        "x": 19,
+        "y": 8
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "havenreach_trade_counter_0",
+        "type": "counter",
+        "x": 11,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_1",
+        "type": "counter",
+        "x": 12,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_2",
+        "type": "counter",
+        "x": 13,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_3",
+        "type": "counter",
+        "x": 14,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_4",
+        "type": "counter",
+        "x": 16,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_5",
+        "type": "counter",
+        "x": 17,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_counter_6",
+        "type": "counter",
+        "x": 18,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_shelf_7",
+        "type": "shelf",
+        "x": 8,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_8",
+        "type": "shelf",
+        "x": 9,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_9",
+        "type": "shelf",
+        "x": 10,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_10",
+        "type": "shelf",
+        "x": 11,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_11",
+        "type": "shelf",
+        "x": 18,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_12",
+        "type": "shelf",
+        "x": 19,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_13",
+        "type": "shelf",
+        "x": 20,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_14",
+        "type": "shelf",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "havenreach_trade_shelf_15",
+        "type": "shelf",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "id": "havenreach_trade_shelf_16",
+        "type": "shelf",
+        "x": 7,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_shelf_17",
+        "type": "shelf",
+        "x": 22,
+        "y": 5
+      },
+      {
+        "id": "havenreach_trade_shelf_18",
+        "type": "shelf",
+        "x": 22,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_barrel_19",
+        "type": "barrel",
+        "x": 8,
+        "y": 12
+      },
+      {
+        "id": "havenreach_trade_barrel_20",
+        "type": "barrel",
+        "x": 9,
+        "y": 12
+      },
+      {
+        "id": "havenreach_trade_barrel_21",
+        "type": "barrel",
+        "x": 22,
+        "y": 11
+      },
+      {
+        "id": "havenreach_trade_crate_22",
+        "type": "crate",
+        "x": 8,
+        "y": 11
+      },
+      {
+        "id": "havenreach_trade_crate_23",
+        "type": "crate",
+        "x": 21,
+        "y": 12
+      },
+      {
+        "id": "havenreach_trade_candle_stand_24",
+        "type": "candle_stand",
+        "x": 7,
+        "y": 8
+      },
+      {
+        "id": "havenreach_trade_table_25",
+        "type": "table",
+        "x": 20,
+        "y": 9
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_trade",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 28,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "havenreach_forge",
+    "name": "Hagar's Forge",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_forge",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Heat rolls from the forge in slow waves. Sparks hiss and settle on the stone.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSxxSSSSSSSSSxxSSSSSSS#",
+      "#SSSSSSSSxxSSSSSSxSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSxSSSSSSSSSSSSSSS#",
+      "#SSSSSSxSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSxSSSSSSS#",
+      "#SSSSSSSxxSSSSSCSSSxSSxSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "smith_hagar",
+        "x": 15,
+        "y": 6
+      },
+      {
+        "npcId": "apprentice_pip",
+        "x": 19,
+        "y": 7
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "havenreach_forge_forge_0",
+        "type": "forge",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "havenreach_forge_forge_1",
+        "type": "forge",
+        "x": 10,
+        "y": 4
+      },
+      {
+        "id": "havenreach_forge_forge_2",
+        "type": "forge",
+        "x": 9,
+        "y": 5
+      },
+      {
+        "id": "havenreach_forge_forge_3",
+        "type": "forge",
+        "x": 10,
+        "y": 5
+      },
+      {
+        "id": "havenreach_forge_anvil_4",
+        "type": "anvil",
+        "x": 13,
+        "y": 6
+      },
+      {
+        "id": "havenreach_forge_weapon_rack_5",
+        "type": "weapon_rack",
+        "x": 20,
+        "y": 4
+      },
+      {
+        "id": "havenreach_forge_weapon_rack_6",
+        "type": "weapon_rack",
+        "x": 21,
+        "y": 4
+      },
+      {
+        "id": "havenreach_forge_trough_7",
+        "type": "trough",
+        "x": 17,
+        "y": 5
+      },
+      {
+        "id": "havenreach_forge_crate_8",
+        "type": "crate",
+        "x": 8,
+        "y": 10
+      },
+      {
+        "id": "havenreach_forge_crate_9",
+        "type": "crate",
+        "x": 9,
+        "y": 10
+      },
+      {
+        "id": "havenreach_forge_barrel_10",
+        "type": "barrel",
+        "x": 21,
+        "y": 9
+      },
+      {
+        "id": "havenreach_forge_barrel_11",
+        "type": "barrel",
+        "x": 22,
+        "y": 10
+      },
+      {
+        "id": "havenreach_forge_table_12",
+        "type": "table",
+        "x": 19,
+        "y": 10
+      },
+      {
+        "id": "havenreach_forge_candle_stand_13",
+        "type": "candle_stand",
+        "x": 7,
+        "y": 7
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_forge",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 34,
+          "y": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "havenreach_inn",
+    "name": "The Silver Stag",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_wood",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "A peat fire crackles in the hearth. Mugs clink and someone tunes a lute near the bar.",
+    "map": [
+      "##############################",
+      "#............................#",
+      "#............................#",
+      "#...................xx.......#",
+      "#......xxx...................#",
+      "#............................#",
+      "#.......xxxx.xx..............#",
+      "#......x.......C......x......#",
+      "#.......x......C.............#",
+      "#........x.....C...x.........#",
+      "#......xxxx....C..xxx........#",
+      "#........x.....C...x.........#",
+      "#..............C.............#",
+      "#......x.......C......x......#",
+      "#..............C.............#",
+      "#............................#",
+      "#............................#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "innkeeper_merta",
+        "x": 12,
+        "y": 5
+      },
+      {
+        "npcId": "bard_wren",
+        "x": 20,
+        "y": 5
+      },
+      {
+        "npcId": "traveler_garrick",
+        "x": 10,
+        "y": 9
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "havenreach_inn_counter_0",
+        "type": "counter",
+        "x": 8,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_counter_1",
+        "type": "counter",
+        "x": 9,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_counter_2",
+        "type": "counter",
+        "x": 10,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_counter_3",
+        "type": "counter",
+        "x": 11,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_counter_4",
+        "type": "counter",
+        "x": 13,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_counter_5",
+        "type": "counter",
+        "x": 14,
+        "y": 6
+      },
+      {
+        "id": "havenreach_inn_shelf_6",
+        "type": "shelf",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "id": "havenreach_inn_shelf_7",
+        "type": "shelf",
+        "x": 8,
+        "y": 4
+      },
+      {
+        "id": "havenreach_inn_shelf_8",
+        "type": "shelf",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "havenreach_inn_barrel_9",
+        "type": "barrel",
+        "x": 7,
+        "y": 7
+      },
+      {
+        "id": "havenreach_inn_barrel_10",
+        "type": "barrel",
+        "x": 8,
+        "y": 8
+      },
+      {
+        "id": "havenreach_inn_crate_11",
+        "type": "crate",
+        "x": 22,
+        "y": 7
+      },
+      {
+        "id": "havenreach_inn_hearth_12",
+        "type": "hearth",
+        "x": 20,
+        "y": 3
+      },
+      {
+        "id": "havenreach_inn_hearth_13",
+        "type": "hearth",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "havenreach_inn_table_14",
+        "type": "table",
+        "x": 9,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_15",
+        "type": "stool",
+        "x": 8,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_16",
+        "type": "stool",
+        "x": 10,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_17",
+        "type": "stool",
+        "x": 9,
+        "y": 9
+      },
+      {
+        "id": "havenreach_inn_stool_18",
+        "type": "stool",
+        "x": 9,
+        "y": 11
+      },
+      {
+        "id": "havenreach_inn_table_19",
+        "type": "table",
+        "x": 19,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_20",
+        "type": "stool",
+        "x": 18,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_21",
+        "type": "stool",
+        "x": 20,
+        "y": 10
+      },
+      {
+        "id": "havenreach_inn_stool_22",
+        "type": "stool",
+        "x": 19,
+        "y": 9
+      },
+      {
+        "id": "havenreach_inn_stool_23",
+        "type": "stool",
+        "x": 19,
+        "y": 11
+      },
+      {
+        "id": "havenreach_inn_plant_24",
+        "type": "plant",
+        "x": 22,
+        "y": 13
+      },
+      {
+        "id": "havenreach_inn_plant_25",
+        "type": "plant",
+        "x": 7,
+        "y": 13
+      },
+      {
+        "id": "havenreach_inn_candle_stand_26",
+        "type": "candle_stand",
+        "x": 7,
+        "y": 10
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_inn",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 7,
+          "y": 15
+        }
+      }
+    ]
+  },
+  {
+    "id": "havenreach_guild",
+    "name": "Havenreach Guildhall",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_wood",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Maps, road reports and watch rosters cover the tables. Boots and cloaks dry by the wall.",
+    "map": [
+      "##############################",
+      "#............................#",
+      "#............................#",
+      "#.......x............x.......#",
+      "#......x.....x...............#",
+      "#......xxxx....x.....x.......#",
+      "#........xxx.................#",
+      "#..............C.............#",
+      "#..............C.............#",
+      "#..............C......x......#",
+      "#..............C.............#",
+      "#......x.......C......x......#",
+      "#............................#",
+      "#............................#",
+      "#............................#",
+      "#............................#",
+      "#............................#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "guildmaster_edric",
+        "x": 15,
+        "y": 6
+      },
+      {
+        "npcId": "guild_scout_lyra",
+        "x": 11,
+        "y": 8
+      }
+    ],
+    "objects": [
+      {
+        "id": "guild_board",
+        "type": "sign",
+        "name": "Guildhall Notice Board",
+        "x": 20,
+        "y": 7,
+        "lines": [
+          "GUILDHALL NOTICES \u2014 The watch seeks steady blades for the north road.",
+          "Silverbrook Farms: field rats. Whispering Woods: grey wolves beyond the meadows. Blackroot Caves: stranded miner Bram. Moonfang Ridge: the Alpha Wolf.",
+          "Speak with Captain Orla at the north gate or Guildmaster Edric at the hall desk."
+        ]
+      }
+    ],
+    "props": [
+      {
+        "id": "havenreach_guild_map_table_0",
+        "type": "map_table",
+        "x": 9,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_map_table_1",
+        "type": "map_table",
+        "x": 10,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_map_table_2",
+        "type": "map_table",
+        "x": 9,
+        "y": 6
+      },
+      {
+        "id": "havenreach_guild_map_table_3",
+        "type": "map_table",
+        "x": 10,
+        "y": 6
+      },
+      {
+        "id": "havenreach_guild_stool_4",
+        "type": "stool",
+        "x": 8,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_stool_5",
+        "type": "stool",
+        "x": 11,
+        "y": 6
+      },
+      {
+        "id": "havenreach_guild_banner_6",
+        "type": "banner",
+        "x": 8,
+        "y": 3
+      },
+      {
+        "id": "havenreach_guild_banner_7",
+        "type": "banner",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "havenreach_guild_bookcase_8",
+        "type": "bookcase",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "id": "havenreach_guild_bookcase_9",
+        "type": "bookcase",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_weapon_rack_10",
+        "type": "weapon_rack",
+        "x": 21,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_table_11",
+        "type": "table",
+        "x": 15,
+        "y": 5
+      },
+      {
+        "id": "havenreach_guild_plant_12",
+        "type": "plant",
+        "x": 22,
+        "y": 11
+      },
+      {
+        "id": "havenreach_guild_crate_13",
+        "type": "crate",
+        "x": 7,
+        "y": 11
+      },
+      {
+        "id": "havenreach_guild_crate_14",
+        "type": "crate",
+        "x": 22,
+        "y": 9
+      },
+      {
+        "id": "havenreach_guild_candle_stand_15",
+        "type": "candle_stand",
+        "x": 13,
+        "y": 4
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_guild",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 17,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "havenreach_bank",
+    "name": "Bank of Havenreach",
+    "region": "town",
+    "safe": true,
+    "theme": "interior_temple",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Ledgers and lockboxes line the counters. A brass lamp hums over the strongroom door.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSxSxSSSSSSSSSSxSxSSSSSS#",
+      "#SSSSSSxSSSSSSSSSSSSSSxSSSSSS#",
+      "#SSSSSSSSxxxxxSSxxxxxxSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSxSSSSSSCCSSSSSSxSSSSSS#",
+      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "banker_quill",
+        "x": 14,
+        "y": 5
+      },
+      {
+        "npcId": "teller_odile",
+        "x": 15,
+        "y": 5
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "havenreach_bank_counter_0",
+        "type": "counter",
+        "x": 9,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_1",
+        "type": "counter",
+        "x": 10,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_2",
+        "type": "counter",
+        "x": 11,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_3",
+        "type": "counter",
+        "x": 12,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_4",
+        "type": "counter",
+        "x": 13,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_5",
+        "type": "counter",
+        "x": 16,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_6",
+        "type": "counter",
+        "x": 17,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_7",
+        "type": "counter",
+        "x": 18,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_8",
+        "type": "counter",
+        "x": 19,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_counter_9",
+        "type": "counter",
+        "x": 20,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_bookcase_10",
+        "type": "bookcase",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "id": "havenreach_bank_bookcase_11",
+        "type": "bookcase",
+        "x": 7,
+        "y": 5
+      },
+      {
+        "id": "havenreach_bank_bookcase_12",
+        "type": "bookcase",
+        "x": 22,
+        "y": 4
+      },
+      {
+        "id": "havenreach_bank_bookcase_13",
+        "type": "bookcase",
+        "x": 22,
+        "y": 5
+      },
+      {
+        "id": "havenreach_bank_strongbox_14",
+        "type": "strongbox",
+        "x": 21,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_plant_15",
+        "type": "plant",
+        "x": 7,
+        "y": 10
+      },
+      {
+        "id": "havenreach_bank_plant_16",
+        "type": "plant",
+        "x": 22,
+        "y": 10
+      },
+      {
+        "id": "havenreach_bank_candle_stand_17",
+        "type": "candle_stand",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "havenreach_bank_candle_stand_18",
+        "type": "candle_stand",
+        "x": 20,
+        "y": 4
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_bank",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 37,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "farms",
+    "name": "Silverbrook Farms",
+    "region": "north",
+    "safe": false,
+    "theme": "farm",
+    "levelRange": [
+      1,
+      2
+    ],
+    "dangerLabel": "Low \u2014 field vermin",
+    "ambientText": "Wind rolls across ripe crop rows, weathered fences and the creak of the windmill above Silverbrook.",
+    "map": [
+      "TTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTT",
+      "T.T.........T...=.....T.........TT",
+      "T.TT.......,,,,.=......T.......TTT",
+      "T.T.T......,,,,.=.....WWWWWW...T.T",
+      "T...WWWWWWW,,,,T=.....WWWWWW....TT",
+      "T...WWWWWWW,,,,.=.....WWWWWW..x..T",
+      "T...WWWWWWW.TTT.=T...xWWWWWWx....T",
+      "T.T.WWWWWWW.....=.T.ff..fffffff..T",
+      "T...WWWDWWW.x...=..TfFFFFFFFFFfx.T",
+      "T......=..T.....=...fFFFFFFFFFf..T",
+      "TT.....=...T....=...fFFFFFFFFFfT.T",
+      "T.T....=....T...=....FFFFxFFFF.TTT",
+      "T..T...==========....FFFFFFFFF..TT",
+      "T...T.........T.=...fFFFFFFFFFf..T",
+      "T.ffff.ffff....T=...fFFFFFFFFFf..T",
+      "T.fFFFFFFFf.....=...fffff.Tffff..T",
+      "T..FFFFFFF..T...=T.........T.....T",
+      "T.fFFFFFFFf..T..=.T......ssssss..T",
+      "T.ffff.ffff.....=..T.....s~~~~s..T",
+      "T..,,,,,,,T...T.=...T....s~~~~s..T",
+      "TT.,,,,,,,.TT...=....T...s~~~~s..T",
+      "T.T,,,,,,,..TT..=L....T..ssssss.TT",
+      "T.T,,,,,,,...TT.=.....TT.......TTT",
+      "TTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "F": "field",
+      "f": "fence",
+      "W": "roof",
+      "D": "doorway",
+      "s": "sand",
+      "~": "water",
+      "T": "tree",
+      "L": "lamp",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 16,
+      "y": 22
+    },
+    "zones": {
+      "east_field": {
+        "x": 21,
+        "y": 8,
+        "w": 9,
+        "h": 7
+      },
+      "west_field": {
+        "x": 3,
+        "y": 15,
+        "w": 7,
+        "h": 3
+      },
+      "sheep_paddock": {
+        "x": 3,
+        "y": 19,
+        "w": 7,
+        "h": 4
+      },
+      "rabbit_patch": {
+        "x": 11,
+        "y": 2,
+        "w": 4,
+        "h": 4
+      }
+    },
+    "spawns": [
+      {
+        "id": "east_rats",
+        "zone": "east_field",
+        "creature": "field_rat",
+        "count": 4,
+        "respawnTicks": 300
+      },
+      {
+        "id": "west_rats",
+        "zone": "west_field",
+        "creature": "field_rat",
+        "count": 3,
+        "respawnTicks": 300
+      },
+      {
+        "id": "sheep",
+        "zone": "sheep_paddock",
+        "creature": "farm_sheep",
+        "count": 3,
+        "respawnTicks": 900
+      },
+      {
+        "id": "rabbits",
+        "zone": "rabbit_patch",
+        "creature": "meadow_rabbit",
+        "count": 2,
+        "respawnTicks": 400
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "shepherd_ilse",
+        "x": 12,
+        "y": 12
+      }
+    ],
+    "objects": [
+      {
+        "id": "farm_sign",
+        "type": "sign",
+        "name": "Silverbrook Farm Sign",
+        "x": 18,
+        "y": 21,
+        "lines": [
+          "SILVERBROOK FARMS \u2014 North: The Meadows. South: Havenreach.",
+          "Farmhouse and well-tended paddocks west of the lane. The barn and north field lie east. Shepherd Ilse keeps the flock south-west.",
+          "Mind the field rats in the crop rows. They bite."
+        ]
+      },
+      {
+        "id": "farm_chest",
+        "type": "chest",
+        "name": "Field-hand's Chest",
+        "x": 31,
+        "y": 20,
+        "lootTable": "farm_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "farm_windmill_0",
+        "type": "windmill",
+        "x": 30,
+        "y": 5
+      },
+      {
+        "id": "farm_hay_bale_1",
+        "type": "hay_bale",
+        "x": 21,
+        "y": 6
+      },
+      {
+        "id": "farm_hay_bale_2",
+        "type": "hay_bale",
+        "x": 28,
+        "y": 6
+      },
+      {
+        "id": "farm_cart_3",
+        "type": "cart",
+        "x": 31,
+        "y": 8
+      },
+      {
+        "id": "farm_trough_4",
+        "type": "trough",
+        "x": 12,
+        "y": 8
+      },
+      {
+        "id": "farm_scarecrow_5",
+        "type": "scarecrow",
+        "x": 25,
+        "y": 11
+      }
+    ],
+    "buildings": [
+      {
+        "id": "farmhouse",
+        "name": "Silverbrook Farmhouse",
+        "style": "house",
+        "x": 4,
+        "y": 4,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 8
+        },
+        "roof": "#c96b3f"
+      },
+      {
+        "id": "barn",
+        "name": "Silverbrook Barn",
+        "style": "house",
+        "x": 22,
+        "y": 3,
+        "w": 6,
+        "h": 4,
+        "door": {
+          "x": 24,
+          "y": 6
+        },
+        "roof": "#8a4032"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_town",
+        "x": 16,
+        "y": 23,
+        "label": "South \u2014 Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 22,
+          "y": 2
+        }
+      },
+      {
+        "id": "to_meadows",
+        "x": 16,
+        "y": 0,
+        "label": "North \u2014 The Meadows",
+        "target": {
+          "area": "meadows",
+          "x": 17,
+          "y": 23
+        }
+      },
+      {
+        "id": "door_farmhouse",
+        "x": 7,
+        "y": 8,
+        "label": "Enter Silverbrook Farmhouse",
+        "target": {
+          "area": "silverbrook_farmhouse",
+          "x": 15,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "silverbrook_farmhouse",
+    "name": "Silverbrook Farmhouse",
+    "region": "north",
+    "safe": true,
+    "theme": "interior_wood",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "A kettle ticks over the hearth. Sunlight falls across a scrubbed table and well-worn floorboards.",
+    "map": [
+      "##############################",
+      "#............................#",
+      "#....x...............xx.x....#",
+      "#....x.....x............x....#",
+      "#..............C.............#",
+      "#..............C......x......#",
+      "#.......x......C......x......#",
+      "#......xxx.....C....xxx......#",
+      "#.......x......C.............#",
+      "#..............C.............#",
+      "#....xx........C.......xx....#",
+      "#..............C.............#",
+      "#........x.....C....x........#",
+      "#..............C.............#",
+      "#..............C.............#",
+      "#..............C.............#",
+      "#..............C.............#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "farmer_holt",
+        "x": 15,
+        "y": 8
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "farmhouse_hearth_0",
+        "type": "hearth",
+        "x": 21,
+        "y": 2
+      },
+      {
+        "id": "farmhouse_shelf_1",
+        "type": "shelf",
+        "x": 22,
+        "y": 2
+      },
+      {
+        "id": "farmhouse_bookcase_2",
+        "type": "bookcase",
+        "x": 24,
+        "y": 2
+      },
+      {
+        "id": "farmhouse_bookcase_3",
+        "type": "bookcase",
+        "x": 24,
+        "y": 3
+      },
+      {
+        "id": "farmhouse_table_4",
+        "type": "table",
+        "x": 8,
+        "y": 7
+      },
+      {
+        "id": "farmhouse_stool_5",
+        "type": "stool",
+        "x": 7,
+        "y": 7
+      },
+      {
+        "id": "farmhouse_stool_6",
+        "type": "stool",
+        "x": 9,
+        "y": 7
+      },
+      {
+        "id": "farmhouse_stool_7",
+        "type": "stool",
+        "x": 8,
+        "y": 6
+      },
+      {
+        "id": "farmhouse_stool_8",
+        "type": "stool",
+        "x": 8,
+        "y": 8
+      },
+      {
+        "id": "farmhouse_bed_9",
+        "type": "bed",
+        "x": 22,
+        "y": 5
+      },
+      {
+        "id": "farmhouse_bed_10",
+        "type": "bed",
+        "x": 22,
+        "y": 6
+      },
+      {
+        "id": "farmhouse_barrel_11",
+        "type": "barrel",
+        "x": 5,
+        "y": 10
+      },
+      {
+        "id": "farmhouse_barrel_12",
+        "type": "barrel",
+        "x": 6,
+        "y": 10
+      },
+      {
+        "id": "farmhouse_crate_13",
+        "type": "crate",
+        "x": 24,
+        "y": 10
+      },
+      {
+        "id": "farmhouse_crate_14",
+        "type": "crate",
+        "x": 23,
+        "y": 10
+      },
+      {
+        "id": "farmhouse_shelf_15",
+        "type": "shelf",
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": "farmhouse_shelf_16",
+        "type": "shelf",
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": "farmhouse_candle_stand_17",
+        "type": "candle_stand",
+        "x": 11,
+        "y": 3
+      },
+      {
+        "id": "farmhouse_plant_18",
+        "type": "plant",
+        "x": 20,
+        "y": 12
+      },
+      {
+        "id": "farmhouse_plant_19",
+        "type": "plant",
+        "x": 9,
+        "y": 12
+      },
+      {
+        "id": "farmhouse_counter_20",
+        "type": "counter",
+        "x": 20,
+        "y": 7
+      },
+      {
+        "id": "farmhouse_counter_21",
+        "type": "counter",
+        "x": 21,
+        "y": 7
+      },
+      {
+        "id": "farmhouse_counter_22",
+        "type": "counter",
+        "x": 22,
+        "y": 7
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_farmhouse",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Silverbrook Farms",
+        "target": {
+          "area": "farms",
+          "x": 7,
+          "y": 9
+        }
+      }
+    ]
+  },
+  {
+    "id": "meadows",
+    "name": "The Meadows",
+    "region": "north",
+    "safe": false,
+    "theme": "meadow",
+    "levelRange": [
+      2,
+      3
+    ],
+    "dangerLabel": "Light \u2014 territorial boars",
+    "ambientText": "Open grass rolls north under a wide sky. A stream glints below the old bridge, and far off a windmill turns over the farms.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTT",
+      "TT...T...T...T...T=..T...T...T...T.T",
+      "T.TTT.T...T...T...=...TT.TT..xT..TTT",
+      "T.TT...T...T...T..=T...T...T..TT..TT",
+      "T...T...T...H...T.=.T...T...T...TT.T",
+      "TT...T...T,,,,,..T=..T...T...T...T.T",
+      "T.T.......H,,,H...=...T...T...T...TT",
+      "T.........,,,,,T..=T...T...T...T...T",
+      "T.........H,,x,.T.=.T..............T",
+      "TT.......T...T...T=................T",
+      "T.T.......T...T...=.......T.......TT",
+      "T..T...T...T...T..=T...............T",
+      "T.~~~~~~~~~~T...T.=.T...T..........T",
+      "TT......~~~~~~~~~___~~~~........~~.T",
+      "T.T...T...T...T...=.~~~~~~~~~~~~~~TT",
+      "T..T...T...T...T..=T...T...T...T...T",
+      "T...........T...T.=.T...........T..T",
+      "TT...........T....=..T...........T.T",
+      "T.T...........x.x.=...T...........TT",
+      "T..T...........x..=T...T.......T...T",
+      "T...........Tx..x.=.T...........T..T",
+      "TT.........TT.....=..T...T...T...T.T",
+      "T.T...T...T...T..==..xx...x...T...TT",
+      "T.TT...T...T...T.=.T...T.TTT...T.T.T",
+      "T...T...T...T...T=..T...T...T...T..T",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "_": "bridge",
+      "~": "water",
+      "T": "tree",
+      "H": "monolith",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 17,
+      "y": 23
+    },
+    "zones": {
+      "hare_meadow": {
+        "x": 3,
+        "y": 6,
+        "w": 6,
+        "h": 5
+      },
+      "tortoise_grove": {
+        "x": 21,
+        "y": 8,
+        "w": 5,
+        "h": 4
+      },
+      "deer_glade": {
+        "x": 27,
+        "y": 8,
+        "w": 7,
+        "h": 5
+      },
+      "boar_thicket": {
+        "x": 4,
+        "y": 16,
+        "w": 8,
+        "h": 6
+      },
+      "boar_east": {
+        "x": 24,
+        "y": 16,
+        "w": 7,
+        "h": 5
+      }
+    },
+    "spawns": [
+      {
+        "id": "hares",
+        "zone": "hare_meadow",
+        "creature": "meadow_rabbit",
+        "count": 2,
+        "respawnTicks": 400
+      },
+      {
+        "id": "deer",
+        "zone": "deer_glade",
+        "creature": "meadow_deer",
+        "count": 2,
+        "respawnTicks": 450
+      },
+      {
+        "id": "boars_west",
+        "zone": "boar_thicket",
+        "creature": "wild_boar",
+        "count": 3,
+        "respawnTicks": 360
+      },
+      {
+        "id": "boars_east",
+        "zone": "boar_east",
+        "creature": "wild_boar",
+        "count": 2,
+        "respawnTicks": 360
+      },
+      {
+        "id": "tortoise",
+        "zone": "tortoise_grove",
+        "creature": "old_tortoise",
+        "count": 1,
+        "respawnTicks": 900
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "peddler_lorcan",
+        "x": 15,
+        "y": 18
+      }
+    ],
+    "objects": [
+      {
+        "id": "meadow_sign",
+        "type": "sign",
+        "name": "Meadow Waymarker",
+        "x": 19,
+        "y": 22,
+        "lines": [
+          "THE MEADOWS \u2014 North across the old bridge: Whispering Woods. South: Silverbrook Farms.",
+          "Deer and hares are harmless. Boars guard their ground \u2014 give them room or be ready to fight.",
+          "A travelling peddler camps west of the path. The old stone ring lies northwest of the bridge."
+        ]
+      },
+      {
+        "id": "meadow_chest",
+        "type": "chest",
+        "name": "Shepherd's Cache",
+        "x": 32,
+        "y": 3,
+        "lootTable": "meadow_chest_loot"
+      },
+      {
+        "id": "old_waystone",
+        "type": "sign",
+        "name": "Weathered Waystone",
+        "x": 12,
+        "y": 7,
+        "lines": [
+          "The old stones hum faintly in the breeze. Worn marks show the north road, a bridge, and the ridge beyond the trees.",
+          "Offerings of flowers and river stones lie at the base. The meadow keeps its old quiet."
+        ]
+      }
+    ],
+    "props": [
+      {
+        "id": "meadow_tent_0",
+        "type": "tent",
+        "x": 14,
+        "y": 18
+      },
+      {
+        "id": "meadow_campfire_1",
+        "type": "campfire",
+        "x": 15,
+        "y": 19
+      },
+      {
+        "id": "meadow_crate_2",
+        "type": "crate",
+        "x": 16,
+        "y": 20
+      },
+      {
+        "id": "meadow_barrel_3",
+        "type": "barrel",
+        "x": 16,
+        "y": 18
+      },
+      {
+        "id": "meadow_log_4",
+        "type": "log",
+        "x": 13,
+        "y": 20
+      },
+      {
+        "id": "meadow_bench_5",
+        "type": "bench",
+        "x": 13,
+        "y": 8
+      },
+      {
+        "id": "meadow_stump_6",
+        "type": "stump",
+        "x": 26,
+        "y": 22
+      },
+      {
+        "id": "meadow_mushroom_7",
+        "type": "mushroom",
+        "x": 21,
+        "y": 22
+      },
+      {
+        "id": "meadow_mushroom_8",
+        "type": "mushroom",
+        "x": 22,
+        "y": 22
+      },
+      {
+        "id": "meadow_log_9",
+        "type": "log",
+        "x": 29,
+        "y": 2
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_farms",
+        "x": 17,
+        "y": 24,
+        "label": "South \u2014 Silverbrook Farms",
+        "target": {
+          "area": "farms",
+          "x": 16,
+          "y": 1
+        }
+      },
+      {
+        "id": "to_woods",
+        "x": 18,
+        "y": 0,
+        "label": "North \u2014 Whispering Woods",
+        "target": {
+          "area": "whispering_woods",
+          "x": 20,
+          "y": 25
+        }
+      }
+    ]
+  },
+  {
+    "id": "whispering_woods",
+    "name": "Whispering Woods",
+    "region": "north",
+    "safe": false,
+    "theme": "woods",
+    "levelRange": [
+      3,
+      5
+    ],
+    "dangerLabel": "Moderate \u2014 wolf packs",
+    "ambientText": "Tall pines hush the wind. Pawprints crisscross the leaf litter, and mossy stones mark the old trail to the cave.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "T.....T.....T.....T.....T.....T.....TT",
+      "T....T.....T.....T.....T.....T..RRRRRT",
+      "T...T.....T.....T.....T.....T...R.RRRT",
+      "T..T....,,,,,..............T.....M..RT",
+      "T.T.....H,,,H.............T....===..RT",
+      "TT.....T,,,,,T...........T....==....RT",
+      "T.....T.,,,,,...........T....==.....RT",
+      "T....T..H,,,H...............==..RRRRRT",
+      "T...T.....T................==.....T..T",
+      "T..T.....T.....T.....T....==.....T...T",
+      "T.T.................T....==.....T....T",
+      "TT.................T....==...........T",
+      "T.................T.....=...........TT",
+      "T................T.....T=..........T.T",
+      "T...T...........T....xT.=.........T..T",
+      "T..T...........T.....T.==........T...T",
+      "T.T.................T.==.............T",
+      "TT.....T...........T.==..............T",
+      "T.....T.....T.x.....==..T...........TT",
+      "T....T.....T..x.x..==........T.....T.T",
+      "T...T.....T....x.x.=........x.....T..T",
+      "T..T.....T.........==......T...x.T...T",
+      "T.T....xT.....T.....=.....T.....T....T",
+      "TT.....T..x..T.....T=....T.....T.....T",
+      "T.....T.....x.....T.=...T.....T.....TT",
+      "T....T.....T.....T..=..T.....T.....T.T",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "T": "tree",
+      "R": "rock",
+      "M": "cave_mouth",
+      "H": "monolith",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 20,
+      "y": 25
+    },
+    "zones": {
+      "wolf_pack_west": {
+        "x": 5,
+        "y": 11,
+        "w": 10,
+        "h": 7
+      },
+      "wolf_pack_north": {
+        "x": 14,
+        "y": 4,
+        "w": 10,
+        "h": 6
+      },
+      "wolf_pack_east": {
+        "x": 25,
+        "y": 12,
+        "w": 8,
+        "h": 8
+      }
+    },
+    "spawns": [
+      {
+        "id": "wolves_west",
+        "zone": "wolf_pack_west",
+        "creature": "grey_wolf",
+        "count": 3,
+        "respawnTicks": 360
+      },
+      {
+        "id": "wolves_north",
+        "zone": "wolf_pack_north",
+        "creature": "grey_wolf",
+        "count": 2,
+        "respawnTicks": 360
+      },
+      {
+        "id": "wolves_east",
+        "zone": "wolf_pack_east",
+        "creature": "grey_wolf",
+        "count": 2,
+        "respawnTicks": 360
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "ranger_tamsin",
+        "x": 18,
+        "y": 22
+      },
+      {
+        "npcId": "woodcutter_bren",
+        "x": 15,
+        "y": 19
+      }
+    ],
+    "objects": [
+      {
+        "id": "woods_sign",
+        "type": "sign",
+        "name": "Trail Marker",
+        "x": 21,
+        "y": 23,
+        "lines": [
+          "WHISPERING WOODS \u2014 Follow the cracked stone markers northeast to the cave mouth.",
+          "Ranger Tamsin keeps the trail; Bren's camp lies just west. Grey wolves hunt in packs \u2014 keep your back to open ground."
+        ]
+      },
+      {
+        "id": "woods_cave_sign",
+        "type": "sign",
+        "name": "Cave Marker",
+        "x": 32,
+        "y": 6,
+        "lines": [
+          "BRIGHT STONES \u2014 CAVE OF BLACKROOT.",
+          "South: The Meadows. Through the cave: Moonfang Ridge."
+        ]
+      },
+      {
+        "id": "woods_chest",
+        "type": "chest",
+        "name": "Trapper's Cache",
+        "x": 10,
+        "y": 6,
+        "lootTable": "woods_chest_loot"
+      },
+      {
+        "id": "woods_stones_sign",
+        "type": "sign",
+        "name": "Mossy Stone Marker",
+        "x": 10,
+        "y": 8,
+        "lines": [
+          "An old ring of standing stones circles a mossy hollow. The trees lean away from it.",
+          "Travelers leave small offerings here before taking the cave road north-east."
+        ]
+      }
+    ],
+    "props": [
+      {
+        "id": "woods_tent_0",
+        "type": "tent",
+        "x": 14,
+        "y": 20
+      },
+      {
+        "id": "woods_campfire_1",
+        "type": "campfire",
+        "x": 15,
+        "y": 21
+      },
+      {
+        "id": "woods_log_2",
+        "type": "log",
+        "x": 16,
+        "y": 20
+      },
+      {
+        "id": "woods_stump_3",
+        "type": "stump",
+        "x": 14,
+        "y": 19
+      },
+      {
+        "id": "woods_crate_4",
+        "type": "crate",
+        "x": 17,
+        "y": 21
+      },
+      {
+        "id": "woods_log_5",
+        "type": "log",
+        "x": 7,
+        "y": 23
+      },
+      {
+        "id": "woods_mushroom_6",
+        "type": "mushroom",
+        "x": 21,
+        "y": 15
+      },
+      {
+        "id": "woods_mushroom_7",
+        "type": "mushroom",
+        "x": 28,
+        "y": 21
+      },
+      {
+        "id": "woods_mushroom_8",
+        "type": "mushroom",
+        "x": 10,
+        "y": 24
+      },
+      {
+        "id": "woods_stump_9",
+        "type": "stump",
+        "x": 12,
+        "y": 25
+      },
+      {
+        "id": "woods_log_10",
+        "type": "log",
+        "x": 31,
+        "y": 22
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_meadows",
+        "x": 20,
+        "y": 26,
+        "label": "South \u2014 The Meadows",
+        "target": {
+          "area": "meadows",
+          "x": 18,
+          "y": 1
+        }
+      },
+      {
+        "id": "to_caves",
+        "x": 33,
+        "y": 4,
+        "label": "Cave Mouth \u2014 Blackroot Caves",
+        "target": {
+          "area": "blackroot_caves",
+          "x": 16,
+          "y": 22
+        }
+      }
+    ]
+  },
+  {
+    "id": "blackroot_caves",
+    "name": "Blackroot Caves",
+    "region": "north",
+    "safe": false,
+    "theme": "cave",
+    "levelRange": [
+      5,
+      7
+    ],
+    "dangerLabel": "High \u2014 crawlers and cave bats",
+    "ambientText": "Cold air and the drip of unseen water. A black stream slides beneath the stone bridge, and glow crystals pulse in the dark.",
+    "map": [
+      "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^YCCCCCCCY^^^^^^^^^^^",
+      "^^^^^^^^^^^^CCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^CCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^CCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^YCCCCCCCY^^^^^^^^^^^",
+      "^^^^^^^^^^CCCCCCCCCCCCC^YCCCCCC^",
+      "^^^^^^^^^^CCCCCCCCCCCCC^CCCCCCC^",
+      "^^^YCCCCC^CCCCCCCCCCCCCCCCCCCCC^",
+      "^^^CCCCCC^~~~~~~_~~~~~~^CCCCCCC^",
+      "^^^CCCCCCCCCCCCCCCCCCCC^CCCCCCC^",
+      "^^^CCCCCC^^^^^^^C^^^^^^^CCCCCCC^",
+      "^^^CCCCCC^^^^^^^C^^^^^^^YCCCCCY^",
+      "^^^CxxxCC^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^YCCCCY^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^YCCCCCCCY^^^^^^^^^^^",
+      "^^^^^^^^^^^^xxCCCCCCx^^^^^^^^^^^",
+      "^^^^^^^^^^^^xCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^CCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^xCCCCCCCC^^^^^^^^^^^",
+      "^^^^^^^^^^^^YCCCCCCCY^^^^^^^^^^^",
+      "^^^^^^^^^^^^^^^^C^^^^^^^^^^^^^^^",
+      "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+    ],
+    "legend": {
+      "^": "cave_wall",
+      "C": "cave_floor",
+      "~": "water",
+      "_": "bridge",
+      "Y": "crystal",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 16,
+      "y": 22
+    },
+    "zones": {
+      "west_nest": {
+        "x": 3,
+        "y": 10,
+        "w": 6,
+        "h": 7
+      },
+      "north_nest": {
+        "x": 12,
+        "y": 3,
+        "w": 9,
+        "h": 5
+      },
+      "bat_roost": {
+        "x": 24,
+        "y": 8,
+        "w": 7,
+        "h": 7
+      }
+    },
+    "spawns": [
+      {
+        "id": "crawlers_west",
+        "zone": "west_nest",
+        "creature": "cave_crawler",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "crawlers_north",
+        "zone": "north_nest",
+        "creature": "cave_crawler",
+        "count": 2,
+        "respawnTicks": 380
+      },
+      {
+        "id": "bats_east",
+        "zone": "bat_roost",
+        "creature": "cave_bat",
+        "count": 3,
+        "respawnTicks": 320
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "miner_bram",
+        "x": 14,
+        "y": 21
+      }
+    ],
+    "objects": [
+      {
+        "id": "cave_marks",
+        "type": "sign",
+        "name": "Scratched Cave Marks",
+        "x": 18,
+        "y": 20,
+        "lines": [
+          "Scratched runes: NORTH TUNNEL \u2192 MOONFANG RIDGE.",
+          "CRAWLER NESTS GLOW WITH GLOWCAP. MIND THE BRIDGE OVER THE BLACK STREAM. KEEP TO THE LAMPS."
+        ]
+      },
+      {
+        "id": "cave_chest",
+        "type": "chest",
+        "name": "Miner's Supply Cache",
+        "x": 27,
+        "y": 11,
+        "lootTable": "cave_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "cave_bedroll_0",
+        "type": "bedroll",
+        "x": 12,
+        "y": 22
+      },
+      {
+        "id": "cave_crate_1",
+        "type": "crate",
+        "x": 12,
+        "y": 19
+      },
+      {
+        "id": "cave_barrel_2",
+        "type": "barrel",
+        "x": 12,
+        "y": 20
+      },
+      {
+        "id": "cave_table_3",
+        "type": "table",
+        "x": 13,
+        "y": 19
+      },
+      {
+        "id": "cave_candle_stand_4",
+        "type": "candle_stand",
+        "x": 20,
+        "y": 19
+      },
+      {
+        "id": "cave_mushroom_5",
+        "type": "mushroom",
+        "x": 4,
+        "y": 15
+      },
+      {
+        "id": "cave_mushroom_6",
+        "type": "mushroom",
+        "x": 5,
+        "y": 15
+      },
+      {
+        "id": "cave_mushroom_7",
+        "type": "mushroom",
+        "x": 6,
+        "y": 15
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_woods",
+        "x": 16,
+        "y": 24,
+        "label": "South \u2014 Whispering Woods",
+        "target": {
+          "area": "whispering_woods",
+          "x": 32,
+          "y": 5
+        }
+      },
+      {
+        "id": "to_ridge",
+        "x": 16,
+        "y": 1,
+        "label": "North Tunnel \u2014 Moonfang Ridge",
+        "target": {
+          "area": "moonfang_ridge",
+          "x": 16,
+          "y": 21
+        }
+      }
+    ]
+  },
+  {
+    "id": "moonfang_ridge",
+    "name": "Moonfang Ridge",
+    "region": "north",
+    "safe": false,
+    "theme": "ridge",
+    "levelRange": [
+      7,
+      8
+    ],
+    "dangerLabel": "Severe \u2014 the Alpha Wolf stalks the ridge",
+    "ambientText": "Wind scours the frost-bitten stones beneath a pale hanging moon. An old ring of monoliths crowns the high ground.",
+    "map": [
+      "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+      "K................................K",
+      "K.............H.=.H........RRR...K",
+      "K.RR...RR....***=***...........R.K",
+      "K...R..R....H***=****H...******..K",
+      "K...RR.....*****=*****...*******.K",
+      "K..........**H**=***H*...******..K",
+      "K..T.......*****=*****....*****..K",
+      "K.T.T.......****=****......***...K",
+      "K..T........H***=***.H........R..K",
+      "K......T.......x=x............R..K",
+      "K...***.....*...=.............R..K",
+      "K...****...**...=................G",
+      "K.....**..*.....=................K",
+      "K..***..**......=................K",
+      "K...............=................K",
+      "K.RRR...........=..............R.K",
+      "K...........SSSSSSSSS...T......RRK",
+      "K........T.TxSSSSSSxx..T.........K",
+      "K...RR....T.SSSSSSSSS......T*..T.K",
+      "K.T...R.....xSSxSSxxS.......T*T..K",
+      "K..T........SSSSSSSSS...T..RR....K",
+      "K.....T.........=.....TT...R...T.K",
+      "K......T........=.........T...T..K",
+      "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "*": "snow",
+      "K": "cliff",
+      "R": "rock",
+      "T": "tree",
+      "H": "monolith",
+      "G": "gate",
+      "x": "prop_slot"
+    },
+    "spawn": {
+      "x": 16,
+      "y": 21
+    },
+    "zones": {
+      "alpha_lair": {
+        "x": 12,
+        "y": 3,
+        "w": 10,
+        "h": 7
+      },
+      "imp_outcrop": {
+        "x": 24,
+        "y": 10,
+        "w": 6,
+        "h": 6
+      }
+    },
+    "spawns": [
+      {
+        "id": "alpha",
+        "zone": "alpha_lair",
+        "creature": "alpha_wolf",
+        "count": 1,
+        "unique": true
+      },
+      {
+        "id": "imps",
+        "zone": "imp_outcrop",
+        "creature": "rock_imp",
+        "count": 3,
+        "respawnTicks": 420
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "warden_corwin",
+        "x": 14,
+        "y": 19
+      },
+      {
+        "npcId": "ridge_scout_maddox",
+        "x": 17,
+        "y": 18
+      }
+    ],
+    "objects": [
+      {
+        "id": "ridge_cairn",
+        "type": "sign",
+        "name": "Cairn Marker",
+        "x": 18,
+        "y": 21,
+        "lines": [
+          "MOONFANG RIDGE \u2014 Warden Corwin's camp. Standing stones north: the Alpha Wolf's lair.",
+          "The Alpha hunts the stone ring. When it howls in fury, keep moving and watch its leap.",
+          "East cliff path: closed by rockfall. The eastern coast lies beyond this expedition."
+        ]
+      },
+      {
+        "id": "ridge_chest",
+        "type": "chest",
+        "name": "Warden's Old Cache",
+        "x": 29,
+        "y": 5,
+        "lootTable": "ridge_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "ridge_tent_0",
+        "type": "tent",
+        "x": 12,
+        "y": 18
+      },
+      {
+        "id": "ridge_campfire_1",
+        "type": "campfire",
+        "x": 15,
+        "y": 20
+      },
+      {
+        "id": "ridge_banner_2",
+        "type": "banner",
+        "x": 12,
+        "y": 20
+      },
+      {
+        "id": "ridge_crate_3",
+        "type": "crate",
+        "x": 19,
+        "y": 20
+      },
+      {
+        "id": "ridge_barrel_4",
+        "type": "barrel",
+        "x": 20,
+        "y": 18
+      },
+      {
+        "id": "ridge_weapon_rack_5",
+        "type": "weapon_rack",
+        "x": 19,
+        "y": 18
+      },
+      {
+        "id": "ridge_bench_6",
+        "type": "bench",
+        "x": 18,
+        "y": 20
+      },
+      {
+        "id": "ridge_banner_7",
+        "type": "banner",
+        "x": 15,
+        "y": 10
+      },
+      {
+        "id": "ridge_banner_8",
+        "type": "banner",
+        "x": 17,
+        "y": 10
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_caves",
+        "x": 16,
+        "y": 23,
+        "label": "South \u2014 Blackroot Caves",
+        "target": {
+          "area": "blackroot_caves",
+          "x": 16,
+          "y": 2
+        }
+      },
+      {
+        "id": "east_cliff",
+        "x": 33,
+        "y": 12,
+        "label": "East Cliff \u2014 Eastern Coast",
+        "blocked": true,
+        "blockedText": "The eastern cliff path is washed out. Beyond it lies the coastal road \u2014 not part of this expedition.",
+        "target": {
+          "area": "moonfang_ridge",
+          "x": 31,
+          "y": 12
+        }
+      }
+    ]
+  }
+]

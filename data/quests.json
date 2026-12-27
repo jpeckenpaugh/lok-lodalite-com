@@ -1,0 +1,165 @@
+[
+  {
+    "id": "q1_north_road",
+    "name": "Rats on the North Road",
+    "summary": "Captain Orla needs the field rats cleared from Silverbrook Farms before the grain storehouse is ruined.",
+    "giverNpcId": "captain_orla",
+    "turnInNpcId": "captain_orla",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "id": "talk_ilse",
+        "type": "talk",
+        "targetId": "shepherd_ilse",
+        "count": 1,
+        "label": "Speak with Shepherd Ilse at the north farms"
+      },
+      {
+        "id": "clear_rats",
+        "type": "kill",
+        "targetId": "field_rat",
+        "count": 4,
+        "label": "Clear field rats from Silverbrook Farms"
+      }
+    ],
+    "rewards": [
+      { "type": "xp", "amount": 70 },
+      { "type": "gold", "amount": 15 },
+      { "type": "item", "itemId": "health_potion", "quantity": 1 }
+    ],
+    "offerText": [
+      "The farms beyond the north gate have a rat problem — big ones, bold enough to steal grain from the storehouse.",
+      "Head north, find Shepherd Ilse, and clear four of the vermin. Then come back and report to me."
+    ],
+    "progressText": [
+      "The farms are just north of the gate. Shepherd Ilse keeps her flock past the south fence line.",
+      "Clear four field rats and speak to Ilse, then return to me."
+    ],
+    "completeText": [
+      "Four rats fewer and the grain safely stored. Good work.",
+      "Take this for your trouble. The northern roads will need more of your kind."
+    ],
+    "turnedInText": [
+      "Word travels fast. Shepherd Ilse says the farms have never been quieter.",
+      "Rest, restock, and look to the Whispering Woods when you're ready for sharper teeth."
+    ]
+  },
+  {
+    "id": "q2_whispering_wolves",
+    "name": "Teeth in the Whisper",
+    "summary": "Ranger Tamsin asks you to thin the grey wolf pack prowling the Whispering Woods and find the cave mouth.",
+    "giverNpcId": "ranger_tamsin",
+    "turnInNpcId": "ranger_tamsin",
+    "prerequisites": ["q1_north_road"],
+    "objectives": [
+      {
+        "id": "drive_wolves",
+        "type": "kill",
+        "targetId": "grey_wolf",
+        "count": 4,
+        "label": "Drive grey wolves out of the Whispering Woods"
+      }
+    ],
+    "rewards": [
+      { "type": "xp", "amount": 120 },
+      { "type": "gold", "amount": 20 },
+      { "type": "item", "itemId": "health_potion", "quantity": 1 },
+      { "type": "item", "itemId": "arrows", "quantity": 10 }
+    ],
+    "offerText": [
+      "Listen — the wolves have started ranging right up to the trail. Four of them prowling at once is no accident.",
+      "Thin them out. When the pack scatters, follow the stone markers east to the cave mouth in the rock face."
+    ],
+    "progressText": [
+      "The grey wolves keep to the thick pines north of the trail. Don't let them surround you.",
+      "When the woods are safer, look for the cave mouth at the northeast edge of the map."
+    ],
+    "completeText": [
+      "The trail sounds different already. Keep your eyes open in the dark — the way to Blackroot Caves is marked on the old signs."
+    ],
+    "turnedInText": [
+      "The cave mouth is northeast of here. Blackroot Caves run deep; find the stranded miner if you can. He went in chasing a glow and never came back out."
+    ]
+  },
+  {
+    "id": "q3_blackroot_miner",
+    "name": "The Miner's Lantern",
+    "summary": "A stranded miner in Blackroot Caves needs the crawlers cleared from the north tunnel and two glowcaps recovered.",
+    "giverNpcId": "miner_bram",
+    "turnInNpcId": "miner_bram",
+    "prerequisites": ["q2_whispering_wolves"],
+    "objectives": [
+      {
+        "id": "clear_crawlers",
+        "type": "kill",
+        "targetId": "cave_crawler",
+        "count": 4,
+        "label": "Clear cave crawlers from the north tunnel"
+      },
+      {
+        "id": "gather_glowcaps",
+        "type": "fetch",
+        "itemId": "glowcap",
+        "count": 2,
+        "consume": true,
+        "label": "Gather glowcap from the crawler nests"
+      }
+    ],
+    "rewards": [
+      { "type": "xp", "amount": 190 },
+      { "type": "gold", "amount": 30 },
+      { "type": "item", "itemId": "health_potion", "quantity": 1 }
+    ],
+    "offerText": [
+      "Those crawlers took my lantern and I'm not going near their nests without it.",
+      "Clear four crawlers and bring me two glowcaps — they grow thick on the crawler nests. Maybe then I can see straight."
+    ],
+    "progressText": [
+      "Crawlers skitter along the dark passages. Watch your step and keep to the lantern light.",
+      "Two glowcaps should do it. They glow faintly against the cave floor."
+    ],
+    "completeText": [
+      "My lantern! And not a scratch on it. You've got a steadier nerve than most.",
+      "The north tunnel opens onto Moonfang Ridge. Warden Corwin keeps a fire up there — tell her Bram sent you."
+    ],
+    "turnedInText": [
+      "I'll find my way back to Havenreach now. North through the tunnel is Moonfang Ridge — be careful, the alpha wolf rules that ridge."
+    ]
+  },
+  {
+    "id": "q4_moonfang_alpha",
+    "name": "The Alpha of Moonfang",
+    "summary": "Warden Corwin asks you to end the Alpha Wolf's reign on Moonfang Ridge.",
+    "giverNpcId": "warden_corwin",
+    "turnInNpcId": "warden_corwin",
+    "prerequisites": ["q3_blackroot_miner"],
+    "objectives": [
+      {
+        "id": "slay_alpha",
+        "type": "kill",
+        "targetId": "alpha_wolf",
+        "count": 1,
+        "label": "Defeat the Alpha Wolf on Moonfang Ridge"
+      }
+    ],
+    "rewards": [
+      { "type": "xp", "amount": 320 },
+      { "type": "gold", "amount": 60 },
+      { "type": "item", "itemId": "moonfang_charm", "quantity": 1 }
+    ],
+    "offerText": [
+      "The alpha wolf has hunted this ridge since before the town walls were raised. Every night its howl pulls the pack closer to the farms.",
+      "Put it down, and this whole northern road will sleep easier. It lairs among the standing stones north of the camp."
+    ],
+    "progressText": [
+      "The alpha circles the old standing stones on the northern high ground. Let it come to you, then strike when it lunges."
+    ],
+    "completeText": [
+      "It's done. The ridge is quiet for the first time in years — you have my thanks, and the town's.",
+      "Strange thing, though. With the northern road safe, traders are already asking about the eastern coast. They say the tide gates will open before long, and the sea-folk have been seen near the old harbor."
+    ],
+    "turnedInText": [
+      "Wear that charm well. When the eastern tide gates open, you'll want to be first on the road — I hear the coast is full of wonders."
+    ]
+  }
+]

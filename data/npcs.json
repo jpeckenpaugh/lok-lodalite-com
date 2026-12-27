@@ -1,0 +1,237 @@
+[
+  {
+    "id": "captain_orla",
+    "name": "Captain Orla",
+    "appearance": "npc_guard",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_captain_orla"
+  },
+  {
+    "id": "merchant_tobin",
+    "name": "Merchant Tobin",
+    "appearance": "npc_merchant",
+    "role": "merchant",
+    "dialogueId": "dialogue_merchant_tobin",
+    "shopId": "havenreach_merchant"
+  },
+  {
+    "id": "smith_hagar",
+    "name": "Smith Hagar",
+    "appearance": "npc_smith",
+    "role": "smith",
+    "dialogueId": "dialogue_smith_hagar",
+    "shopId": "havenreach_smith"
+  },
+  {
+    "id": "sister_elowen",
+    "name": "Sister Elowen",
+    "appearance": "npc_temple",
+    "role": "temple",
+    "dialogueId": "dialogue_sister_elowen"
+  },
+  {
+    "id": "innkeeper_merta",
+    "name": "Innkeeper Merta",
+    "appearance": "npc_innkeeper",
+    "role": "flavor",
+    "dialogueId": "dialogue_innkeeper_merta"
+  },
+  {
+    "id": "guard_borin",
+    "name": "Guard Borin",
+    "appearance": "npc_guard",
+    "role": "guard",
+    "dialogueId": "dialogue_guard_borin"
+  },
+  {
+    "id": "guard_sena",
+    "name": "Guard Sena",
+    "appearance": "npc_guard",
+    "role": "guard",
+    "dialogueId": "dialogue_guard_sena"
+  },
+  {
+    "id": "guard_pell",
+    "name": "Guard Pell",
+    "appearance": "npc_guard",
+    "role": "guard",
+    "dialogueId": "dialogue_guard_pell"
+  },
+  {
+    "id": "shepherd_ilse",
+    "name": "Shepherd Ilse",
+    "appearance": "npc_shepherd",
+    "role": "flavor",
+    "dialogueId": "dialogue_shepherd_ilse",
+    "motion": "working"
+  },
+  {
+    "id": "ranger_tamsin",
+    "name": "Ranger Tamsin",
+    "appearance": "npc_ranger",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_ranger_tamsin",
+    "motion": "idle"
+  },
+  {
+    "id": "miner_bram",
+    "name": "Miner Bram",
+    "appearance": "npc_miner",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_miner_bram",
+    "motion": "working"
+  },
+  {
+    "id": "warden_corwin",
+    "name": "Warden Corwin",
+    "appearance": "npc_warden",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_warden_corwin",
+    "motion": "idle"
+  },
+  {
+    "id": "elder_marlow",
+    "name": "Elder Marlow",
+    "appearance": "npc_elder",
+    "role": "flavor",
+    "dialogueId": "dialogue_elder_marlow",
+    "motion": "idle"
+  },
+  {
+    "id": "baker_bess",
+    "name": "Baker Bess",
+    "appearance": "npc_baker",
+    "role": "flavor",
+    "dialogueId": "dialogue_baker_bess",
+    "motion": "working"
+  },
+  {
+    "id": "child_nell",
+    "name": "Nell",
+    "appearance": "npc_child",
+    "role": "flavor",
+    "dialogueId": "dialogue_child_nell",
+    "motion": "pacing",
+    "scale": 0.78
+  },
+  {
+    "id": "stablehand_toby",
+    "name": "Stablehand Toby",
+    "appearance": "npc_stablehand",
+    "role": "flavor",
+    "dialogueId": "dialogue_stablehand_toby",
+    "motion": "working"
+  },
+  {
+    "id": "herbalist_mae",
+    "name": "Herbalist Mae",
+    "appearance": "npc_herbalist",
+    "role": "flavor",
+    "dialogueId": "dialogue_herbalist_mae",
+    "motion": "working"
+  },
+  {
+    "id": "acolyte_fenn",
+    "name": "Acolyte Fenn",
+    "appearance": "npc_acolyte",
+    "role": "flavor",
+    "dialogueId": "dialogue_acolyte_fenn",
+    "motion": "praying"
+  },
+  {
+    "id": "clerk_sylvie",
+    "name": "Clerk Sylvie",
+    "appearance": "npc_clerk",
+    "role": "flavor",
+    "dialogueId": "dialogue_clerk_sylvie",
+    "motion": "working"
+  },
+  {
+    "id": "apprentice_pip",
+    "name": "Apprentice Pip",
+    "appearance": "npc_apprentice",
+    "role": "flavor",
+    "dialogueId": "dialogue_apprentice_pip",
+    "motion": "working"
+  },
+  {
+    "id": "bard_wren",
+    "name": "Bard Wren",
+    "appearance": "npc_bard",
+    "role": "flavor",
+    "dialogueId": "dialogue_bard_wren",
+    "motion": "playing"
+  },
+  {
+    "id": "traveler_garrick",
+    "name": "Garrick the Courier",
+    "appearance": "npc_traveler",
+    "role": "flavor",
+    "dialogueId": "dialogue_traveler_garrick",
+    "motion": "seated"
+  },
+  {
+    "id": "guildmaster_edric",
+    "name": "Guildmaster Edric",
+    "appearance": "npc_guildmaster",
+    "role": "flavor",
+    "dialogueId": "dialogue_guildmaster_edric",
+    "motion": "idle"
+  },
+  {
+    "id": "guild_scout_lyra",
+    "name": "Scout Lyra",
+    "appearance": "npc_ranger",
+    "role": "flavor",
+    "dialogueId": "dialogue_guild_scout_lyra",
+    "motion": "idle"
+  },
+  {
+    "id": "banker_quill",
+    "name": "Banker Quill",
+    "appearance": "npc_banker",
+    "role": "flavor",
+    "dialogueId": "dialogue_banker_quill",
+    "motion": "idle"
+  },
+  {
+    "id": "teller_odile",
+    "name": "Teller Odile",
+    "appearance": "npc_teller",
+    "role": "flavor",
+    "dialogueId": "dialogue_teller_odile",
+    "motion": "working"
+  },
+  {
+    "id": "farmer_holt",
+    "name": "Farmer Holt",
+    "appearance": "npc_stablehand",
+    "role": "flavor",
+    "dialogueId": "dialogue_farmer_holt",
+    "motion": "idle"
+  },
+  {
+    "id": "peddler_lorcan",
+    "name": "Peddler Lorcan",
+    "appearance": "npc_traveler",
+    "role": "flavor",
+    "dialogueId": "dialogue_peddler_lorcan",
+    "motion": "idle"
+  },
+  {
+    "id": "woodcutter_bren",
+    "name": "Woodcutter Bren",
+    "appearance": "npc_woodcutter",
+    "role": "flavor",
+    "dialogueId": "dialogue_woodcutter_bren",
+    "motion": "working"
+  },
+  {
+    "id": "ridge_scout_maddox",
+    "name": "Scout Maddox",
+    "appearance": "npc_ranger",
+    "role": "flavor",
+    "dialogueId": "dialogue_ridge_scout_maddox",
+    "motion": "idle"
+  }
+]

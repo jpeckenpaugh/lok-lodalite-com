@@ -1,0 +1,127 @@
+[
+  {
+    "id": "fighter",
+    "name": "Fighter",
+    "tagline": "Frontline bruiser",
+    "description": "Sturdy sword-and-armor brawler. Heavy Strike punishes anything that gets close.",
+    "appearance": "hero_fighter",
+    "color": "#c85a4a",
+    "baseMaxHp": 58,
+    "baseMaxMp": 16,
+    "hpPerLevel": 9,
+    "mpPerLevel": 2,
+    "startingEquipment": {
+      "main_hand": "iron_shortsword",
+      "armor": "leather_cuirass"
+    },
+    "startingItems": [
+      {
+        "itemId": "health_potion",
+        "quantity": 2
+      }
+    ],
+    "startingGold": 15,
+    "abilities": [
+      "heavy_strike",
+      "cleave"
+    ],
+    "basicAttackName": "Sword Strike"
+  },
+  {
+    "id": "archer",
+    "name": "Archer",
+    "tagline": "Ranged skirmisher",
+    "description": "Swift marksman with a shortbow and a quiver of arrows. Power Shot strikes from afar.",
+    "appearance": "hero_archer",
+    "color": "#5f9e5a",
+    "baseMaxHp": 44,
+    "baseMaxMp": 22,
+    "hpPerLevel": 6,
+    "mpPerLevel": 3,
+    "startingEquipment": {
+      "main_hand": "yew_shortbow",
+      "armor": "leather_jerkin"
+    },
+    "startingItems": [
+      {
+        "itemId": "health_potion",
+        "quantity": 2
+      },
+      {
+        "itemId": "arrows",
+        "quantity": 40
+      }
+    ],
+    "startingGold": 15,
+    "abilities": [
+      "power_shot",
+      "volley"
+    ],
+    "basicAttackName": "Quick Shot"
+  },
+  {
+    "id": "magician",
+    "name": "Magician",
+    "tagline": "Arcane caster",
+    "description": "Fragile but deadly at range. Fire Bolt burns foes; staff bolts never run out of arrows.",
+    "appearance": "hero_magician",
+    "color": "#7d6bd6",
+    "baseMaxHp": 34,
+    "baseMaxMp": 36,
+    "hpPerLevel": 4,
+    "mpPerLevel": 6,
+    "startingEquipment": {
+      "main_hand": "ash_staff",
+      "armor": "homespun_robe"
+    },
+    "startingItems": [
+      {
+        "itemId": "health_potion",
+        "quantity": 2
+      },
+      {
+        "itemId": "mana_potion",
+        "quantity": 1
+      }
+    ],
+    "startingGold": 15,
+    "abilities": [
+      "fire_bolt",
+      "frost_wave"
+    ],
+    "basicAttackName": "Staff Bolt"
+  },
+  {
+    "id": "paladin",
+    "name": "Paladin",
+    "tagline": "Shielded healer",
+    "description": "A mace-and-shield faithful who can mend their own wounds with Minor Heal.",
+    "appearance": "hero_paladin",
+    "color": "#d6b25a",
+    "baseMaxHp": 50,
+    "baseMaxMp": 24,
+    "hpPerLevel": 7,
+    "mpPerLevel": 4,
+    "startingEquipment": {
+      "main_hand": "bronze_mace",
+      "off_hand": "round_shield",
+      "armor": "chain_shirt"
+    },
+    "startingItems": [
+      {
+        "itemId": "health_potion",
+        "quantity": 2
+      },
+      {
+        "itemId": "mana_potion",
+        "quantity": 1
+      }
+    ],
+    "startingGold": 15,
+    "abilities": [
+      "minor_heal",
+      "dawn_smite"
+    ],
+    "basicAttackName": "Mace Strike"
+  }
+]

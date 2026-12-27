@@ -1,0 +1,243 @@
+[
+  {
+    "id": "heavy_strike",
+    "name": "Heavy Strike",
+    "description": "A crushing overhead blow that deals heavy damage to an adjacent enemy.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 3000,
+    "manaCost": 0,
+    "effects": [
+      "heavy_strike_damage"
+    ],
+    "unlockLevel": 1
+  },
+  {
+    "id": "power_shot",
+    "name": "Power Shot",
+    "description": "A aimed arrow that hits hard at long range. Consumes one arrow.",
+    "target": "enemy",
+    "rangeTiles": 6,
+    "cooldownMs": 3000,
+    "manaCost": 0,
+    "effects": [
+      "power_shot_damage"
+    ],
+    "ammoItemId": "arrows",
+    "ammoCost": 1,
+    "unlockLevel": 1
+  },
+  {
+    "id": "fire_bolt",
+    "name": "Fire Bolt",
+    "description": "A scorching bolt of flame that strikes a distant enemy. Costs 5 mana.",
+    "target": "enemy",
+    "rangeTiles": 5,
+    "cooldownMs": 2000,
+    "manaCost": 5,
+    "effects": [
+      "fire_bolt_damage"
+    ],
+    "unlockLevel": 1
+  },
+  {
+    "id": "minor_heal",
+    "name": "Minor Heal",
+    "description": "Channel the Dawn to restore health. Costs 6 mana.",
+    "target": "self",
+    "rangeTiles": 0,
+    "cooldownMs": 5000,
+    "manaCost": 6,
+    "effects": [
+      "minor_heal_effect"
+    ],
+    "unlockLevel": 1
+  },
+  {
+    "id": "rat_bite",
+    "name": "Rat Bite",
+    "description": "A vicious nip from a field rat.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "manaCost": 0,
+    "effects": [
+      "rat_bite_damage"
+    ],
+    "windupMs": 300
+  },
+  {
+    "id": "boar_gore",
+    "name": "Tusked Gore",
+    "description": "A territorial boar charges with its tusks.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1600,
+    "manaCost": 0,
+    "effects": [
+      "boar_gore_damage"
+    ],
+    "windupMs": 350
+  },
+  {
+    "id": "wolf_bite",
+    "name": "Wolf Bite",
+    "description": "A snapping bite from a grey wolf.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1500,
+    "manaCost": 0,
+    "effects": [
+      "wolf_bite_damage"
+    ],
+    "windupMs": 350
+  },
+  {
+    "id": "bat_bite",
+    "name": "Cave Bat Bite",
+    "description": "A quick bite from a darting cave bat.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1200,
+    "manaCost": 0,
+    "effects": [
+      "bat_bite_damage"
+    ],
+    "windupMs": 250
+  },
+  {
+    "id": "crawler_bite",
+    "name": "Mandible Crush",
+    "description": "Strong mandibles snap shut on the target.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1600,
+    "manaCost": 0,
+    "effects": [
+      "crawler_bite_damage"
+    ],
+    "windupMs": 400
+  },
+  {
+    "id": "imp_bolt",
+    "name": "Cinder Bolt",
+    "description": "A rock imp hurls a burning shard from range.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2200,
+    "manaCost": 0,
+    "effects": [
+      "imp_bolt_damage"
+    ],
+    "windupMs": 500
+  },
+  {
+    "id": "alpha_bite",
+    "name": "Alpha Bite",
+    "description": "The Alpha Wolf's tearing bite.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1500,
+    "manaCost": 0,
+    "effects": [
+      "alpha_bite_damage"
+    ],
+    "windupMs": 350
+  },
+  {
+    "id": "alpha_rend",
+    "name": "Moonfang Rend",
+    "description": "A savage lunge that tears through armor.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 4000,
+    "manaCost": 0,
+    "effects": [
+      "alpha_rend_damage"
+    ],
+    "windupMs": 700
+  },
+  {
+    "id": "boar_charge",
+    "name": "Tusked Charge",
+    "description": "A boar paws the ground, then charges across the grass.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3600,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "boar_charge_damage"
+    ]
+  },
+  {
+    "id": "alpha_leap",
+    "name": "Moonlit Leap",
+    "description": "The Alpha Wolf springs across the stones with bared fangs.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 5200,
+    "windupMs": 600,
+    "manaCost": 0,
+    "effects": [
+      "alpha_leap_damage"
+    ]
+  },
+  {
+    "id": "cleave",
+    "name": "Sweeping Cleave",
+    "description": "A wide swing that carves through every adjacent enemy. Unlocks at level 3.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 5000,
+    "manaCost": 0,
+    "unlockLevel": 3,
+    "hitAllInRange": true,
+    "effects": [
+      "cleave_damage"
+    ]
+  },
+  {
+    "id": "volley",
+    "name": "Volley",
+    "description": "Loose arrows at every enemy in range. Consumes two arrows. Unlocks at level 3.",
+    "target": "enemy",
+    "rangeTiles": 6,
+    "cooldownMs": 6000,
+    "manaCost": 0,
+    "unlockLevel": 3,
+    "hitAllInRange": true,
+    "effects": [
+      "volley_damage"
+    ],
+    "ammoItemId": "arrows",
+    "ammoCost": 2
+  },
+  {
+    "id": "frost_wave",
+    "name": "Frost Wave",
+    "description": "A burst of biting frost that sweeps all nearby enemies. Unlocks at level 3.",
+    "target": "enemy",
+    "rangeTiles": 3,
+    "cooldownMs": 5500,
+    "manaCost": 10,
+    "unlockLevel": 3,
+    "hitAllInRange": true,
+    "effects": [
+      "frost_wave_damage"
+    ]
+  },
+  {
+    "id": "dawn_smite",
+    "name": "Dawn Smite",
+    "description": "Call down a lance of dawnfire on an enemy within two tiles. Unlocks at level 3.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4200,
+    "manaCost": 8,
+    "unlockLevel": 3,
+    "effects": [
+      "dawn_smite_damage"
+    ]
+  }
+]

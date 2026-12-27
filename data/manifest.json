@@ -1,0 +1,20 @@
+{
+  "packVersion": 1,
+  "id": "north",
+  "files": [
+    "tiles",
+    "appearances",
+    "effects",
+    "abilities",
+    "items",
+    "vocations",
+    "lootTables",
+    "creatures",
+    "npcs",
+    "shops",
+    "dialogues",
+    "quests",
+    "areas",
+    "progression"
+  ]
+}

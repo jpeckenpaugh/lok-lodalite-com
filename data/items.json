@@ -1,0 +1,246 @@
+[
+  {
+    "id": "iron_shortsword",
+    "name": "Iron Shortsword",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A dependable shortsword issued to Havenreach's north-watch militia.",
+    "value": 20,
+    "weapon": { "minDamage": 5, "maxDamage": 8, "rangeTiles": 1, "cooldownMs": 900 }
+  },
+  {
+    "id": "yew_shortbow",
+    "name": "Yew Shortbow",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A light bow that fires arrows at range. Keep a full quiver.",
+    "value": 24,
+    "weapon": { "minDamage": 4, "maxDamage": 7, "rangeTiles": 5, "cooldownMs": 1100, "ammoId": "arrows", "ammoPerShot": 1 }
+  },
+  {
+    "id": "ash_staff",
+    "name": "Ash Staff",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A spellscarred staff that looses small bolts of raw force.",
+    "value": 20,
+    "weapon": { "minDamage": 3, "maxDamage": 6, "rangeTiles": 4, "cooldownMs": 1000 }
+  },
+  {
+    "id": "bronze_mace",
+    "name": "Bronze Mace",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A sturdy mace blessed at the Temple of the Dawn.",
+    "value": 22,
+    "weapon": { "minDamage": 4, "maxDamage": 7, "rangeTiles": 1, "cooldownMs": 1000 }
+  },
+  {
+    "id": "steel_longsword",
+    "name": "Steel Longsword",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "Hagar's forgework — heavier, truer, and a fine upgrade for a Fighter.",
+    "value": 80,
+    "vocations": ["fighter"],
+    "weapon": { "minDamage": 8, "maxDamage": 12, "rangeTiles": 1, "cooldownMs": 850 }
+  },
+  {
+    "id": "hunting_bow",
+    "name": "Hunting Bow",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A recurved bow built for long shots in the whispering pines.",
+    "value": 80,
+    "vocations": ["archer"],
+    "weapon": { "minDamage": 7, "maxDamage": 11, "rangeTiles": 6, "cooldownMs": 1000, "ammoId": "arrows", "ammoPerShot": 1 }
+  },
+  {
+    "id": "oak_spellstaff",
+    "name": "Oak Spellstaff",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A deep-grained staff set with a focus crystal. Widens a Magician's mana pool.",
+    "value": 80,
+    "vocations": ["magician"],
+    "stats": { "maxMp": 6 },
+    "weapon": { "minDamage": 5, "maxDamage": 9, "rangeTiles": 5, "cooldownMs": 900 }
+  },
+  {
+    "id": "blessed_warhammer",
+    "name": "Blessed Warhammer",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A hammer inscribed with dawn-runes for the temple's front line.",
+    "value": 80,
+    "vocations": ["paladin"],
+    "stats": { "maxMp": 5 },
+    "weapon": { "minDamage": 7, "maxDamage": 11, "rangeTiles": 1, "cooldownMs": 950 }
+  },
+  {
+    "id": "leather_cuirass",
+    "name": "Leather Cuirass",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Boiled leather plates over a padded gambeson.",
+    "value": 18,
+    "stats": { "defense": 1 }
+  },
+  {
+    "id": "leather_jerkin",
+    "name": "Leather Jerkin",
+    "type": "armor",
+    "slot": "armor",
+    "description": "A quiet, flexible jerkin that keeps an archer light on their feet.",
+    "value": 14,
+    "stats": { "defense": 1 }
+  },
+  {
+    "id": "homespun_robe",
+    "name": "Homespun Robe",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Grey cloth stitched with faint silver threads. Lightly wards the mind.",
+    "value": 10,
+    "stats": { "defense": 0, "maxMp": 5 }
+  },
+  {
+    "id": "chain_shirt",
+    "name": "Chain Shirt",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Iron rings worn over a quilted coat — solid protection for a shield-bearer.",
+    "value": 20,
+    "stats": { "defense": 2 }
+  },
+  {
+    "id": "round_shield",
+    "name": "Round Shield",
+    "type": "shield",
+    "slot": "off_hand",
+    "description": "An oak shield with a bronze boss, balanced for mace work.",
+    "value": 18,
+    "stats": { "defense": 2 }
+  },
+  {
+    "id": "reinforced_leathers",
+    "name": "Reinforced Leathers",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Layered hide with riveted shoulder guards.",
+    "value": 60,
+    "stats": { "defense": 3, "maxHp": 6 }
+  },
+  {
+    "id": "tower_shield",
+    "name": "Tower Shield",
+    "type": "shield",
+    "slot": "off_hand",
+    "description": "A tall iron-bound shield that turns aside claws and tusks alike.",
+    "value": 55,
+    "vocations": ["paladin"],
+    "stats": { "defense": 3, "maxHp": 4 }
+  },
+  {
+    "id": "moonfang_charm",
+    "name": "Moonfang Charm",
+    "type": "relic",
+    "slot": "relic",
+    "description": "A wolf-fang talisman from Warden Corwin's stores. Warm to the touch.",
+    "value": 60,
+    "stats": { "defense": 1, "maxHp": 10, "maxMp": 6 }
+  },
+  {
+    "id": "health_potion",
+    "name": "Health Potion",
+    "type": "consumable",
+    "icon": "H",
+    "description": "A red tonic that restores 32 health.",
+    "value": 12,
+    "maxStack": 20,
+    "consumable": { "healHp": 32 }
+  },
+  {
+    "id": "mana_potion",
+    "name": "Mana Potion",
+    "type": "consumable",
+    "icon": "M",
+    "description": "A blue tonic that restores 24 mana.",
+    "value": 14,
+    "maxStack": 20,
+    "consumable": { "restoreMp": 24 }
+  },
+  {
+    "id": "arrows",
+    "name": "Arrows",
+    "type": "ammo",
+    "icon": "»",
+    "description": "Fletched arrows for a shortbow or hunting bow.",
+    "value": 1,
+    "maxStack": 99
+  },
+  {
+    "id": "rat_tail",
+    "name": "Rat Tail",
+    "type": "treasure",
+    "description": "A grisly trophy the merchant will still buy for a few coins.",
+    "value": 3
+  },
+  {
+    "id": "boar_tusk",
+    "name": "Boar Tusk",
+    "type": "treasure",
+    "description": "A curved tusk prized by carvers and charm-makers.",
+    "value": 7
+  },
+  {
+    "id": "wolf_pelt",
+    "name": "Wolf Pelt",
+    "type": "treasure",
+    "description": "A thick grey pelt, worth good coin to a leatherworker.",
+    "value": 12
+  },
+  {
+    "id": "wolf_fang",
+    "name": "Wolf Fang",
+    "type": "treasure",
+    "description": "A sharp grey fang; a common trophy from the Whispering Woods.",
+    "value": 8
+  },
+  {
+    "id": "bat_wing",
+    "name": "Bat Wing",
+    "type": "treasure",
+    "description": "A leathery cave-bat wing, useful to alchemists.",
+    "value": 8
+  },
+  {
+    "id": "cave_moss",
+    "name": "Cave Moss",
+    "type": "material",
+    "description": "Pale moss scraped from Blackroot's damp stones.",
+    "value": 10
+  },
+  {
+    "id": "glowcap",
+    "name": "Glowcap",
+    "type": "material",
+    "icon": "*",
+    "description": "A faintly glowing cave mushroom that grows on crawler nests.",
+    "value": 6
+  },
+  {
+    "id": "imp_stone",
+    "name": "Imp Stone",
+    "type": "treasure",
+    "description": "A warm cinder pebble left behind by a defeated rock imp.",
+    "value": 14
+  },
+  {
+    "id": "moonfang_pelt",
+    "name": "Moonfang Pelt",
+    "type": "treasure",
+    "description": "The huge silver-black pelt of the Alpha Wolf.",
+    "value": 30
+  }
+]

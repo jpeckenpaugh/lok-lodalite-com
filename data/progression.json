@@ -1,0 +1,13 @@
+{
+  "maxLevel": 32,
+  "xpToNext": [
+    40, 70, 110, 160, 220, 280, 360, 470, 600, 750,
+    920, 1110, 1320, 1550, 1800, 2070, 2360, 2670, 3000, 3350,
+    3720, 4110, 4520, 4950, 5400, 5870, 6360, 6870, 7400, 7950,
+    8520
+  ],
+  "levelUpFullRestore": true,
+  "backpackSlots": 24,
+  "moveIntervalTicks": 2,
+  "deathRespawnArea": "havenreach"
+}

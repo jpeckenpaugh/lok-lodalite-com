@@ -1,0 +1,24 @@
+[
+  {
+    "id": "havenreach_merchant",
+    "name": "Tobin's Trade Goods",
+    "greeting": "Potions, arrows, and a fair price for anything you haul in from the wilds. What'll it be?",
+    "buyRate": 0.5,
+    "stock": ["health_potion", "mana_potion", "arrows"]
+  },
+  {
+    "id": "havenreach_smith",
+    "name": "Hagar's Forge",
+    "greeting": "Steel for coin, coin for old steel. Take a look at what's cooling on the rack.",
+    "buyRate": 0.5,
+    "stock": [
+      "steel_longsword",
+      "hunting_bow",
+      "oak_spellstaff",
+      "blessed_warhammer",
+      "reinforced_leathers",
+      "tower_shield",
+      "arrows"
+    ]
+  }
+]

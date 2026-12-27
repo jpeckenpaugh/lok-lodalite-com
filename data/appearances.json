@@ -1,0 +1,420 @@
+[
+  {
+    "id": "hero_fighter",
+    "name": "Fighter",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#b5483b",
+      "secondary": "#4a3b33",
+      "accent": "#d8c9a3",
+      "detail": "#f0d9b5"
+    }
+  },
+  {
+    "id": "hero_archer",
+    "name": "Archer",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4d8b4a",
+      "secondary": "#5c4027",
+      "accent": "#d8c9a3",
+      "detail": "#f0d9b5"
+    }
+  },
+  {
+    "id": "hero_magician",
+    "name": "Magician",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6c55b8",
+      "secondary": "#3c315e",
+      "accent": "#8fe3ff",
+      "detail": "#f0d9b5"
+    }
+  },
+  {
+    "id": "hero_paladin",
+    "name": "Paladin",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#c9a23c",
+      "secondary": "#6b5a2e",
+      "accent": "#f4f1e0",
+      "detail": "#f0d9b5"
+    }
+  },
+  {
+    "id": "npc_guard",
+    "name": "Town Guard",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#586b7a",
+      "secondary": "#2f3a44",
+      "accent": "#c7a44a",
+      "detail": "#e3c59b"
+    }
+  },
+  {
+    "id": "npc_merchant",
+    "name": "Merchant",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#a55f2d",
+      "secondary": "#5d3a1e",
+      "accent": "#e8c95a",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_smith",
+    "name": "Smith",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5b4a44",
+      "secondary": "#2e2622",
+      "accent": "#d06b3c",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_temple",
+    "name": "Temple Sister",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#e3dcc8",
+      "secondary": "#8b7f69",
+      "accent": "#f2c95c",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_innkeeper",
+    "name": "Innkeeper",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7b4d6b",
+      "secondary": "#3f2739",
+      "accent": "#f0d48a",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_shepherd",
+    "name": "Shepherd",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#8a7c4f",
+      "secondary": "#4c4430",
+      "accent": "#f0e3bb",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_ranger",
+    "name": "Ranger",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#3f6f4c",
+      "secondary": "#2a3d2c",
+      "accent": "#c7b074",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_miner",
+    "name": "Miner",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6b5a4a",
+      "secondary": "#3a3028",
+      "accent": "#f0b85a",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_warden",
+    "name": "Ridge Warden",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#3f5d78",
+      "secondary": "#243347",
+      "accent": "#cfd9e6",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "field_rat",
+    "name": "Field Rat",
+    "shape": "rat",
+    "colors": {
+      "primary": "#7b6650",
+      "secondary": "#4e4034",
+      "accent": "#d9a68a",
+      "detail": "#f0e2c8"
+    }
+  },
+  {
+    "id": "meadow_rabbit",
+    "name": "Meadow Rabbit",
+    "shape": "rabbit",
+    "colors": {
+      "primary": "#cbb99a",
+      "secondary": "#8f7b63",
+      "accent": "#f2e6d0",
+      "detail": "#ffffff"
+    }
+  },
+  {
+    "id": "meadow_deer",
+    "name": "Meadow Deer",
+    "shape": "deer",
+    "colors": {
+      "primary": "#a4754a",
+      "secondary": "#6b4a2e",
+      "accent": "#f0dfc0",
+      "detail": "#2c2118"
+    }
+  },
+  {
+    "id": "wild_boar",
+    "name": "Wild Boar",
+    "shape": "boar",
+    "colors": {
+      "primary": "#6a4a3a",
+      "secondary": "#3e2a20",
+      "accent": "#e6d8c2",
+      "detail": "#1f1612"
+    }
+  },
+  {
+    "id": "old_tortoise",
+    "name": "Old Tortoise",
+    "shape": "tortoise",
+    "colors": {
+      "primary": "#5c7a4a",
+      "secondary": "#3a4f32",
+      "accent": "#d7c27a",
+      "detail": "#1f281a"
+    }
+  },
+  {
+    "id": "grey_wolf",
+    "name": "Grey Wolf",
+    "shape": "wolf",
+    "colors": {
+      "primary": "#8b8f96",
+      "secondary": "#4b4f57",
+      "accent": "#d9dce0",
+      "detail": "#f2c14e"
+    }
+  },
+  {
+    "id": "alpha_wolf",
+    "name": "Alpha Wolf",
+    "shape": "wolf",
+    "colors": {
+      "primary": "#4a4e58",
+      "secondary": "#25282f",
+      "accent": "#d7d9df",
+      "detail": "#ff5b4a"
+    }
+  },
+  {
+    "id": "cave_bat",
+    "name": "Cave Bat",
+    "shape": "bird",
+    "colors": {
+      "primary": "#4d3d5a",
+      "secondary": "#2a2131",
+      "accent": "#b9a4cf",
+      "detail": "#f2c14e"
+    }
+  },
+  {
+    "id": "cave_crawler",
+    "name": "Cave Crawler",
+    "shape": "crawler",
+    "colors": {
+      "primary": "#5a6b4f",
+      "secondary": "#2f3a2a",
+      "accent": "#c8e86b",
+      "detail": "#f2e6a0"
+    }
+  },
+  {
+    "id": "rock_imp",
+    "name": "Rock Imp",
+    "shape": "imp",
+    "colors": {
+      "primary": "#77726b",
+      "secondary": "#46423d",
+      "accent": "#ff9a4a",
+      "detail": "#e8d8b8"
+    }
+  },
+  {
+    "id": "npc_elder",
+    "name": "Elder",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7a8394",
+      "secondary": "#3e4656",
+      "accent": "#d9c9a4",
+      "detail": "#e8c9a4"
+    }
+  },
+  {
+    "id": "npc_baker",
+    "name": "Baker",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#c27a68",
+      "secondary": "#6f3f3a",
+      "accent": "#f0e3c8",
+      "detail": "#e8c9a4"
+    }
+  },
+  {
+    "id": "npc_child",
+    "name": "Town Child",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#d8b24a",
+      "secondary": "#4f7a52",
+      "accent": "#f2e8c8",
+      "detail": "#f0d2b0"
+    }
+  },
+  {
+    "id": "npc_stablehand",
+    "name": "Stablehand",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#8b6b4a",
+      "secondary": "#4c3826",
+      "accent": "#d6c19a",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_herbalist",
+    "name": "Herbalist",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4f7a55",
+      "secondary": "#2f4a34",
+      "accent": "#cdbb8e",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_acolyte",
+    "name": "Acolyte",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#d8d0ba",
+      "secondary": "#5b7aa0",
+      "accent": "#f2df9e",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_clerk",
+    "name": "Clerk",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4a7a7a",
+      "secondary": "#274a4e",
+      "accent": "#e6d6ac",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_apprentice",
+    "name": "Apprentice",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#b56a3a",
+      "secondary": "#5d3620",
+      "accent": "#e8c56a",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_bard",
+    "name": "Bard",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7c4d84",
+      "secondary": "#412a4a",
+      "accent": "#f0cf7a",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_traveler",
+    "name": "Courier",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6b6a55",
+      "secondary": "#3b3d2e",
+      "accent": "#d6b676",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_guildmaster",
+    "name": "Guildmaster",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#2f4d72",
+      "secondary": "#1c2e47",
+      "accent": "#e0b45c",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_banker",
+    "name": "Banker",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#3f5a44",
+      "secondary": "#243326",
+      "accent": "#e0b45c",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_teller",
+    "name": "Teller",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5a6172",
+      "secondary": "#333947",
+      "accent": "#dfd8c4",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "farm_sheep",
+    "name": "Farm Sheep",
+    "shape": "sheep",
+    "colors": {
+      "primary": "#e6dfcf",
+      "secondary": "#bdb49f",
+      "accent": "#d8c49a",
+      "detail": "#3a3330"
+    }
+  },
+  {
+    "id": "npc_woodcutter",
+    "name": "Woodcutter",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5d6b3f",
+      "secondary": "#3b2e22",
+      "accent": "#c9a45c",
+      "detail": "#e0b88c"
+    }
+  }
+]

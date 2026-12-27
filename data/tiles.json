@@ -1,0 +1,157 @@
+[
+  {
+    "id": "grass",
+    "name": "Grass",
+    "walkable": true
+  },
+  {
+    "id": "meadow",
+    "name": "Meadow Grass",
+    "walkable": true
+  },
+  {
+    "id": "path",
+    "name": "Dirt Road",
+    "walkable": true
+  },
+  {
+    "id": "stone_floor",
+    "name": "Flagstone",
+    "walkable": true
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "walkable": true
+  },
+  {
+    "id": "field",
+    "name": "Crop Field",
+    "walkable": true
+  },
+  {
+    "id": "gate",
+    "name": "Gate Arch",
+    "walkable": true
+  },
+  {
+    "id": "cave_floor",
+    "name": "Cave Floor",
+    "walkable": true
+  },
+  {
+    "id": "cave_mouth",
+    "name": "Cave Mouth",
+    "walkable": true
+  },
+  {
+    "id": "sand",
+    "name": "Sand",
+    "walkable": true
+  },
+  {
+    "id": "wall",
+    "name": "Town Wall",
+    "walkable": false
+  },
+  {
+    "id": "roof",
+    "name": "Building",
+    "walkable": false
+  },
+  {
+    "id": "tree",
+    "name": "Tree",
+    "walkable": false
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "walkable": false
+  },
+  {
+    "id": "rock",
+    "name": "Rock",
+    "walkable": false
+  },
+  {
+    "id": "fence",
+    "name": "Fence",
+    "walkable": false
+  },
+  {
+    "id": "cave_wall",
+    "name": "Cave Wall",
+    "walkable": false
+  },
+  {
+    "id": "fountain",
+    "name": "Fountain",
+    "walkable": false
+  },
+  {
+    "id": "lamp",
+    "name": "Lamp Post",
+    "walkable": false
+  },
+  {
+    "id": "stall",
+    "name": "Market Stall",
+    "walkable": false
+  },
+  {
+    "id": "monolith",
+    "name": "Standing Stone",
+    "walkable": false
+  },
+  {
+    "id": "crystal",
+    "name": "Glow Crystal",
+    "walkable": false
+  },
+  {
+    "id": "cobble",
+    "name": "Cobblestone Road",
+    "walkable": true
+  },
+  {
+    "id": "hedge",
+    "name": "Garden Hedge",
+    "walkable": false
+  },
+  {
+    "id": "wood_floor",
+    "name": "Wooden Floor",
+    "walkable": true
+  },
+  {
+    "id": "carpet",
+    "name": "Woven Carpet",
+    "walkable": true
+  },
+  {
+    "id": "interior_wall",
+    "name": "Interior Wall",
+    "walkable": false
+  },
+  {
+    "id": "prop_slot",
+    "name": "Furniture Slot",
+    "walkable": false
+  },
+  {
+    "id": "doorway",
+    "name": "Doorway",
+    "walkable": true
+  },
+  {
+    "id": "snow",
+    "name": "Frost Snow",
+    "walkable": true
+  },
+  {
+    "id": "cliff",
+    "name": "Cliff Face",
+    "walkable": false
+  }
+]
