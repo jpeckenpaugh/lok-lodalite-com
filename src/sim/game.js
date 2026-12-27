@@ -5,6 +5,8 @@ import {
   isWalkableTile,
   isBlockedByPlacement,
   getTransitionAt,
+  getNpcPlacementAt,
+  getObjectAt,
   findNpcPlacement,
   createAreaRuntime,
   entityAt,
@@ -135,8 +137,26 @@ function tryMovePlayer(state, registry, dx, dy) {
   const nx = state.playerPos.x + dx;
   const ny = state.playerPos.y + dy;
   if (!isWalkableTile(registry, areaId, nx, ny)) return false;
+  const npcPlacement = getNpcPlacementAt(registry, areaId, nx, ny);
+  const object = getObjectAt(registry, areaId, nx, ny);
+  const creature = entityAt(state.entities, nx, ny);
+  if (npcPlacement || object || creature) {
+    state.facing = facingFor(dx, dy);
+    if (creature && isAttackable(creature, registry)) {
+      // Bumping an attackable creature focuses it and performs a default attack when ready.
+      state.targetId = creature.id;
+      if ((state.cooldowns.basicReadyTick || 0) <= state.tick) {
+        useBasicAttack(state, registry, creature.id);
+      }
+      return false;
+    }
+    // Bumping an NPC, sign/chest or friendly creature interacts with it automatically.
+    const targetId = npcPlacement ? npcPlacement.npcId : object ? object.id : creature.id;
+    interact(state, registry, targetId);
+    state.moveIntent = null;
+    return false;
+  }
   if (isBlockedByPlacement(registry, areaId, nx, ny)) return false;
-  if (entityAt(state.entities, nx, ny)) return false;
   const transition = getTransitionAt(registry, areaId, nx, ny);
   if (transition) {
     const blockedByFlag = transition.requiresFlag && !state.flags[transition.requiresFlag];

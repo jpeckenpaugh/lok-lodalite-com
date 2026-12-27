@@ -10,36 +10,26 @@
 </head>
 <body>
   <div id="app" class="app">
-    <header class="topbar">
-      <div class="brand">
-        <span class="brand-sigil" aria-hidden="true">L</span>
-        <div class="brand-text">
-          <h1>LOKARTA</h1>
-          <p>Come Into the Light · Northern Proof of Concept</p>
-        </div>
-      </div>
-      <div class="top-actions">
-        <span id="save-indicator" class="save-indicator" aria-live="polite"></span>
-        <button id="sound-btn" type="button" class="btn ghost" aria-pressed="true">Sound: On</button>
-        <button id="help-btn" type="button" class="btn ghost" data-action="help">Help</button>
-        <button id="title-btn" type="button" class="btn ghost" data-action="title">Title</button>
-      </div>
-    </header>
-
     <main class="game-layout">
-      <aside class="panel log-panel" aria-label="Event log">
-        <div class="panel-heading">Event Log</div>
-        <div id="log-entries" class="log-entries" aria-live="polite"></div>
-      </aside>
-
       <section class="stage" aria-label="World view">
         <div class="viewport-shell">
-          <canvas id="game-canvas" width="1152" height="800" aria-label="Lokarta world view"></canvas>
+          <canvas id="game-canvas" width="576" height="496" aria-label="Lokarta world view"></canvas>
           <div id="location-banner" class="location-banner"></div>
           <div id="target-banner" class="target-banner" hidden></div>
+          <div class="hud-controls" aria-label="Game controls">
+            <span id="save-indicator" class="save-indicator" aria-live="polite"></span>
+            <button id="sound-btn" type="button" class="hud-icon-btn" aria-pressed="true" aria-label="Sound: On" title="Sound: On">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="sound-waves" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="sound-slash" d="M4 4l16 16"/></svg>
+            </button>
+            <button id="help-btn" type="button" class="hud-icon-btn" data-action="help" aria-label="Help" title="Help">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.4 9a2.7 2.7 0 1 1 4.3 2.1c-.9.7-1.7 1.2-1.7 2.4"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button id="title-btn" type="button" class="hud-icon-btn" data-action="title" aria-label="Title" title="Title menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5L12 4l8 7.5"/><path d="M6.5 10.5V20h11v-9.5"/><path d="M10 20v-5h4v5"/></svg>
+            </button>
+          </div>
+          <div id="world-prompt" class="world-prompt" aria-live="polite"></div>
         </div>
-        <div id="action-bar" class="action-bar" role="toolbar" aria-label="Actions"></div>
-        <div id="world-prompt" class="world-prompt" aria-live="polite"></div>
       </section>
 
       <aside class="panel sidebar" aria-label="Character">
@@ -48,8 +38,12 @@
           <div id="status-panel" class="status-panel"></div>
         </section>
         <section id="objective-panel" class="sidebar-section objective-panel"></section>
-        <section id="equipment-panel" class="sidebar-section equipment-panel"></section>
+        <section id="loadout-panel" class="sidebar-section loadout-panel"></section>
         <section id="backpack-panel" class="sidebar-section backpack-panel"></section>
+        <section class="sidebar-section log-section" aria-label="Event log">
+          <div class="section-title">Event Log</div>
+          <div id="log-entries" class="log-entries" aria-live="polite"></div>
+        </section>
       </aside>
     </main>
 

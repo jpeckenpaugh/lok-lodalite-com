@@ -252,8 +252,8 @@
         "label": "Enter the Temple of the Dawn",
         "target": {
           "area": "havenreach_temple",
-          "x": 15,
-          "y": 14
+          "x": 8,
+          "y": 9
         }
       },
       {
@@ -263,8 +263,8 @@
         "label": "Enter the Guildhall",
         "target": {
           "area": "havenreach_guild",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
         }
       },
       {
@@ -274,8 +274,8 @@
         "label": "Enter Tobin's Trading Post",
         "target": {
           "area": "havenreach_trade",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
         }
       },
       {
@@ -285,8 +285,8 @@
         "label": "Enter the Bank of Havenreach",
         "target": {
           "area": "havenreach_bank",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
         }
       },
       {
@@ -296,8 +296,8 @@
         "label": "Enter The Silver Stag",
         "target": {
           "area": "havenreach_inn",
-          "x": 15,
-          "y": 14
+          "x": 7,
+          "y": 8
         }
       },
       {
@@ -307,8 +307,8 @@
         "label": "Enter Hagar's Forge",
         "target": {
           "area": "havenreach_forge",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
         }
       }
     ],
@@ -532,24 +532,17 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Warm candlelight pools across worn flagstones. The air smells of beeswax and rain.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSxSSSSSSSSSSSSxSSSSSSS#",
-      "#SSSSSSSSxSSSxSxSxSSxSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSxxxxCCSxxxxSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSxxxxCCSxxxxSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSxSxxxxCCSxxxxxSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSxSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "###############D##############"
+      "################",
+      "#SSxSSSSSSSSxSS#",
+      "#SSSSSxSxSxSSSS#",
+      "#SSxSSSSCSSSxSS#",
+      "#SSSSSSSCSSSSSS#",
+      "#SSSxxxxCxxxxSS#",
+      "#SSSSSSSCSSSSSS#",
+      "#SSSxxxxCxxxxSS#",
+      "#SSxSSSSCSSSxxS#",
+      "#SSSSSSSCSSSSSS#",
+      "########D#######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -560,235 +553,187 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 8,
+      "y": 9
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "sister_elowen",
-        "x": 15,
-        "y": 5
+        "x": 8,
+        "y": 4
       },
       {
         "npcId": "acolyte_fenn",
-        "x": 12,
-        "y": 5
+        "x": 5,
+        "y": 4
       }
     ],
     "objects": [],
     "props": [
       {
-        "id": "havenreach_temple_altar_0",
-        "type": "altar",
-        "x": 15,
-        "y": 4
+        "id": "havenreach_temple_pew_0",
+        "type": "pew",
+        "x": 4,
+        "y": 5
       },
       {
-        "id": "havenreach_temple_candle_stand_1",
-        "type": "candle_stand",
-        "x": 13,
-        "y": 4
+        "id": "havenreach_temple_pew_1",
+        "type": "pew",
+        "x": 4,
+        "y": 7
       },
       {
-        "id": "havenreach_temple_candle_stand_2",
-        "type": "candle_stand",
-        "x": 17,
-        "y": 4
+        "id": "havenreach_temple_pew_2",
+        "type": "pew",
+        "x": 5,
+        "y": 5
       },
       {
-        "id": "havenreach_temple_statue_3",
-        "type": "statue",
-        "x": 9,
-        "y": 4
+        "id": "havenreach_temple_pew_3",
+        "type": "pew",
+        "x": 5,
+        "y": 7
       },
       {
-        "id": "havenreach_temple_statue_4",
-        "type": "statue",
-        "x": 20,
-        "y": 4
+        "id": "havenreach_temple_pew_4",
+        "type": "pew",
+        "x": 6,
+        "y": 5
       },
       {
-        "id": "havenreach_temple_banner_5",
-        "type": "banner",
-        "x": 8,
-        "y": 3
+        "id": "havenreach_temple_pew_5",
+        "type": "pew",
+        "x": 6,
+        "y": 7
       },
       {
-        "id": "havenreach_temple_banner_6",
-        "type": "banner",
-        "x": 21,
-        "y": 3
+        "id": "havenreach_temple_pew_6",
+        "type": "pew",
+        "x": 7,
+        "y": 5
       },
       {
         "id": "havenreach_temple_pew_7",
         "type": "pew",
-        "x": 10,
+        "x": 7,
         "y": 7
       },
       {
         "id": "havenreach_temple_pew_8",
         "type": "pew",
-        "x": 11,
-        "y": 7
+        "x": 9,
+        "y": 5
       },
       {
         "id": "havenreach_temple_pew_9",
         "type": "pew",
-        "x": 12,
+        "x": 9,
         "y": 7
       },
       {
         "id": "havenreach_temple_pew_10",
         "type": "pew",
-        "x": 13,
-        "y": 7
+        "x": 10,
+        "y": 5
       },
       {
         "id": "havenreach_temple_pew_11",
         "type": "pew",
-        "x": 17,
+        "x": 10,
         "y": 7
       },
       {
         "id": "havenreach_temple_pew_12",
         "type": "pew",
-        "x": 18,
-        "y": 7
+        "x": 11,
+        "y": 5
       },
       {
         "id": "havenreach_temple_pew_13",
         "type": "pew",
-        "x": 19,
+        "x": 11,
         "y": 7
       },
       {
         "id": "havenreach_temple_pew_14",
         "type": "pew",
-        "x": 20,
-        "y": 7
+        "x": 12,
+        "y": 5
       },
       {
         "id": "havenreach_temple_pew_15",
         "type": "pew",
-        "x": 10,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_16",
-        "type": "pew",
-        "x": 11,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_17",
-        "type": "pew",
         "x": 12,
-        "y": 9
+        "y": 7
       },
       {
-        "id": "havenreach_temple_pew_18",
-        "type": "pew",
-        "x": 13,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_19",
-        "type": "pew",
-        "x": 17,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_20",
-        "type": "pew",
-        "x": 18,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_21",
-        "type": "pew",
-        "x": 19,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_22",
-        "type": "pew",
-        "x": 20,
-        "y": 9
-      },
-      {
-        "id": "havenreach_temple_pew_23",
-        "type": "pew",
-        "x": 10,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_24",
-        "type": "pew",
-        "x": 11,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_25",
-        "type": "pew",
-        "x": 12,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_26",
-        "type": "pew",
-        "x": 13,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_27",
-        "type": "pew",
-        "x": 17,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_28",
-        "type": "pew",
-        "x": 18,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_29",
-        "type": "pew",
-        "x": 19,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_pew_30",
-        "type": "pew",
-        "x": 20,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_plant_31",
-        "type": "plant",
+        "id": "havenreach_temple_altar_16",
+        "type": "altar",
         "x": 8,
-        "y": 11
+        "y": 2
       },
       {
-        "id": "havenreach_temple_plant_32",
-        "type": "plant",
-        "x": 21,
-        "y": 11
-      },
-      {
-        "id": "havenreach_temple_candle_stand_33",
+        "id": "havenreach_temple_candle_stand_17",
         "type": "candle_stand",
-        "x": 22,
-        "y": 13
+        "x": 6,
+        "y": 2
+      },
+      {
+        "id": "havenreach_temple_candle_stand_18",
+        "type": "candle_stand",
+        "x": 10,
+        "y": 2
+      },
+      {
+        "id": "havenreach_temple_statue_19",
+        "type": "statue",
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": "havenreach_temple_statue_20",
+        "type": "statue",
+        "x": 12,
+        "y": 3
+      },
+      {
+        "id": "havenreach_temple_banner_21",
+        "type": "banner",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": "havenreach_temple_banner_22",
+        "type": "banner",
+        "x": 12,
+        "y": 1
+      },
+      {
+        "id": "havenreach_temple_plant_23",
+        "type": "plant",
+        "x": 3,
+        "y": 8
+      },
+      {
+        "id": "havenreach_temple_plant_24",
+        "type": "plant",
+        "x": 12,
+        "y": 8
+      },
+      {
+        "id": "havenreach_temple_candle_stand_25",
+        "type": "candle_stand",
+        "x": 13,
+        "y": 8
       }
     ],
     "transitions": [
       {
         "id": "exit_temple",
-        "x": 15,
-        "y": 17,
+        "x": 8,
+        "y": 10,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -811,24 +756,15 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Shelves of tonics, coils of rope and neatly fletched arrows crowd every wall.",
     "map": [
-      "##############################",
-      "#............................#",
-      "#............................#",
-      "#.......xxxx......xxxx.......#",
-      "#............................#",
-      "#......x..............x......#",
-      "#......x...xxxx.xxx...x......#",
-      "#..............C.............#",
-      "#......x.......C.............#",
-      "#..............C....x........#",
-      "#..............C.............#",
-      "#.......x......C......x......#",
-      "#.......xx.....C.....x.......#",
-      "#..............C.............#",
-      "#............................#",
-      "#............................#",
-      "#............................#",
-      "###############D##############"
+      "#############",
+      "#x.xxx.xxx.x#",
+      "#x.........x#",
+      "#..........x#",
+      "#..xxx.xxx..#",
+      "#.....C.....#",
+      "#x....C....x#",
+      "#x....C.....#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -839,21 +775,21 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "merchant_tobin",
-        "x": 15,
-        "y": 5
+        "x": 6,
+        "y": 3
       },
       {
         "npcId": "clerk_sylvie",
-        "x": 19,
-        "y": 8
+        "x": 9,
+        "y": 5
       }
     ],
     "objects": [],
@@ -861,165 +797,129 @@
       {
         "id": "havenreach_trade_counter_0",
         "type": "counter",
-        "x": 11,
-        "y": 6
+        "x": 3,
+        "y": 4
       },
       {
         "id": "havenreach_trade_counter_1",
         "type": "counter",
-        "x": 12,
-        "y": 6
+        "x": 4,
+        "y": 4
       },
       {
         "id": "havenreach_trade_counter_2",
         "type": "counter",
-        "x": 13,
-        "y": 6
+        "x": 5,
+        "y": 4
       },
       {
         "id": "havenreach_trade_counter_3",
         "type": "counter",
-        "x": 14,
-        "y": 6
+        "x": 7,
+        "y": 4
       },
       {
         "id": "havenreach_trade_counter_4",
         "type": "counter",
-        "x": 16,
-        "y": 6
+        "x": 8,
+        "y": 4
       },
       {
         "id": "havenreach_trade_counter_5",
         "type": "counter",
-        "x": 17,
-        "y": 6
+        "x": 9,
+        "y": 4
       },
       {
-        "id": "havenreach_trade_counter_6",
-        "type": "counter",
-        "x": 18,
-        "y": 6
+        "id": "havenreach_trade_shelf_6",
+        "type": "shelf",
+        "x": 3,
+        "y": 1
       },
       {
         "id": "havenreach_trade_shelf_7",
         "type": "shelf",
-        "x": 8,
-        "y": 3
+        "x": 4,
+        "y": 1
       },
       {
         "id": "havenreach_trade_shelf_8",
         "type": "shelf",
-        "x": 9,
-        "y": 3
+        "x": 5,
+        "y": 1
       },
       {
         "id": "havenreach_trade_shelf_9",
         "type": "shelf",
-        "x": 10,
-        "y": 3
+        "x": 7,
+        "y": 1
       },
       {
         "id": "havenreach_trade_shelf_10",
         "type": "shelf",
-        "x": 11,
-        "y": 3
+        "x": 8,
+        "y": 1
       },
       {
         "id": "havenreach_trade_shelf_11",
         "type": "shelf",
-        "x": 18,
-        "y": 3
-      },
-      {
-        "id": "havenreach_trade_shelf_12",
-        "type": "shelf",
-        "x": 19,
-        "y": 3
-      },
-      {
-        "id": "havenreach_trade_shelf_13",
-        "type": "shelf",
-        "x": 20,
-        "y": 3
-      },
-      {
-        "id": "havenreach_trade_shelf_14",
-        "type": "shelf",
-        "x": 21,
-        "y": 3
-      },
-      {
-        "id": "havenreach_trade_shelf_15",
-        "type": "shelf",
-        "x": 7,
-        "y": 5
-      },
-      {
-        "id": "havenreach_trade_shelf_16",
-        "type": "shelf",
-        "x": 7,
-        "y": 6
-      },
-      {
-        "id": "havenreach_trade_shelf_17",
-        "type": "shelf",
-        "x": 22,
-        "y": 5
-      },
-      {
-        "id": "havenreach_trade_shelf_18",
-        "type": "shelf",
-        "x": 22,
-        "y": 6
-      },
-      {
-        "id": "havenreach_trade_barrel_19",
-        "type": "barrel",
-        "x": 8,
-        "y": 12
-      },
-      {
-        "id": "havenreach_trade_barrel_20",
-        "type": "barrel",
         "x": 9,
-        "y": 12
+        "y": 1
       },
       {
-        "id": "havenreach_trade_barrel_21",
+        "id": "havenreach_trade_barrel_12",
         "type": "barrel",
-        "x": 22,
-        "y": 11
+        "x": 1,
+        "y": 1
       },
       {
-        "id": "havenreach_trade_crate_22",
+        "id": "havenreach_trade_barrel_13",
+        "type": "barrel",
+        "x": 11,
+        "y": 1
+      },
+      {
+        "id": "havenreach_trade_crate_14",
         "type": "crate",
-        "x": 8,
-        "y": 11
+        "x": 1,
+        "y": 2
       },
       {
-        "id": "havenreach_trade_crate_23",
+        "id": "havenreach_trade_crate_15",
         "type": "crate",
-        "x": 21,
-        "y": 12
+        "x": 11,
+        "y": 2
       },
       {
-        "id": "havenreach_trade_candle_stand_24",
+        "id": "havenreach_trade_candle_stand_16",
         "type": "candle_stand",
-        "x": 7,
-        "y": 8
+        "x": 11,
+        "y": 3
       },
       {
-        "id": "havenreach_trade_table_25",
-        "type": "table",
-        "x": 20,
-        "y": 9
+        "id": "havenreach_trade_plant_17",
+        "type": "plant",
+        "x": 1,
+        "y": 7
+      },
+      {
+        "id": "havenreach_trade_barrel_18",
+        "type": "barrel",
+        "x": 1,
+        "y": 6
+      },
+      {
+        "id": "havenreach_trade_crate_19",
+        "type": "crate",
+        "x": 11,
+        "y": 6
       }
     ],
     "transitions": [
       {
         "id": "exit_trade",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -1042,24 +942,15 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Heat rolls from the forge in slow waves. Sparks hiss and settle on the stone.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSxxSSSSSSSSSxxSSSSSSS#",
-      "#SSSSSSSSxxSSSSSSxSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSxSSSSSSSSSSSSSSS#",
-      "#SSSSSSxSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSxSSSSSSS#",
-      "#SSSSSSSxxSSSSSCSSSxSSxSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "###############D##############"
+      "#############",
+      "#SSSSSSSSSSS#",
+      "#SxxSSSSxxxS#",
+      "#SxxSxSSSSSS#",
+      "#SSSSSSSSSSS#",
+      "#SxSSSCSSxxS#",
+      "#SxxSSCSSSxS#",
+      "#SSSSSCSSSSS#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -1070,21 +961,21 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "smith_hagar",
-        "x": 15,
-        "y": 6
+        "x": 6,
+        "y": 4
       },
       {
         "npcId": "apprentice_pip",
-        "x": 19,
-        "y": 7
+        "x": 8,
+        "y": 4
       }
     ],
     "objects": [],
@@ -1092,93 +983,93 @@
       {
         "id": "havenreach_forge_forge_0",
         "type": "forge",
-        "x": 9,
-        "y": 4
+        "x": 2,
+        "y": 2
       },
       {
         "id": "havenreach_forge_forge_1",
         "type": "forge",
-        "x": 10,
-        "y": 4
+        "x": 3,
+        "y": 2
       },
       {
         "id": "havenreach_forge_forge_2",
         "type": "forge",
-        "x": 9,
-        "y": 5
+        "x": 2,
+        "y": 3
       },
       {
         "id": "havenreach_forge_forge_3",
         "type": "forge",
-        "x": 10,
-        "y": 5
+        "x": 3,
+        "y": 3
       },
       {
         "id": "havenreach_forge_anvil_4",
         "type": "anvil",
-        "x": 13,
-        "y": 6
+        "x": 5,
+        "y": 3
       },
       {
         "id": "havenreach_forge_weapon_rack_5",
         "type": "weapon_rack",
-        "x": 20,
-        "y": 4
+        "x": 9,
+        "y": 2
       },
       {
         "id": "havenreach_forge_weapon_rack_6",
         "type": "weapon_rack",
-        "x": 21,
-        "y": 4
+        "x": 10,
+        "y": 2
       },
       {
         "id": "havenreach_forge_trough_7",
         "type": "trough",
-        "x": 17,
-        "y": 5
+        "x": 8,
+        "y": 2
       },
       {
-        "id": "havenreach_forge_crate_8",
-        "type": "crate",
-        "x": 8,
-        "y": 10
+        "id": "havenreach_forge_table_8",
+        "type": "table",
+        "x": 9,
+        "y": 5
       },
       {
         "id": "havenreach_forge_crate_9",
         "type": "crate",
-        "x": 9,
-        "y": 10
+        "x": 2,
+        "y": 6
       },
       {
-        "id": "havenreach_forge_barrel_10",
-        "type": "barrel",
-        "x": 21,
-        "y": 9
+        "id": "havenreach_forge_crate_10",
+        "type": "crate",
+        "x": 3,
+        "y": 6
       },
       {
         "id": "havenreach_forge_barrel_11",
         "type": "barrel",
-        "x": 22,
-        "y": 10
+        "x": 10,
+        "y": 5
       },
       {
-        "id": "havenreach_forge_table_12",
-        "type": "table",
-        "x": 19,
-        "y": 10
+        "id": "havenreach_forge_barrel_12",
+        "type": "barrel",
+        "x": 10,
+        "y": 6
       },
       {
         "id": "havenreach_forge_candle_stand_13",
         "type": "candle_stand",
-        "x": 7,
-        "y": 7
+        "x": 2,
+        "y": 5
       }
     ],
     "transitions": [
       {
         "id": "exit_forge",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -1201,24 +1092,16 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "A peat fire crackles in the hearth. Mugs clink and someone tunes a lute near the bar.",
     "map": [
-      "##############################",
-      "#............................#",
-      "#............................#",
-      "#...................xx.......#",
-      "#......xxx...................#",
-      "#............................#",
-      "#.......xxxx.xx..............#",
-      "#......x.......C......x......#",
-      "#.......x......C.............#",
-      "#........x.....C...x.........#",
-      "#......xxxx....C..xxx........#",
-      "#........x.....C...x.........#",
-      "#..............C.............#",
-      "#......x.......C......x......#",
-      "#..............C.............#",
-      "#............................#",
-      "#............................#",
-      "###############D##############"
+      "###############",
+      "#.xxx......xx.#",
+      "#.x...........#",
+      "#.x...........#",
+      "#.xxxxx.xxx.x.#",
+      "#...x..C..x...#",
+      "#..xxx.C.xxx..#",
+      "#...x..C..x...#",
+      "#......C....x.#",
+      "#######D#######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -1229,26 +1112,26 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 7,
+      "y": 8
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "innkeeper_merta",
-        "x": 12,
-        "y": 5
+        "x": 7,
+        "y": 3
       },
       {
         "npcId": "bard_wren",
-        "x": 20,
-        "y": 5
+        "x": 11,
+        "y": 3
       },
       {
         "npcId": "traveler_garrick",
-        "x": 10,
-        "y": 9
+        "x": 2,
+        "y": 7
       }
     ],
     "objects": [],
@@ -1256,171 +1139,171 @@
       {
         "id": "havenreach_inn_counter_0",
         "type": "counter",
-        "x": 8,
-        "y": 6
+        "x": 3,
+        "y": 4
       },
       {
         "id": "havenreach_inn_counter_1",
         "type": "counter",
-        "x": 9,
-        "y": 6
+        "x": 4,
+        "y": 4
       },
       {
         "id": "havenreach_inn_counter_2",
         "type": "counter",
-        "x": 10,
-        "y": 6
+        "x": 5,
+        "y": 4
       },
       {
         "id": "havenreach_inn_counter_3",
         "type": "counter",
-        "x": 11,
-        "y": 6
+        "x": 6,
+        "y": 4
       },
       {
         "id": "havenreach_inn_counter_4",
         "type": "counter",
-        "x": 13,
-        "y": 6
+        "x": 8,
+        "y": 4
       },
       {
         "id": "havenreach_inn_counter_5",
         "type": "counter",
-        "x": 14,
-        "y": 6
+        "x": 9,
+        "y": 4
       },
       {
-        "id": "havenreach_inn_shelf_6",
-        "type": "shelf",
-        "x": 7,
+        "id": "havenreach_inn_counter_6",
+        "type": "counter",
+        "x": 10,
         "y": 4
       },
       {
         "id": "havenreach_inn_shelf_7",
         "type": "shelf",
-        "x": 8,
-        "y": 4
+        "x": 2,
+        "y": 1
       },
       {
         "id": "havenreach_inn_shelf_8",
         "type": "shelf",
-        "x": 9,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": "havenreach_inn_shelf_9",
+        "type": "shelf",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": "havenreach_inn_hearth_10",
+        "type": "hearth",
+        "x": 11,
+        "y": 1
+      },
+      {
+        "id": "havenreach_inn_hearth_11",
+        "type": "hearth",
+        "x": 12,
+        "y": 1
+      },
+      {
+        "id": "havenreach_inn_barrel_12",
+        "type": "barrel",
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": "havenreach_inn_barrel_13",
+        "type": "barrel",
+        "x": 2,
         "y": 4
       },
       {
-        "id": "havenreach_inn_barrel_9",
-        "type": "barrel",
-        "x": 7,
-        "y": 7
-      },
-      {
-        "id": "havenreach_inn_barrel_10",
-        "type": "barrel",
-        "x": 8,
-        "y": 8
-      },
-      {
-        "id": "havenreach_inn_crate_11",
+        "id": "havenreach_inn_crate_14",
         "type": "crate",
-        "x": 22,
-        "y": 7
+        "x": 12,
+        "y": 4
       },
       {
-        "id": "havenreach_inn_hearth_12",
-        "type": "hearth",
-        "x": 20,
-        "y": 3
-      },
-      {
-        "id": "havenreach_inn_hearth_13",
-        "type": "hearth",
-        "x": 21,
-        "y": 3
-      },
-      {
-        "id": "havenreach_inn_table_14",
+        "id": "havenreach_inn_table_15",
         "type": "table",
-        "x": 9,
-        "y": 10
-      },
-      {
-        "id": "havenreach_inn_stool_15",
-        "type": "stool",
-        "x": 8,
-        "y": 10
+        "x": 4,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_16",
         "type": "stool",
-        "x": 10,
-        "y": 10
+        "x": 3,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_17",
         "type": "stool",
-        "x": 9,
-        "y": 9
+        "x": 5,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_18",
         "type": "stool",
-        "x": 9,
-        "y": 11
+        "x": 4,
+        "y": 5
       },
       {
-        "id": "havenreach_inn_table_19",
-        "type": "table",
-        "x": 19,
-        "y": 10
-      },
-      {
-        "id": "havenreach_inn_stool_20",
+        "id": "havenreach_inn_stool_19",
         "type": "stool",
-        "x": 18,
-        "y": 10
+        "x": 4,
+        "y": 7
+      },
+      {
+        "id": "havenreach_inn_table_20",
+        "type": "table",
+        "x": 10,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_21",
         "type": "stool",
-        "x": 20,
-        "y": 10
+        "x": 9,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_22",
         "type": "stool",
-        "x": 19,
-        "y": 9
+        "x": 11,
+        "y": 6
       },
       {
         "id": "havenreach_inn_stool_23",
         "type": "stool",
-        "x": 19,
-        "y": 11
+        "x": 10,
+        "y": 5
       },
       {
-        "id": "havenreach_inn_plant_24",
-        "type": "plant",
-        "x": 22,
-        "y": 13
+        "id": "havenreach_inn_stool_24",
+        "type": "stool",
+        "x": 10,
+        "y": 7
       },
       {
         "id": "havenreach_inn_plant_25",
         "type": "plant",
-        "x": 7,
-        "y": 13
+        "x": 12,
+        "y": 8
       },
       {
         "id": "havenreach_inn_candle_stand_26",
         "type": "candle_stand",
-        "x": 7,
-        "y": 10
+        "x": 2,
+        "y": 2
       }
     ],
     "transitions": [
       {
         "id": "exit_inn",
-        "x": 15,
-        "y": 17,
+        "x": 7,
+        "y": 9,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -1443,24 +1326,15 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Maps, road reports and watch rosters cover the tables. Boots and cloaks dry by the wall.",
     "map": [
-      "##############################",
-      "#............................#",
-      "#............................#",
-      "#.......x............x.......#",
-      "#......x.....x...............#",
-      "#......xxxx....x.....x.......#",
-      "#........xxx.................#",
-      "#..............C.............#",
-      "#..............C.............#",
-      "#..............C......x......#",
-      "#..............C.............#",
-      "#......x.......C......x......#",
-      "#............................#",
-      "#............................#",
-      "#............................#",
-      "#............................#",
-      "#............................#",
-      "###############D##############"
+      "#############",
+      "#...x...xxx.#",
+      "#.xxx.x...x.#",
+      "#.xx........#",
+      "#.....C.....#",
+      "#.....C.....#",
+      "#.x...C....x#",
+      "#.....C.....#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -1471,21 +1345,21 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "guildmaster_edric",
-        "x": 15,
-        "y": 6
+        "x": 6,
+        "y": 3
       },
       {
         "npcId": "guild_scout_lyra",
-        "x": 11,
-        "y": 8
+        "x": 4,
+        "y": 5
       }
     ],
     "objects": [
@@ -1493,8 +1367,8 @@
         "id": "guild_board",
         "type": "sign",
         "name": "Guildhall Notice Board",
-        "x": 20,
-        "y": 7,
+        "x": 10,
+        "y": 3,
         "lines": [
           "GUILDHALL NOTICES \u2014 The watch seeks steady blades for the north road.",
           "Silverbrook Farms: field rats. Whispering Woods: grey wolves beyond the meadows. Blackroot Caves: stranded miner Bram. Moonfang Ridge: the Alpha Wolf.",
@@ -1506,105 +1380,87 @@
       {
         "id": "havenreach_guild_map_table_0",
         "type": "map_table",
-        "x": 9,
-        "y": 5
+        "x": 2,
+        "y": 2
       },
       {
         "id": "havenreach_guild_map_table_1",
         "type": "map_table",
-        "x": 10,
-        "y": 5
+        "x": 3,
+        "y": 2
       },
       {
         "id": "havenreach_guild_map_table_2",
         "type": "map_table",
-        "x": 9,
-        "y": 6
+        "x": 2,
+        "y": 3
       },
       {
         "id": "havenreach_guild_map_table_3",
         "type": "map_table",
-        "x": 10,
-        "y": 6
+        "x": 3,
+        "y": 3
       },
       {
         "id": "havenreach_guild_stool_4",
         "type": "stool",
-        "x": 8,
-        "y": 5
+        "x": 4,
+        "y": 2
       },
       {
-        "id": "havenreach_guild_stool_5",
-        "type": "stool",
+        "id": "havenreach_guild_table_5",
+        "type": "table",
+        "x": 6,
+        "y": 2
+      },
+      {
+        "id": "havenreach_guild_bookcase_6",
+        "type": "bookcase",
+        "x": 9,
+        "y": 1
+      },
+      {
+        "id": "havenreach_guild_bookcase_7",
+        "type": "bookcase",
+        "x": 10,
+        "y": 1
+      },
+      {
+        "id": "havenreach_guild_weapon_rack_8",
+        "type": "weapon_rack",
+        "x": 10,
+        "y": 2
+      },
+      {
+        "id": "havenreach_guild_plant_9",
+        "type": "plant",
         "x": 11,
         "y": 6
       },
       {
-        "id": "havenreach_guild_banner_6",
+        "id": "havenreach_guild_crate_10",
+        "type": "crate",
+        "x": 2,
+        "y": 6
+      },
+      {
+        "id": "havenreach_guild_candle_stand_11",
+        "type": "candle_stand",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": "havenreach_guild_banner_12",
         "type": "banner",
         "x": 8,
-        "y": 3
-      },
-      {
-        "id": "havenreach_guild_banner_7",
-        "type": "banner",
-        "x": 21,
-        "y": 3
-      },
-      {
-        "id": "havenreach_guild_bookcase_8",
-        "type": "bookcase",
-        "x": 7,
-        "y": 4
-      },
-      {
-        "id": "havenreach_guild_bookcase_9",
-        "type": "bookcase",
-        "x": 7,
-        "y": 5
-      },
-      {
-        "id": "havenreach_guild_weapon_rack_10",
-        "type": "weapon_rack",
-        "x": 21,
-        "y": 5
-      },
-      {
-        "id": "havenreach_guild_table_11",
-        "type": "table",
-        "x": 15,
-        "y": 5
-      },
-      {
-        "id": "havenreach_guild_plant_12",
-        "type": "plant",
-        "x": 22,
-        "y": 11
-      },
-      {
-        "id": "havenreach_guild_crate_13",
-        "type": "crate",
-        "x": 7,
-        "y": 11
-      },
-      {
-        "id": "havenreach_guild_crate_14",
-        "type": "crate",
-        "x": 22,
-        "y": 9
-      },
-      {
-        "id": "havenreach_guild_candle_stand_15",
-        "type": "candle_stand",
-        "x": 13,
-        "y": 4
+        "y": 1
       }
     ],
     "transitions": [
       {
         "id": "exit_guild",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -1627,24 +1483,15 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Ledgers and lockboxes line the counters. A brass lamp hums over the strongroom door.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSxSxSSSSSSSSSSxSxSSSSSS#",
-      "#SSSSSSxSSSSSSSSSSSSSSxSSSSSS#",
-      "#SSSSSSSSxxxxxSSxxxxxxSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSxSSSSSSCCSSSSSSxSSSSSS#",
-      "#SSSSSSSSSSSSSCCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "###############D##############"
+      "#############",
+      "#SxxSSSSSxxS#",
+      "#SxSSSSSSSxS#",
+      "#SSSSSSSSSxS#",
+      "#SxxxSSxxxxS#",
+      "#SSSSSCSSSSS#",
+      "#SxSSSCSSSxS#",
+      "#SSSSSCSSSSS#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -1655,21 +1502,21 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "banker_quill",
-        "x": 14,
-        "y": 5
+        "x": 5,
+        "y": 3
       },
       {
         "npcId": "teller_odile",
-        "x": 15,
-        "y": 5
+        "x": 6,
+        "y": 3
       }
     ],
     "objects": [],
@@ -1677,123 +1524,105 @@
       {
         "id": "havenreach_bank_counter_0",
         "type": "counter",
-        "x": 9,
-        "y": 6
+        "x": 2,
+        "y": 4
       },
       {
         "id": "havenreach_bank_counter_1",
         "type": "counter",
-        "x": 10,
-        "y": 6
+        "x": 3,
+        "y": 4
       },
       {
         "id": "havenreach_bank_counter_2",
         "type": "counter",
-        "x": 11,
-        "y": 6
+        "x": 4,
+        "y": 4
       },
       {
         "id": "havenreach_bank_counter_3",
         "type": "counter",
-        "x": 12,
-        "y": 6
+        "x": 7,
+        "y": 4
       },
       {
         "id": "havenreach_bank_counter_4",
         "type": "counter",
-        "x": 13,
-        "y": 6
+        "x": 8,
+        "y": 4
       },
       {
         "id": "havenreach_bank_counter_5",
         "type": "counter",
-        "x": 16,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_counter_6",
-        "type": "counter",
-        "x": 17,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_counter_7",
-        "type": "counter",
-        "x": 18,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_counter_8",
-        "type": "counter",
-        "x": 19,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_counter_9",
-        "type": "counter",
-        "x": 20,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_bookcase_10",
-        "type": "bookcase",
-        "x": 7,
-        "y": 4
-      },
-      {
-        "id": "havenreach_bank_bookcase_11",
-        "type": "bookcase",
-        "x": 7,
-        "y": 5
-      },
-      {
-        "id": "havenreach_bank_bookcase_12",
-        "type": "bookcase",
-        "x": 22,
-        "y": 4
-      },
-      {
-        "id": "havenreach_bank_bookcase_13",
-        "type": "bookcase",
-        "x": 22,
-        "y": 5
-      },
-      {
-        "id": "havenreach_bank_strongbox_14",
-        "type": "strongbox",
-        "x": 21,
-        "y": 6
-      },
-      {
-        "id": "havenreach_bank_plant_15",
-        "type": "plant",
-        "x": 7,
-        "y": 10
-      },
-      {
-        "id": "havenreach_bank_plant_16",
-        "type": "plant",
-        "x": 22,
-        "y": 10
-      },
-      {
-        "id": "havenreach_bank_candle_stand_17",
-        "type": "candle_stand",
         "x": 9,
         "y": 4
       },
       {
-        "id": "havenreach_bank_candle_stand_18",
-        "type": "candle_stand",
-        "x": 20,
+        "id": "havenreach_bank_counter_6",
+        "type": "counter",
+        "x": 10,
         "y": 4
+      },
+      {
+        "id": "havenreach_bank_bookcase_7",
+        "type": "bookcase",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": "havenreach_bank_bookcase_8",
+        "type": "bookcase",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": "havenreach_bank_bookcase_9",
+        "type": "bookcase",
+        "x": 9,
+        "y": 1
+      },
+      {
+        "id": "havenreach_bank_bookcase_10",
+        "type": "bookcase",
+        "x": 10,
+        "y": 1
+      },
+      {
+        "id": "havenreach_bank_strongbox_11",
+        "type": "strongbox",
+        "x": 10,
+        "y": 3
+      },
+      {
+        "id": "havenreach_bank_plant_12",
+        "type": "plant",
+        "x": 2,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_plant_13",
+        "type": "plant",
+        "x": 10,
+        "y": 6
+      },
+      {
+        "id": "havenreach_bank_candle_stand_14",
+        "type": "candle_stand",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": "havenreach_bank_candle_stand_15",
+        "type": "candle_stand",
+        "x": 10,
+        "y": 2
       }
     ],
     "transitions": [
       {
         "id": "exit_bank",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Havenreach",
         "target": {
           "area": "havenreach",
@@ -1822,8 +1651,8 @@
       "T.T.T......,,,,.=.....WWWWWW...T.T",
       "T...WWWWWWW,,,,T=.....WWWWWW....TT",
       "T...WWWWWWW,,,,.=.....WWWWWW..x..T",
-      "T...WWWWWWW.TTT.=T...xWWWWWWx....T",
-      "T.T.WWWWWWW.....=.T.ff..fffffff..T",
+      "T...WWWWWWW.TTT.=T...xWWDWWWx....T",
+      "T.T.WWWWWWW.....=========ffffff..T",
       "T...WWWDWWW.x...=..TfFFFFFFFFFfx.T",
       "T......=..T.....=...fFFFFFFFFFf..T",
       "TT.....=...T....=...fFFFFFFFFFfT.T",
@@ -2042,8 +1871,19 @@
         "label": "Enter Silverbrook Farmhouse",
         "target": {
           "area": "silverbrook_farmhouse",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
+        }
+      },
+      {
+        "id": "door_barn",
+        "x": 24,
+        "y": 6,
+        "label": "Enter Silverbrook Barn",
+        "target": {
+          "area": "silverbrook_barn",
+          "x": 6,
+          "y": 7
         }
       }
     ]
@@ -2061,24 +1901,15 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "A kettle ticks over the hearth. Sunlight falls across a scrubbed table and well-worn floorboards.",
     "map": [
-      "##############################",
-      "#............................#",
-      "#....x...............xx.x....#",
-      "#....x.....x............x....#",
-      "#..............C.............#",
-      "#..............C......x......#",
-      "#.......x......C......x......#",
-      "#......xxx.....C....xxx......#",
-      "#.......x......C.............#",
-      "#..............C.............#",
-      "#....xx........C.......xx....#",
-      "#..............C.............#",
-      "#........x.....C....x........#",
-      "#..............C.............#",
-      "#..............C.............#",
-      "#..............C.............#",
-      "#..............C.............#",
-      "###############D##############"
+      "#############",
+      "#.xxx.......#",
+      "#...x...xxx.#",
+      "#.....C.....#",
+      "#..x..C...x.#",
+      "#.xxx.C...x.#",
+      "#..x..C.....#",
+      "#.x...C.x.x.#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -2088,164 +1919,128 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "farmer_holt",
-        "x": 15,
-        "y": 8
+        "x": 6,
+        "y": 4
       }
     ],
     "objects": [],
     "props": [
       {
-        "id": "farmhouse_hearth_0",
+        "id": "silverbrook_farmhouse_hearth_0",
         "type": "hearth",
-        "x": 21,
-        "y": 2
+        "x": 2,
+        "y": 1
       },
       {
-        "id": "farmhouse_shelf_1",
+        "id": "silverbrook_farmhouse_hearth_1",
+        "type": "hearth",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": "silverbrook_farmhouse_shelf_2",
         "type": "shelf",
-        "x": 22,
-        "y": 2
+        "x": 4,
+        "y": 1
       },
       {
-        "id": "farmhouse_bookcase_2",
-        "type": "bookcase",
-        "x": 24,
-        "y": 2
-      },
-      {
-        "id": "farmhouse_bookcase_3",
-        "type": "bookcase",
-        "x": 24,
-        "y": 3
-      },
-      {
-        "id": "farmhouse_table_4",
-        "type": "table",
+        "id": "silverbrook_farmhouse_counter_3",
+        "type": "counter",
         "x": 8,
-        "y": 7
+        "y": 2
       },
       {
-        "id": "farmhouse_stool_5",
-        "type": "stool",
-        "x": 7,
-        "y": 7
-      },
-      {
-        "id": "farmhouse_stool_6",
-        "type": "stool",
+        "id": "silverbrook_farmhouse_counter_4",
+        "type": "counter",
         "x": 9,
-        "y": 7
+        "y": 2
       },
       {
-        "id": "farmhouse_stool_7",
-        "type": "stool",
-        "x": 8,
-        "y": 6
+        "id": "silverbrook_farmhouse_counter_5",
+        "type": "counter",
+        "x": 10,
+        "y": 2
       },
       {
-        "id": "farmhouse_stool_8",
-        "type": "stool",
-        "x": 8,
-        "y": 8
-      },
-      {
-        "id": "farmhouse_bed_9",
+        "id": "silverbrook_farmhouse_bed_6",
         "type": "bed",
-        "x": 22,
+        "x": 10,
+        "y": 4
+      },
+      {
+        "id": "silverbrook_farmhouse_bed_7",
+        "type": "bed",
+        "x": 10,
         "y": 5
       },
       {
-        "id": "farmhouse_bed_10",
-        "type": "bed",
-        "x": 22,
+        "id": "silverbrook_farmhouse_table_8",
+        "type": "table",
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": "silverbrook_farmhouse_stool_9",
+        "type": "stool",
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": "silverbrook_farmhouse_stool_10",
+        "type": "stool",
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": "silverbrook_farmhouse_stool_11",
+        "type": "stool",
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": "silverbrook_farmhouse_stool_12",
+        "type": "stool",
+        "x": 3,
         "y": 6
       },
       {
-        "id": "farmhouse_barrel_11",
+        "id": "silverbrook_farmhouse_barrel_13",
         "type": "barrel",
-        "x": 5,
-        "y": 10
+        "x": 2,
+        "y": 7
       },
       {
-        "id": "farmhouse_barrel_12",
-        "type": "barrel",
-        "x": 6,
-        "y": 10
-      },
-      {
-        "id": "farmhouse_crate_13",
+        "id": "silverbrook_farmhouse_crate_14",
         "type": "crate",
-        "x": 24,
-        "y": 10
+        "x": 10,
+        "y": 7
       },
       {
-        "id": "farmhouse_crate_14",
-        "type": "crate",
-        "x": 23,
-        "y": 10
-      },
-      {
-        "id": "farmhouse_shelf_15",
-        "type": "shelf",
-        "x": 5,
+        "id": "silverbrook_farmhouse_candle_stand_15",
+        "type": "candle_stand",
+        "x": 4,
         "y": 2
       },
       {
-        "id": "farmhouse_shelf_16",
-        "type": "shelf",
-        "x": 5,
-        "y": 3
-      },
-      {
-        "id": "farmhouse_candle_stand_17",
-        "type": "candle_stand",
-        "x": 11,
-        "y": 3
-      },
-      {
-        "id": "farmhouse_plant_18",
+        "id": "silverbrook_farmhouse_plant_16",
         "type": "plant",
-        "x": 20,
-        "y": 12
-      },
-      {
-        "id": "farmhouse_plant_19",
-        "type": "plant",
-        "x": 9,
-        "y": 12
-      },
-      {
-        "id": "farmhouse_counter_20",
-        "type": "counter",
-        "x": 20,
-        "y": 7
-      },
-      {
-        "id": "farmhouse_counter_21",
-        "type": "counter",
-        "x": 21,
-        "y": 7
-      },
-      {
-        "id": "farmhouse_counter_22",
-        "type": "counter",
-        "x": 22,
+        "x": 8,
         "y": 7
       }
     ],
     "transitions": [
       {
         "id": "exit_farmhouse",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Silverbrook Farms",
         "target": {
           "area": "farms",
@@ -2271,7 +2066,7 @@
       "TTTTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTT",
       "TT...T...T...T...T=..T...T...T...T.T",
       "T.TTT.T...T...T...=...TT.TT..xT..TTT",
-      "T.TT...T...T...T..=T...T...T..TT..TT",
+      "T.TT...T...T...T..=T...T...T......TT",
       "T...T...T...H...T.=.T...T...T...TT.T",
       "TT...T...T,,,,,..T=..T...T...T...T.T",
       "T.T.......H,,,H...=...T...T...T...TT",
@@ -3924,8 +3719,8 @@
         "label": "Enter the Shrine of the Tides",
         "target": {
           "area": "coral_harbor_shrine",
-          "x": 15,
-          "y": 14
+          "x": 7,
+          "y": 8
         }
       }
     ]
@@ -4337,24 +4132,16 @@
     "dangerLabel": "Safe \u2014 interior",
     "ambientText": "Salt-stained stone and drifting blue candlelight. The tide bell hangs silent above the altar.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSxSSSSSSSSxSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSxSSSSSSSSSSxSSSSSSSS#",
-      "#SSSSSSSxSSSxSSxSSxSSSxSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSxxxxSSCSxxxxSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSxxxxSSCSxxxxSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSxSSSSSSCSSSSSSxSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "###############D##############"
+      "##############",
+      "#SSSxSSSSxSSS#",
+      "#SSxSxSxSxxSS#",
+      "#SSSSSSCSSSSS#",
+      "#SxSSSSCSSSSS#",
+      "#SSxxxxCxxxxS#",
+      "#SSSSSSCSSSSS#",
+      "#SxxxxxCxxxxx#",
+      "#SSSSSSCSSSSS#",
+      "#######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -4364,188 +4151,182 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 7,
+      "y": 8
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "tide_sister_mira",
-        "x": 15,
-        "y": 5
+        "x": 7,
+        "y": 4
       }
     ],
     "objects": [],
     "props": [
       {
-        "id": "shrine_altar_0",
+        "id": "coral_harbor_shrine_pew_0",
+        "type": "pew",
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_1",
+        "type": "pew",
+        "x": 3,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_2",
+        "type": "pew",
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_3",
+        "type": "pew",
+        "x": 4,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_4",
+        "type": "pew",
+        "x": 5,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_5",
+        "type": "pew",
+        "x": 5,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_6",
+        "type": "pew",
+        "x": 6,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_7",
+        "type": "pew",
+        "x": 6,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_8",
+        "type": "pew",
+        "x": 8,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_9",
+        "type": "pew",
+        "x": 8,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_10",
+        "type": "pew",
+        "x": 9,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_11",
+        "type": "pew",
+        "x": 9,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_12",
+        "type": "pew",
+        "x": 10,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_13",
+        "type": "pew",
+        "x": 10,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_pew_14",
+        "type": "pew",
+        "x": 11,
+        "y": 5
+      },
+      {
+        "id": "coral_harbor_shrine_pew_15",
+        "type": "pew",
+        "x": 11,
+        "y": 7
+      },
+      {
+        "id": "coral_harbor_shrine_altar_16",
         "type": "altar",
-        "x": 15,
-        "y": 4
+        "x": 7,
+        "y": 2
       },
       {
-        "id": "shrine_candle_stand_1",
+        "id": "coral_harbor_shrine_candle_stand_17",
         "type": "candle_stand",
-        "x": 12,
-        "y": 4
+        "x": 5,
+        "y": 2
       },
       {
-        "id": "shrine_candle_stand_2",
+        "id": "coral_harbor_shrine_candle_stand_18",
         "type": "candle_stand",
-        "x": 18,
-        "y": 4
-      },
-      {
-        "id": "shrine_statue_3",
-        "type": "statue",
         "x": 9,
-        "y": 3
+        "y": 2
       },
       {
-        "id": "shrine_statue_4",
+        "id": "coral_harbor_shrine_statue_19",
         "type": "statue",
-        "x": 20,
-        "y": 3
+        "x": 3,
+        "y": 2
       },
       {
-        "id": "shrine_banner_5",
-        "type": "banner",
+        "id": "coral_harbor_shrine_statue_20",
+        "type": "statue",
         "x": 10,
+        "y": 2
+      },
+      {
+        "id": "coral_harbor_shrine_banner_21",
+        "type": "banner",
+        "x": 4,
         "y": 1
       },
       {
-        "id": "shrine_banner_6",
+        "id": "coral_harbor_shrine_banner_22",
         "type": "banner",
-        "x": 19,
+        "x": 9,
         "y": 1
       },
       {
-        "id": "shrine_pew_7",
-        "type": "pew",
-        "x": 9,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_8",
-        "type": "pew",
-        "x": 10,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_9",
-        "type": "pew",
-        "x": 11,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_10",
-        "type": "pew",
-        "x": 12,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_11",
-        "type": "pew",
-        "x": 17,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_12",
-        "type": "pew",
-        "x": 18,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_13",
-        "type": "pew",
-        "x": 19,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_14",
-        "type": "pew",
-        "x": 20,
-        "y": 8
-      },
-      {
-        "id": "shrine_pew_15",
-        "type": "pew",
-        "x": 9,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_16",
-        "type": "pew",
-        "x": 10,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_17",
-        "type": "pew",
-        "x": 11,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_18",
-        "type": "pew",
-        "x": 12,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_19",
-        "type": "pew",
-        "x": 17,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_20",
-        "type": "pew",
-        "x": 18,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_21",
-        "type": "pew",
-        "x": 19,
-        "y": 10
-      },
-      {
-        "id": "shrine_pew_22",
-        "type": "pew",
-        "x": 20,
-        "y": 10
-      },
-      {
-        "id": "shrine_plant_23",
+        "id": "coral_harbor_shrine_plant_23",
         "type": "plant",
-        "x": 22,
-        "y": 13
+        "x": 2,
+        "y": 7
       },
       {
-        "id": "shrine_plant_24",
+        "id": "coral_harbor_shrine_plant_24",
         "type": "plant",
-        "x": 8,
-        "y": 13
+        "x": 12,
+        "y": 7
       },
       {
-        "id": "shrine_candle_stand_25",
+        "id": "coral_harbor_shrine_candle_stand_25",
         "type": "candle_stand",
-        "x": 22,
-        "y": 4
-      },
-      {
-        "id": "shrine_candle_stand_26",
-        "type": "candle_stand",
-        "x": 8,
+        "x": 2,
         "y": 4
       }
     ],
     "transitions": [
       {
         "id": "exit_shrine",
-        "x": 15,
-        "y": 17,
+        "x": 7,
+        "y": 9,
         "label": "Exit to Coral Harbor",
         "target": {
           "area": "coral_harbor",
@@ -4887,8 +4668,8 @@
         "label": "Enter the Steamclinic",
         "target": {
           "area": "cinderworks_clinic",
-          "x": 15,
-          "y": 14
+          "x": 6,
+          "y": 7
         }
       }
     ]
@@ -4906,24 +4687,15 @@
     "dangerLabel": "Safe \u2014 clinic interior",
     "ambientText": "Warm steam curls from copper pipes. Cots line the walls, each one neatly made, and the boiler ticks like a steady heart.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSxxSSxSSSSSxSSSSSSSSSS#",
-      "#SSSSSSSSSSSSxxSxxSSSxSSSSSSS#",
-      "#SSSxSSSSSSSSSSSSSSSSSxSSxSSS#",
-      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
-      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
-      "#SSSxSSSSSSSIIIIIISSSSSSSxSSS#",
-      "#SSSSSSSSSSSIIIIIISSSSSSSSSSS#",
-      "#SSSSSSSSSSSIIIIIISxSSSSSSSSS#",
-      "#SSSxSSSSSSSIIIIIISSSSSSSxSSS#",
-      "#SSSSSSSSSSSIIIIIISSSSxSSSSSS#",
-      "#SSSSSSSxSSSIIIIIISSSSSSSSSSS#",
-      "#SSSSSSSSSSSIIIIIISSSxSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSxxSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "###############D##############"
+      "#############",
+      "#SSxxxSxxxSS#",
+      "#SxSSSSSSSxS#",
+      "#SSSSSSSSSSS#",
+      "#SSSSSSSSSSS#",
+      "#SxSSSSSSSxS#",
+      "#xSSSSSSSSSS#",
+      "#SxSSSSSxxxS#",
+      "######D######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -4933,158 +4705,116 @@
       "D": "doorway"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 6,
+      "y": 7
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "mender_ysolde",
-        "x": 15,
-        "y": 6
+        "x": 6,
+        "y": 4
       }
     ],
     "objects": [],
     "props": [
       {
-        "id": "bed_0_4_5",
+        "id": "cinderworks_clinic_bed_0",
         "type": "bed",
-        "x": 4,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": "cinderworks_clinic_bed_1",
+        "type": "bed",
+        "x": 10,
+        "y": 2
+      },
+      {
+        "id": "cinderworks_clinic_bed_2",
+        "type": "bed",
+        "x": 2,
         "y": 5
       },
       {
-        "id": "bed_1_4_8",
+        "id": "cinderworks_clinic_bed_3",
         "type": "bed",
-        "x": 4,
-        "y": 8
-      },
-      {
-        "id": "bed_2_4_11",
-        "type": "bed",
-        "x": 4,
-        "y": 11
-      },
-      {
-        "id": "bed_3_25_5",
-        "type": "bed",
-        "x": 25,
+        "x": 10,
         "y": 5
       },
       {
-        "id": "bed_4_25_8",
-        "type": "bed",
-        "x": 25,
-        "y": 8
-      },
-      {
-        "id": "bed_5_25_11",
-        "type": "bed",
-        "x": 25,
-        "y": 11
-      },
-      {
-        "id": "counter_6_13_4",
+        "id": "cinderworks_clinic_counter_4",
         "type": "counter",
-        "x": 13,
-        "y": 4
+        "x": 4,
+        "y": 1
       },
       {
-        "id": "counter_7_14_4",
+        "id": "cinderworks_clinic_counter_5",
         "type": "counter",
-        "x": 14,
-        "y": 4
+        "x": 5,
+        "y": 1
       },
       {
-        "id": "counter_8_16_4",
+        "id": "cinderworks_clinic_counter_6",
         "type": "counter",
-        "x": 16,
-        "y": 4
+        "x": 7,
+        "y": 1
       },
       {
-        "id": "counter_9_17_4",
+        "id": "cinderworks_clinic_counter_7",
         "type": "counter",
-        "x": 17,
-        "y": 4
-      },
-      {
-        "id": "candle_stand_10_12_3",
-        "type": "candle_stand",
-        "x": 12,
-        "y": 3
-      },
-      {
-        "id": "candle_stand_11_18_3",
-        "type": "candle_stand",
-        "x": 18,
-        "y": 3
-      },
-      {
-        "id": "boiler_12_21_4",
-        "type": "boiler",
-        "x": 21,
-        "y": 4
-      },
-      {
-        "id": "steam_vent_13_22_5",
-        "type": "steam_vent",
-        "x": 22,
-        "y": 5
-      },
-      {
-        "id": "shelf_14_8_3",
-        "type": "shelf",
         "x": 8,
-        "y": 3
+        "y": 1
       },
       {
-        "id": "shelf_15_9_3",
-        "type": "shelf",
+        "id": "cinderworks_clinic_candle_stand_8",
+        "type": "candle_stand",
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": "cinderworks_clinic_candle_stand_9",
+        "type": "candle_stand",
         "x": 9,
-        "y": 3
+        "y": 1
       },
       {
-        "id": "gear_pile_16_21_14",
-        "type": "gear_pile",
-        "x": 21,
-        "y": 14
+        "id": "cinderworks_clinic_boiler_10",
+        "type": "boiler",
+        "x": 9,
+        "y": 7
       },
       {
-        "id": "crate_17_22_15",
-        "type": "crate",
-        "x": 22,
-        "y": 15
-      },
-      {
-        "id": "barrel_18_23_15",
-        "type": "barrel",
-        "x": 23,
-        "y": 15
-      },
-      {
-        "id": "plant_19_8_13",
-        "type": "plant",
+        "id": "cinderworks_clinic_steam_vent_11",
+        "type": "steam_vent",
         "x": 8,
-        "y": 13
+        "y": 7
       },
       {
-        "id": "plant_20_22_12",
+        "id": "cinderworks_clinic_gear_pile_12",
+        "type": "gear_pile",
+        "x": 2,
+        "y": 7
+      },
+      {
+        "id": "cinderworks_clinic_plant_13",
         "type": "plant",
-        "x": 22,
-        "y": 12
+        "x": 10,
+        "y": 7
       },
       {
-        "id": "bedroll_21_19_10",
-        "type": "bedroll",
-        "x": 19,
-        "y": 10
+        "id": "cinderworks_clinic_crate_14",
+        "type": "crate",
+        "x": 1,
+        "y": 6
       }
     ],
     "transitions": [
       {
         "id": "exit_clinic",
-        "x": 15,
-        "y": 17,
+        "x": 6,
+        "y": 8,
         "label": "Exit to Cinderworks",
         "target": {
           "area": "cinderworks",
@@ -6448,8 +6178,8 @@
         "label": "Enter the Moonwell Grove",
         "target": {
           "area": "moonwell_grove",
-          "x": 15,
-          "y": 14
+          "x": 7,
+          "y": 8
         }
       }
     ]
@@ -6467,24 +6197,16 @@
     "dangerLabel": "Safe \u2014 moonwell sanctuary",
     "ambientText": "Silver water breathes in a stone basin under hanging lanterns. Glowcaps bloom along the walls, and every sound seems softened by the light.",
     "map": [
-      "##############################",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSSSxSSSSSSSSSxSSSSSSSS#",
-      "#SSSSSSSSSSSxSSxSSxSSSSSSSSSS#",
-      "#SSSSSSSSxSSSxSSSxSSSxSSSSSSS#",
-      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
-      "#SSSSSSSxSSSSSSSSSSSSSxSSSSSS#",
-      "#SSSSSSSSSSYS~~~~~SYSSSSSSSSS#",
-      "#SSSSSSSSSSSS~~~~~SSSSSSSSSSS#",
-      "#SSSSSSSSSSSS~~~~~SSSSSSSSSSS#",
-      "#SSSSSSSSSSYS~~~~~SYSSSSSSSSS#",
-      "#SSSSSSSxSSSSSSCSSSSSSxSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSSxSSSSCSSSSxSSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "#SSSSSSSSxSSSSSCSSSSSxSSSSSSS#",
-      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
-      "###############D##############"
+      "###############",
+      "#SSSxSSSSSxSSS#",
+      "#SxSSxSxSxSSxS#",
+      "#SSxSSSCSSSxSS#",
+      "#SSSSSSCSSSSSS#",
+      "#SxSSY~~~YSSxS#",
+      "#SSSSS~~~SSSSS#",
+      "#SxSSY~~~YSSxS#",
+      "#SSSSSSSSSSSSS#",
+      "#######D#######"
     ],
     "legend": {
       "#": "interior_wall",
@@ -6496,16 +6218,16 @@
       "Y": "crystal"
     },
     "spawn": {
-      "x": 15,
-      "y": 14
+      "x": 7,
+      "y": 8
     },
     "zones": {},
     "spawns": [],
     "npcs": [
       {
         "npcId": "springkeeper_niamh",
-        "x": 15,
-        "y": 5
+        "x": 7,
+        "y": 4
       }
     ],
     "objects": [
@@ -6513,8 +6235,8 @@
         "id": "moonwell_sign",
         "type": "sign",
         "name": "Moonwell Inscription",
-        "x": 17,
-        "y": 14,
+        "x": 10,
+        "y": 7,
         "lines": [
           "MOONWELL GROVE \u2014 Drink of the silver water and rest. The spring asks no coin.",
           "Springkeeper Niamh tends the well. The pool reflects starlight even at noon."
@@ -6523,113 +6245,89 @@
     ],
     "props": [
       {
-        "id": "moonwell_altar_0",
+        "id": "moonwell_grove_altar_0",
         "type": "altar",
-        "x": 15,
+        "x": 7,
+        "y": 2
+      },
+      {
+        "id": "moonwell_grove_candle_stand_1",
+        "type": "candle_stand",
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": "moonwell_grove_candle_stand_2",
+        "type": "candle_stand",
+        "x": 9,
+        "y": 2
+      },
+      {
+        "id": "moonwell_grove_statue_3",
+        "type": "statue",
+        "x": 3,
         "y": 3
       },
       {
-        "id": "moonwell_candle_stand_1",
-        "type": "candle_stand",
-        "x": 13,
-        "y": 4
-      },
-      {
-        "id": "moonwell_candle_stand_2",
-        "type": "candle_stand",
-        "x": 17,
-        "y": 4
-      },
-      {
-        "id": "moonwell_statue_3",
+        "id": "moonwell_grove_statue_4",
         "type": "statue",
-        "x": 9,
-        "y": 4
+        "x": 11,
+        "y": 3
       },
       {
-        "id": "moonwell_statue_4",
-        "type": "statue",
-        "x": 21,
-        "y": 4
+        "id": "moonwell_grove_banner_5",
+        "type": "banner",
+        "x": 4,
+        "y": 1
       },
       {
-        "id": "moonwell_banner_5",
+        "id": "moonwell_grove_banner_6",
         "type": "banner",
         "x": 10,
+        "y": 1
+      },
+      {
+        "id": "moonwell_grove_mushroom_7",
+        "type": "mushroom",
+        "x": 2,
         "y": 2
       },
       {
-        "id": "moonwell_banner_6",
-        "type": "banner",
-        "x": 20,
-        "y": 2
-      },
-      {
-        "id": "moonwell_bench_7",
-        "type": "bench",
-        "x": 10,
-        "y": 13
-      },
-      {
-        "id": "moonwell_bench_8",
-        "type": "bench",
-        "x": 20,
-        "y": 13
-      },
-      {
-        "id": "moonwell_mushroom_9",
-        "type": "mushroom",
-        "x": 8,
-        "y": 6
-      },
-      {
-        "id": "moonwell_mushroom_10",
-        "type": "mushroom",
-        "x": 22,
-        "y": 6
-      },
-      {
-        "id": "moonwell_mushroom_11",
-        "type": "mushroom",
-        "x": 8,
-        "y": 11
-      },
-      {
-        "id": "moonwell_mushroom_12",
-        "type": "mushroom",
-        "x": 22,
-        "y": 11
-      },
-      {
-        "id": "moonwell_planter_13",
-        "type": "planter",
-        "x": 9,
-        "y": 15
-      },
-      {
-        "id": "moonwell_planter_14",
-        "type": "planter",
-        "x": 21,
-        "y": 15
-      },
-      {
-        "id": "moonwell_mushroom_15",
+        "id": "moonwell_grove_mushroom_8",
         "type": "mushroom",
         "x": 12,
-        "y": 3
+        "y": 2
       },
       {
-        "id": "moonwell_mushroom_16",
+        "id": "moonwell_grove_mushroom_9",
         "type": "mushroom",
-        "x": 18,
-        "y": 3
+        "x": 2,
+        "y": 7
+      },
+      {
+        "id": "moonwell_grove_mushroom_10",
+        "type": "mushroom",
+        "x": 12,
+        "y": 7
+      },
+      {
+        "id": "moonwell_grove_bench_11",
+        "type": "bench",
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": "moonwell_grove_bench_12",
+        "type": "bench",
+        "x": 12,
+        "y": 5
       }
     ],
     "transitions": [
       {
         "id": "exit_moonwell",
-        "x": 15,
-        "y": 17,
+        "x": 7,
+        "y": 9,
         "label": "Exit to Silverglen",
         "target": {
           "area": "silverglen",
@@ -7419,6 +7117,150 @@
           "area": "moonmere",
           "x": 19,
           "y": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "silverbrook_barn",
+    "name": "Silverbrook Barn",
+    "region": "north",
+    "safe": true,
+    "theme": "interior_wood",
+    "levelRange": [
+      1,
+      1
+    ],
+    "dangerLabel": "Safe \u2014 barn interior",
+    "ambientText": "Dry hay, old tack and the warm smell of livestock fill the timber barn. Sunlight slips between the boards.",
+    "map": [
+      "#############",
+      "#...x.......#",
+      "#.xxx....xx.#",
+      "#.xx........#",
+      "#.........x.#",
+      "#.......x.x.#",
+      "#.x...C.....#",
+      "#.x...C..xx.#",
+      "######D######"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      ".": "wood_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 6,
+      "y": 7
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [],
+    "objects": [],
+    "props": [
+      {
+        "id": "silverbrook_barn_hay_bale_0",
+        "type": "hay_bale",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": "silverbrook_barn_hay_bale_1",
+        "type": "hay_bale",
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": "silverbrook_barn_hay_bale_2",
+        "type": "hay_bale",
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": "silverbrook_barn_hay_bale_3",
+        "type": "hay_bale",
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": "silverbrook_barn_hay_bale_4",
+        "type": "hay_bale",
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": "silverbrook_barn_trough_5",
+        "type": "trough",
+        "x": 9,
+        "y": 2
+      },
+      {
+        "id": "silverbrook_barn_trough_6",
+        "type": "trough",
+        "x": 10,
+        "y": 2
+      },
+      {
+        "id": "silverbrook_barn_crate_7",
+        "type": "crate",
+        "x": 10,
+        "y": 4
+      },
+      {
+        "id": "silverbrook_barn_crate_8",
+        "type": "crate",
+        "x": 10,
+        "y": 5
+      },
+      {
+        "id": "silverbrook_barn_barrel_9",
+        "type": "barrel",
+        "x": 2,
+        "y": 6
+      },
+      {
+        "id": "silverbrook_barn_barrel_10",
+        "type": "barrel",
+        "x": 2,
+        "y": 7
+      },
+      {
+        "id": "silverbrook_barn_crate_11",
+        "type": "crate",
+        "x": 10,
+        "y": 7
+      },
+      {
+        "id": "silverbrook_barn_stool_12",
+        "type": "stool",
+        "x": 8,
+        "y": 5
+      },
+      {
+        "id": "silverbrook_barn_shelf_13",
+        "type": "shelf",
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": "silverbrook_barn_log_14",
+        "type": "log",
+        "x": 9,
+        "y": 7
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_barn",
+        "x": 6,
+        "y": 8,
+        "label": "Exit to Silverbrook Farms",
+        "target": {
+          "area": "farms",
+          "x": 24,
+          "y": 7
         }
       }
     ]

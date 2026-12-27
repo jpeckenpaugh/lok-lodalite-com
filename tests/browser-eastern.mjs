@@ -223,14 +223,14 @@ try {
   await passThrough(16, 8, "ArrowUp");
   st = await summary();
   assert.equal(st.area, "coral_harbor_shrine");
-  await talkViaE(15, 6);
+  await talkViaE(7, 5);
   assert.match(await page.locator(".modal h2").textContent(), /Tide-Sister Mira/);
   await clickButton(/Rest at the Tide shrine/);
   st = await summary();
   assert.equal(st.hp, st.maxHp);
   assert.equal(st.mp, st.maxMp);
   await closeModalIfOpen();
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(7, 8, "ArrowDown");
   st = await summary();
   assert.equal(st.area, "coral_harbor");
 

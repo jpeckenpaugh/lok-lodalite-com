@@ -33,9 +33,13 @@ The dev server is needed because the game fetches its JSON content pack (`./data
   (unlocks at level 3) · `3` health potion (auto-selects carried tier) · `4` mana potion (auto-selects carried tier) ·
   `E` talk/read/open/rest ·
   `Tab` cycle target · click an enemy to target · click backpack items to use/equip ·
-  `Esc` closes dialogs and opens help. `Sound: On/Off` toggles procedural Web Audio.
-  Enemy attacks telegraph with a wind-up bar and target ring — step out of range before it
-  resolves to dodge.
+  `Esc` closes dialogs and opens help. Small icon HUD buttons toggle procedural audio, help
+  and the title menu. The sidebar holds an 8-slot auto Loadout and 6×6 illustrated Backpack
+  grid; click loadout slots to use abilities/potions or unequip gear, and click backpack tiles
+  to use/equip items. `Sound: On/Off` in the HUD toggles procedural Web Audio.
+  Walk into an NPC, sign, chest or friendly creature to interact automatically; walk into
+  an attackable enemy to focus and basic-attack it. Enemy attacks telegraph with a wind-up
+  bar and target ring — step out of range before it resolves to dodge.
 - **Second abilities (level 3):** Fighter Sweeping Cleave (all adjacent), Archer Volley
   (all in range, costs 2 arrows), Magician Frost Wave (10 MP, all within 3 tiles), Paladin
   Dawn Smite (8 MP, range 2).
@@ -82,7 +86,7 @@ through the bottom doorway to return to the street.
 ## Content & architecture
 
 - `data/` — the JSON content pack: tiles, appearances, effects, abilities, items, vocations,
-  loot tables, creatures, NPCs, shops, dialogues, quests, 30 areas, progression. All
+  loot tables, creatures, NPCs, shops, dialogues, quests, 31 areas, progression. All
   definitions have stable IDs and are validated together.
 - `src/content/` — schema constants, registry, validator, browser loader (no DOM in rules).
 - `src/world/` — area grids, collision, deterministic spawn placement, transitions, BFS pathing.

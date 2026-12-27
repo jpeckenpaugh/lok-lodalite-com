@@ -217,14 +217,14 @@ try {
   await passThrough(16, 8, "ArrowUp");
   st = await summary();
   assert.equal(st.area, "cinderworks_clinic");
-  await talkViaE(15, 7);
+  await talkViaE(6, 5);
   assert.match(await page.locator(".modal h2").textContent(), /Mender Ysolde/);
   await clickButton(/Rest at the Steamclinic/);
   st = await summary();
   assert.equal(st.hp, st.maxHp);
   assert.equal(st.mp, st.maxMp);
   await closeModalIfOpen();
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(6, 7, "ArrowDown");
   assert.equal((await summary()).area, "cinderworks");
 
   // 6. Health hotkey falls back to superior potions.

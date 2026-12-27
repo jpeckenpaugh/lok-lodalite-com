@@ -31,7 +31,7 @@ import {
   SAVE_VERSION,
 } from "../src/persistence/save.js";
 import { createDriver } from "./helpers/driver.mjs";
-import { createAreaRuntime } from "../src/world/areas.js";
+import { createAreaRuntime, findNpcPlacement, findObject, isWalkableTile, isBlockedByPlacement } from "../src/world/areas.js";
 import { interactWithObject } from "../src/sim/interactions.js";
 import { buildRegistry } from "../src/content/schema.js";
 
@@ -541,6 +541,113 @@ test("restoring a dead save wakes at the temple; missing content is reported", (
   assert.equal(badVersion.error, "unsupported_version");
   const corrupt = restoreSnapshot(registry, { version: SAVE_VERSION, player: { vocation: "nope" } });
   assert.equal(corrupt.ok, false);
+});
+
+test("bumping NPCs, objects and friendly creatures auto-interacts; bumping enemies targets and attacks", () => {
+  const dirs = [[0, 1], [0, -1], [1, 0], [-1, 0]];
+
+  // NPC collision opens the NPC interaction and stops held movement.
+  {
+    const state = createGame(registry, { seed: 31, vocation: "fighter" });
+    const npc = findNpcPlacement(registry, state.areaId, "captain_orla");
+    const spot = dirs.map(([dx, dy]) => ({ x: npc.x + dx, y: npc.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y));
+    state.playerPos = { ...spot };
+    state.entities = [];
+    drainEvents(state);
+    const dx = Math.sign(npc.x - spot.x), dy = Math.sign(npc.y - spot.y);
+    dispatchCommand(state, registry, { type: "set_move", dx, dy });
+    tickGame(state, registry);
+    const ev = drainEvents(state);
+    assert.ok(ev.some((e) => e.type === "interaction" && e.npcId === "captain_orla"));
+    assert.equal(state.moveIntent, null);
+    assert.deepEqual(state.playerPos, spot);
+  }
+
+  // Object collision reads/interacts with the object automatically.
+  {
+    const state = createGame(registry, { seed: 32, vocation: "fighter" });
+    const obj = findObject(registry, state.areaId, "havenreach_notice");
+    const spot = dirs.map(([dx, dy]) => ({ x: obj.x + dx, y: obj.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y));
+    state.playerPos = { ...spot };
+    state.entities = [];
+    drainEvents(state);
+    const dx = Math.sign(obj.x - spot.x), dy = Math.sign(obj.y - spot.y);
+    dispatchCommand(state, registry, { type: "set_move", dx, dy });
+    tickGame(state, registry);
+    const ev = drainEvents(state);
+    assert.ok(ev.some((e) => e.type === "sign_read" && e.objectId === "havenreach_notice"));
+    assert.equal(state.moveIntent, null);
+    assert.deepEqual(state.playerPos, spot);
+  }
+
+  // Hostile collision focuses the target and performs a basic attack.
+  {
+    const state = createGame(registry, { seed: 33, vocation: "fighter" });
+    const spot = dirs.map(([dx, dy]) => ({ x: state.playerPos.x + dx, y: state.playerPos.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y)
+        && !state.entities.some((e) => e.alive && e.x === p.x && e.y === p.y));
+    state.playerPos = { ...spot };
+    state.entities = [];
+    const ratSpot = dirs.map(([dx, dy]) => ({ x: spot.x + dx, y: spot.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y));
+    const rat = addTestRat(state, ratSpot.x, ratSpot.y);
+    drainEvents(state);
+    const dx = Math.sign(rat.x - spot.x), dy = Math.sign(rat.y - spot.y);
+    dispatchCommand(state, registry, { type: "set_move", dx, dy });
+    tickGame(state, registry);
+    const ev = drainEvents(state);
+    assert.equal(state.targetId, rat.id);
+    assert.ok(rat.hp < rat.maxHp, "bumping a hostile should perform a basic attack");
+    assert.ok(ev.some((e) => e.type === "damage" && e.sourceId === "player"));
+    assert.deepEqual(state.playerPos, spot);
+  }
+
+  // Friendly creature collision greets it automatically instead of attacking.
+  {
+    const state = createGame(registry, { seed: 34, vocation: "fighter" });
+    const spot = dirs.map(([dx, dy]) => ({ x: state.playerPos.x + dx, y: state.playerPos.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y)
+        && !state.entities.some((e) => e.alive && e.x === p.x && e.y === p.y));
+    state.playerPos = { ...spot };
+    state.entities = [];
+    const tortSpot = dirs.map(([dx, dy]) => ({ x: spot.x + dx, y: spot.y + dy }))
+      .find((p) => isWalkableTile(registry, state.areaId, p.x, p.y) && !isBlockedByPlacement(registry, state.areaId, p.x, p.y));
+    const def = registry.get("creatures", "old_tortoise");
+    state.entities.push({
+      id: "bump_tortoise", defId: "old_tortoise", spawnId: "test", areaId: state.areaId,
+      x: tortSpot.x, y: tortSpot.y, homeX: tortSpot.x, homeY: tortSpot.y,
+      hp: def.maxHp, maxHp: def.maxHp, alive: true, engaged: false, respawnAtTick: null,
+      respawnTicks: 900, unique: false, abilityReady: {}, moveReadyTick: state.tick + 5,
+    });
+    drainEvents(state);
+    const dx = Math.sign(tortSpot.x - spot.x), dy = Math.sign(tortSpot.y - spot.y);
+    dispatchCommand(state, registry, { type: "set_move", dx, dy });
+    tickGame(state, registry);
+    const ev = drainEvents(state);
+    assert.ok(ev.some((e) => e.type === "interaction" && e.entityId === "bump_tortoise"));
+    assert.equal(state.targetId, null);
+    assert.equal(state.moveIntent, null);
+  }
+});
+
+test("Silverbrook Barn opens and Shepherd's Cache is reachable on foot", () => {
+  const state = createGame(registry, { seed: 35, vocation: "fighter" });
+  const d = createDriver(registry, state);
+  assert.equal(d.goThroughTransition("north_gate").ok, true);
+  assert.equal(state.areaId, "farms");
+  let tr = d.goThroughTransition("door_barn");
+  assert.equal(tr.ok, true, "barn door should be enterable");
+  assert.equal(state.areaId, "silverbrook_barn");
+  tr = d.goThroughTransition("exit_barn");
+  assert.equal(tr.ok, true);
+  assert.equal(state.areaId, "farms");
+  assert.equal(d.goThroughTransition("to_meadows").ok, true);
+  assert.equal(state.areaId, "meadows");
+  const chest = d.readObject("meadow_chest");
+  assert.equal(chest.ok, true, "Shepherd's Cache should be reachable");
+  assert.ok(chest.events.some((e) => e.type === "chest_opened" && e.objectId === "meadow_chest"));
 });
 
 test("all four Havenreach gates open to their regions", () => {

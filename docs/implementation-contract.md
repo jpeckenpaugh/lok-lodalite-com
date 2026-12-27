@@ -156,9 +156,10 @@ Validation reports source file, field and ID for every error.
     `coral_harbor_shrine`. The southern works consist of `cinderworks`, the walk-in
     `cinderworks_clinic`, `slagfall_quarry`, `foundry_yard`, `boiler_deeps` and
     `titan_assembly`. The western fairy woods consist of `silverglen`, the walk-in
-    `moonwell_grove`, `gloamwood`, `moonmere` and `dreamspire`.
+    `moonwell_grove`, `gloamwood`, `moonmere` and `dreamspire`. The northern walk-in
+    interiors are `silverbrook_farmhouse` and `silverbrook_barn`.
 - **progression**: `{ maxLevel, xpToNext: [thresholds per level], levelUpFullRestore: true,
-  backpackSlots, moveIntervalTicks, deathRespawnArea }` (`xpToNext[level-1]` = XP needed to go
+  backpackSlots (36 in current pack), moveIntervalTicks, deathRespawnArea }` (`xpToNext[level-1]` = XP needed to go
   from `level` to `level+1`; length `maxLevel - 1`).
 
 ## Simulation contract
@@ -167,6 +168,10 @@ Validation reports source file, field and ID for every error.
 - Distance metric: **Manhattan** (range/aggro/interaction/Chebyshev only for `reach` objectives).
 - Player move interval: `progression.moveIntervalTicks` (2 ticks = 200 ms). Movement is
   grid-based, 4-direction, validated against walkability, NPCs, objects and living creatures.
+  Attempting to move into an NPC, sign/chest or friendly creature automatically triggers
+  `interact` (and stops held movement). Attempting to move into an attackable creature sets
+  `state.targetId` and performs a basic attack when off cooldown; held movement keeps
+  attempting attacks.
 - Ranges: `rangeTiles` N means Manhattan distance ≤ N. Basic attack uses equipped weapon's
   `rangeTiles`; bow/staff ranged attacks require ammo if `weapon.ammoId` is set. If an archer
   has no arrows, basic attack falls back to a weak melee strike (1–2 dmg) — never locks out.
@@ -227,10 +232,12 @@ Validation reports source file, field and ID for every error.
 
 ## Presentation contract
 
-- Layout: central Canvas viewport, left/bottom event log, right character panel: name/vocation/
-  level, HP/MP/XP bars, gold, area + danger label + current objective, target info, action bar
-  (Attack Space, Ability 1, Ability 2, Health Potion 3, Mana Potion 4, Interact E, Cycle Target
-  Tab), worn equipment, backpack list, quest tracker. Keyboard + mouse clicks for HUD actions.
+- Layout: full-viewport two-column app shell with no top header bar — central Canvas viewport
+  (with small icon-only Sound/Help/Title HUD buttons and an overlaid world prompt) and a right
+  character rail: hero status, objective, 8-slot Loadout (active slots `1`/`2`/`3`/`4` plus
+  auto gear slots MAIN/OFF/BODY/RELIC), 6×6 Backpack icon grid with detail strip, and compact
+  Event Log footnote. `Space` attacks, `E` interacts, `Tab` cycles targets; clicking loadout
+  slots uses abilities/potions or unequips gear, clicking backpack tiles uses/equips items.
 - Controls: arrows/WASD move; Space attack; `1` first ability; `2` second ability (level 3);
   `3` health potion (auto-selects carried tier); `4` mana potion (auto-selects carried tier); `E` interact/talk/open;
   `Tab` cycle target; `Esc` close modal/help; click creature to target, click inventory item
@@ -238,10 +245,12 @@ Validation reports source file, field and ID for every error.
 - Screens/modals: vocation choice (title/create), NPC dialogue with action buttons, shop
   (buy/sell), defeat overlay with “Wake at Temple”, help/controls, save indicator. No tutorial
   overlay; guard/landmark/signs teach the north road.
-- Renderer: original procedural pixel art only (no external images/fonts/network). Tile size
-  32 px, camera follows player, nearest-neighbor scaling, area themes vary palettes, ambient
+- Renderer: original procedural pixel art only (no external images/fonts/network). Logical
+  canvas 576×464 px (18×14.5 tiles at 32 px/tile, upscaled into a full-width/full-height
+  stage), camera follows player, nearest-neighbor pixel scaling, area themes vary palettes, ambient
   particles and audio beds. Creature health bars, target highlight, floating damage/heal
-  numbers, NPC/object labels. Eastern additions include `crab` and `serpent` creature shapes,
+  numbers, NPC/object labels (building names render on a plaque above the door). Eastern
+  additions include `crab` and `serpent` creature shapes,
   `dock`/`coral` tiles, the `boat` prop, five coastal palettes and themed ambience. Southern
   additions include the `titan` boss silhouette, `iron_plate`/`grate`/`rail`/`slag` tiles,
   `boiler`/`gear_pile`/`steam_vent`/`crane` props, five industrial palettes and themed

@@ -34,7 +34,7 @@
     4300
   ],
   "levelUpFullRestore": true,
-  "backpackSlots": 24,
+  "backpackSlots": 36,
   "moveIntervalTicks": 2,
   "deathRespawnArea": "havenreach"
 }

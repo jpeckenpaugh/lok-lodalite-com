@@ -174,11 +174,11 @@ try {
   await passThrough(7, 9, "ArrowUp");
   st = await summary();
   assert.equal(st.area, "silverbrook_farmhouse");
-  await talkViaE(15, 9);
+  await talkViaE(6, 5);
   assert.match(await page.locator(".modal h2").textContent(), /Farmer Holt/);
   await page.keyboard.press("Escape");
   await page.waitForTimeout(150);
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(6, 7, "ArrowDown");
   st = await summary();
   assert.equal(st.area, "farms");
 
@@ -205,7 +205,7 @@ try {
   // 6. Trading Post: sell tails, buy potion via shop UI.
   await passThrough(28, 8, "ArrowUp");
   assert.equal((await summary()).area, "havenreach_trade");
-  await talkViaE(15, 6);
+  await talkViaE(6, 4);
   assert.match(await page.locator(".modal h2").textContent(), /Merchant Tobin/);
   await clickButton(/Browse Tobin/);
   assert.match(await page.locator(".modal h2").textContent(), /Tobin's Trade Goods/);
@@ -221,32 +221,32 @@ try {
   assert.equal(st.gold, goldBefore - 12);
   await page.keyboard.press("Escape");
   await page.waitForTimeout(180);
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(6, 7, "ArrowDown");
   assert.equal((await summary()).area, "havenreach");
 
   // 7. Temple: hurt, enter, heal via dialogue.
   await page.evaluate(() => { const s = window.__LOKARTA_TEST__.getState(); s.player.hp = 10; s.player.mp = 0; });
   await passThrough(9, 8, "ArrowUp");
   assert.equal((await summary()).area, "havenreach_temple");
-  await talkViaE(15, 6);
+  await talkViaE(8, 5);
   assert.match(await page.locator(".modal h2").textContent(), /Sister Elowen/);
   await clickButton(/Rest at the Dawn altar/);
   st = await summary();
   assert.equal(st.hp, st.maxHp);
   assert.equal(st.mp, st.maxMp);
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(8, 9, "ArrowDown");
   assert.equal((await summary()).area, "havenreach");
 
   // 8. Forge: talk Hagar, open shop, leave.
   await passThrough(34, 15, "ArrowUp");
   assert.equal((await summary()).area, "havenreach_forge");
-  await talkViaE(15, 7);
+  await talkViaE(6, 5);
   assert.match(await page.locator(".modal h2").textContent(), /Smith Hagar/);
   await clickButton(/Browse Hagar/);
   assert.match(await page.locator(".modal h2").textContent(), /Hagar's Forge/);
   await page.keyboard.press("Escape");
   await page.waitForTimeout(180);
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(6, 7, "ArrowDown");
   assert.equal((await summary()).area, "havenreach");
 
   // 9. Mid-run reload + Continue.

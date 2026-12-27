@@ -14,7 +14,7 @@ test("shipped content pack validates cleanly", () => {
   assert.deepEqual(content.errors, []);
   const { sections, registry } = content;
   assert.equal(registry.all("vocations").length, 4);
-  assert.equal(registry.all("areas").length, 30);
+  assert.equal(registry.all("areas").length, 31);
   assert.equal(registry.all("npcs").length, 55);
   assert.ok(registry.get("areas", "silverbrook_farmhouse"));
   assert.equal(registry.get("creatures", "farm_sheep").tactic, undefined);
@@ -62,6 +62,7 @@ test("shipped content pack validates cleanly", () => {
   assert.ok(registry.get("shops", "silverglen_market").stock.includes("moonlit_health_potion"));
   assert.ok(registry.get("shops", "silverglen_forge").stock.includes("gloamsteel_blade"));
   assert.equal(registry.get("quests", "west_sovereign").rewards.some((r) => r.itemId === "crown_of_the_gloam"), true);
+  assert.ok(registry.get("areas", "silverbrook_barn"));
 });
 
 test("validator reports file, id and field for duplicate ids", () => {

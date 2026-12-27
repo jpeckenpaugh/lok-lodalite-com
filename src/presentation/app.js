@@ -73,8 +73,11 @@ export function createApp({ registry, document: doc = document, window: win = wi
   function updateSoundButton() {
     if (!soundBtn) return;
     const enabled = audio.isEnabled();
-    soundBtn.textContent = enabled ? "Sound: On" : "Sound: Off";
+    const label = enabled ? "Sound: On" : "Sound: Off";
+    soundBtn.classList.toggle("is-off", !enabled);
     soundBtn.setAttribute("aria-pressed", enabled ? "true" : "false");
+    soundBtn.setAttribute("aria-label", label);
+    soundBtn.setAttribute("title", label);
   }
   updateSoundButton();
   soundBtn?.addEventListener("click", () => {
@@ -259,7 +262,7 @@ export function createApp({ registry, document: doc = document, window: win = wi
     audio.setAmbient(area?.theme || "town");
     hud.log(`${area?.name || "Havenreach"} — ${area?.dangerLabel || ""}`, "system");
     if (area?.ambientText) hud.log(area.ambientText, "system");
-    hud.log("WASD/Arrows move · Space attack · 1 ability · 2/3 potions · E interact · Tab target.", "system");
+    hud.log("WASD/Arrows move · Space attack · 1/2 abilities · 3/4 potions · E interact · Tab target.", "system");
     if (opts.warnings?.length) {
       for (const warning of opts.warnings) hud.log(warning, "warn");
     }

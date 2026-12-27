@@ -3,8 +3,8 @@
 import { getAreaDef, getAreaGrid, manhattan } from "../world/areas.js";
 
 const TILE = 32;
-const WIDTH = 1152;
-const HEIGHT = 800;
+const WIDTH = 576;
+const HEIGHT = 496;
 
 const PALETTES = {
   town: {
@@ -3548,7 +3548,23 @@ function drawBuilding(ctx, b, camX, camY, time, playerPos) {
   }
 
   if (playerPos && manhattan(playerPos.x, playerPos.y, b.door.x, b.door.y) <= 4) {
-    drawLabel(ctx, b.name, doorX, by + bh + 15, "#f2dd9d");
+    // Place the building name above the door, on a compact plaque for legibility.
+    ctx.save();
+    ctx.font = "600 10px ui-monospace, Menlo, Consolas, monospace";
+    const textW = ctx.measureText(b.name).width;
+    const labelY = Math.max(16, doorBottom - doorH - 18);
+    const boxW = textW + 12;
+    const boxX = Math.max(4, Math.min(WIDTH - 4 - boxW, doorX - boxW / 2));
+    const boxY = Math.max(2, labelY - 12);
+    ctx.fillStyle = "rgba(8, 11, 17, 0.86)";
+    ctx.strokeStyle = "rgba(224, 180, 92, 0.55)";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.roundRect(boxX, boxY, boxW, 15, 4);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+    drawLabel(ctx, b.name, boxX + boxW / 2, labelY, "#f2dd9d");
   }
 }
 
@@ -4519,11 +4535,33 @@ export function createRenderer({ canvas, registry }) {
           visuals.shakeUntil = now + 220;
           visuals.shakeMag = Math.max(visuals.shakeMag, 4);
         }
-      } else if (ev.type === "loot" || ev.type === "chest_opened") {
-        const pos = ev.objectId
-          ? (getAreaDef(registry, state.areaId)?.objects || []).find((o) => o.id === ev.objectId) || state.playerPos
-          : state.playerPos;
+      } else if (ev.type === "loot") {
+        const pos = actorPos(state, ev.sourceId) || state.playerPos;
         spawnParticles(pos.x + 0.5, pos.y + 0.45, "#ffd27a", 7, { now, vy: -0.04, g: -0.0005, life: 600, speed: 0.03 });
+      } else if (ev.type === "chest_opened") {
+        const chestPos = (getAreaDef(registry, state.areaId)?.objects || []).find((o) => o.id === ev.objectId) || state.playerPos;
+        spawnParticles(chestPos.x + 0.5, chestPos.y + 0.45, "#ffd27a", 9, { now, vy: -0.04, g: -0.0005, life: 650, speed: 0.035 });
+        // Show the granted items / gold as stacked floating labels above the player.
+        const p = state.playerPos;
+        const lines = [];
+        if (ev.gold > 0) lines.push({ text: `+${ev.gold} gold`, color: "#ffd27a" });
+        for (const it of ev.items || []) {
+          lines.push({ text: `+${it.name}${it.quantity > 1 ? ` x${it.quantity}` : ""}`, color: "#ffe6a6" });
+        }
+        for (const it of ev.lost || []) {
+          lines.push({ text: `Left: ${it.name}${it.quantity > 1 ? ` x${it.quantity}` : ""}`, color: "#ffb0a0" });
+        }
+        lines.forEach((line, i) => {
+          floats.push({
+            text: line.text,
+            x: p.x + 0.5,
+            y: p.y - 0.55 - i * 0.36,
+            color: line.color,
+            start: now,
+            ttl: 2400,
+            drift: 0.010,
+          });
+        });
       } else if (ev.type === "item_used" && (ev.healedHp > 0 || ev.restoredMp > 0)) {
         const p = state.playerPos;
         effects.push({ kind: "ring", x: p.x + 0.5, y: p.y + 0.55, color: ev.healedHp > 0 ? "#8fe38a" : "#8fc3ef", start: now, dur: 420 });
@@ -4848,12 +4886,13 @@ export function createRenderer({ canvas, registry }) {
       const alive = [];
       for (const fl of floats) {
         const age = time - fl.start;
-        if (age > 950) continue;
+        const ttl = fl.ttl || 950;
+        if (age > ttl) continue;
         alive.push(fl);
         const wx = fl.x * TILE - camX;
-        const wy = fl.y * TILE - camY - 18 - age * 0.028;
+        const wy = fl.y * TILE - camY - 18 - age * (fl.drift ?? 0.028);
         ctx.save();
-        ctx.globalAlpha = Math.max(0, 1 - age / 950);
+        ctx.globalAlpha = Math.max(0, 1 - age / ttl);
         ctx.font = `${fl.big ? "700 14px" : "700 12px"} ui-monospace, Menlo, Consolas, monospace`;
         ctx.textAlign = "center";
         ctx.lineWidth = 3;
@@ -4871,9 +4910,14 @@ export function createRenderer({ canvas, registry }) {
     ctx.imageSmoothingEnabled = false;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     if (!state) {
+      const titleW = 640;
+      const titleH = 448;
+      const titleScale = Math.max(width / titleW, height / titleH);
       ctx.save();
-      ctx.scale(width / 640, height / 448);
-      drawTitleScene(ctx, time, 640, 448);
+      ctx.translate(width / 2, height / 2);
+      ctx.scale(titleScale, titleScale);
+      ctx.translate(-titleW / 2, -titleH / 2);
+      drawTitleScene(ctx, time, titleW, titleH);
       ctx.restore();
       return;
     }

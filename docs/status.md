@@ -2,6 +2,72 @@
 
 **Destination:** `lok.lodalite.com` static build · **Playable locally:** `python3 -m http.server 8080`
 
+## Scale & layout pass (post-playtest)
+
+First production playtest flagged world scale, left-hand margins/log, building labels
+and collision behavior. Fixed locally:
+
+- **World zoom ~2×:** canvas logical resolution changed from 1152×800 (36×25 tiles) to
+  **576×464 (18×14.5 tiles)** while upscaling into a full-width/full-height stage. At
+  1429×857 the canvas displays at **1037×835 CSS px**; the player sprite is **~29×47 CSS px**
+  instead of ~12×19 px (~3.25%). Camera follows the player.
+- **Full-bleed layout:** removed the top LOKARTA header and centered max-width margins. The
+  two-column shell (stage + 360px sidebar) fills the viewport with 10px side padding and
+  fits 1429×857 exactly (`scrollHeight: 857`, no page scrollbar).
+- **8-slot auto Loadout replaces the bottom action bar:** sidebar Loadout now has four keyed
+  active slots (`1` Ability 1, `2` Ability 2, `3` Health, `4` Mana) plus four auto gear slots
+  (`MAIN`, `OFF`, `BODY`, `RELIC`) with icons, text overlays, key labels, cooldown/lock state
+  and click-to-use/unequip. The old Worn Equipment list and bottom action bar are removed.
+- **6×6 Backpack grid (36 slots):** `backpackSlots` raised from 24 to 36; the backpack is
+  rendered as a 6×6 grid of icon tiles with short text overlays, stack-count badges,
+  hover/focus detail strip and click-to-use/equip. All items use original inline SVG category
+  icons rather than long row labels.
+- **Top bar removed / HUD icons:** Sound, Help and Title are now small icon-only HUD buttons
+  overlaying the viewport top-right, with a compact save indicator. The world prompt is now a
+  translucent overlay at the bottom-left of the canvas instead of a bar underneath.
+- **Building names above doors:** town building labels now render on a compact dark plaque
+  above each door instead of on the ground in front of the building.
+- **Bump interactions / bump attacks:** walking into an NPC, sign/chest or friendly creature
+  automatically interacts with it and stops held movement. Walking into an attackable enemy
+  sets `state.targetId` to that enemy, faces it and performs a basic attack when ready;
+  held movement keeps attacking on cooldown.
+- **Interiors resized to match exterior buildings:** all ten walk-in interiors rebuilt from
+  uniform 30×18 rooms to compact layouts:
+  - Havenreach: Temple 16×11, Guildhall 13×9, Tobin's 13×9, Bank 13×9, Silver Stag 15×10,
+    Hagar's Forge 13×9.
+  - Elsewhere: Silverbrook Farmhouse 13×9, Shrine of the Tides 14×10, Steamclinic 13×9,
+    Moonwell Grove 15×10.
+  Linear interior/exterior oversizing drops from 3.3–6× wide × 3.6× tall to roughly 1.4–2.2×,
+  and door targets/spawns/talk positions were updated.
+- **Event Log moved:** removed the permanent left panel. It is now a compact scrollable
+  footnote under the Backpack in the right sidebar (max-height 86px, smaller type).
+- **Small text fixes:** header subtitle "Four-Region Proof of Concept"; in-game hint
+  `1/2 abilities · 3/4 potions`.
+- **Follow-up playtest fixes:**
+  - **Silverbrook Barn opens:** barn map tile changed to a doorway with a cleared lane from
+    the main farm path; added a compact 13×9 `silverbrook_barn` interior (hay bales, troughs,
+    crates, barrels, loft shelf, exit) so the door is no longer blocked.
+  - **Shepherd's Cache unblocked:** cleared the two tree tiles at The Meadows (30,3) and
+    (31,3) so the chest at (32,3) is reachable on foot.
+  - **Chest reward feedback:** opening a chest now stacks floating `+item` / `+gold` labels
+    above the player for ~2.4 s (and keeps the toast/log line), so grants are visible in-world.
+  - **Larger dialogue text:** NPC dialogue copy increased from 14px to 17px (1.65 line-height)
+    and the dialogue modal widened to 640px for readability.
+
+### Verification (local)
+
+`npm run validate` → 0 errors; `npm test` → **48 passed, 0 failed** (including new bump
+NPC/object/friendly/hostile, barn-door and Shepherd's Cache reachability coverage); browser
+smoke, northern journey, eastern, southern and western checks all pass against
+`http://127.0.0.1:8080/` with no console errors. Browser bump and chest-float checks passed
+(dialogue, notice, target+attack on rat, chest grants above player).
+
+### Deployment state (post-scale pass)
+
+- Production remains at `d2ae4ec` (all four regions, pre-scale pass).
+- Scale/layout, interior resizing, bump interactions and updated tests are **uncommitted in
+  the working tree** for localhost review before pushing live.
+
 ## Western fairy-woods campaign (sprint 6)
 
 The West Gate is now open and completes the four-region POC with an original enchanted-forest
@@ -12,7 +78,7 @@ campaign for levels 25–32 and the level-32 cap:
     Moonwell Grove entrance, Aelith's Moon Market, Feywright Forge, The Mossy Lantern inn,
     plaza/fountain, pond, Warden Sylvara, Merchant Aelith, Feywright Nim, Lorekeeper Thistle,
     friendly moonhare, lantern board and chest.
-  - **Moonwell Grove** (30×18, interior_fey, safe) — walk-in moonwell sanctuary with glowing
+  - **Moonwell Grove** (15×10 after scale pass, interior_fey, safe) — walk-in moonwell sanctuary with glowing
     pool, crystal corners, altar, benches, Springkeeper Niamh healing.
   - **Gloamwood** (38×26, gloam) — twilight stream and bridge, Wayfinder Rowan and Forager
     Briony's camp, thornlings, gloam moths and briar wolves across four zones, trail marker
@@ -74,7 +140,7 @@ data-first on the existing primitives plus clustered industrial art/audio themes
     Supply Depot, Artificer Forge, The Copper Kettle, market plaza/fountain, Foreman Hester,
     Quartermaster Della, Artificer Brann, Clerk Fenwick, Stoker Gus, friendly clockwork hound
     Ticker, sign and chest.
-  - **Steamclinic** (30×18, interior) — walk-in clinic with beds, boiler, candles, counters
+  - **Steamclinic** (13×9 after scale pass, interior) — walk-in clinic with beds, boiler, candles, counters
     and Mender Ysolde healing.
   - **Slagfall Quarry** (38×26, quarry) — red-rock quarry with rails, slag pools, Rigger
     Otis's camp, scrap hounds and coil crawlers across four zones, sign and lockbox.
@@ -133,7 +199,7 @@ tiles and creature shapes):
   - **Coral Harbor** (40×28, harbor) — safe port with four bespoke buildings (The Tide's Rest,
     Shrine of the Tides, Reef Forge, Harbor Market), plaza/fountain, bay, coral, Tide-Speaker
     Nerissa, Reef Smith Calder, Shell-Singer Lyric, sign and cache.
-  - **Shrine of the Tides** (30×18, interior) — walk-in temple with altar, pews, candles,
+  - **Shrine of the Tides** (14×10 after scale pass, interior) — walk-in temple with altar, pews, candles,
     statues, Tide-Sister Mira healing.
   - **Sunken Causeway** (38×28, causeway) — four side platforms over water, reef eels, brine
     wisps, sunken sentinels, crystals/coral, sign and chest.
@@ -243,7 +309,7 @@ was rebuilt around TOT-level craft (without adopting TOT's item-story feature):
   door frames, lantern glows, awnings, banners and flower boxes: Temple of the Dawn,
   Guildhall, Tobin's Trading Post, Bank of Havenreach, The Silver Stag inn, Hagar's Forge,
   and two cottages.
-- **Six walk-in interiors** (30 × 18 rooms) with wood/stone floors, carpets, warm lighting,
+- **Six walk-in interiors** (compact 13×9–16×11 rooms after the later scale pass) with wood/stone floors, carpets, warm lighting,
   and dozens of props: temple altar/pews/candles/statues, shop counter/shelves/crates,
   forge/fire/anvil/weapon racks, inn bar/tables/stools/hearth, guild map table/quest board,
   bank counters/strongbox/bookcases — each with its own NPCs and an exit door.
@@ -257,7 +323,7 @@ was rebuilt around TOT-level craft (without adopting TOT's item-story feature):
   you which door/transition you're standing beside.
 - **Camera & canvas widened** to 1152 × 800 (36 × 25 tiles visible) so the town composition,
   fountain, surrounding buildings and townsfolk are visible at once rather than as a narrow
-  corridor.
+  corridor. *(Superseded by the later scale pass: 576 × 400 logical / 18 × 12.5 tiles visible.)*
 
 ## Craft pass (after first human feedback)
 
@@ -300,9 +366,9 @@ A focused craft pass addressed the feel first:
 
 ## Verification commands
 
-- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (30 areas,
+- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (31 areas,
   16 quests, 55 NPCs, 86 appearances, 79 items, 37 tiles).
-- `npm test` — 46 headless tests, 0 failures (~4 s): content validation, all four vocations
+- `npm test` — 48 headless tests, 0 failures (~4 s): content validation, all four vocations
   completing the full northern campaign (level 8), eastern campaign (level 16), southern
   campaign (level 24) and western campaign (max level 32), second abilities/AoE/unlock rules,
   deterministic combat/RNG/loot, ranges/cooldowns/ammo/mana, inventory/equipment/backpack,

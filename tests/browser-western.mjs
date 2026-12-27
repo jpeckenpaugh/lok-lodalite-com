@@ -216,14 +216,14 @@ try {
   await passThrough(16, 8, "ArrowUp");
   st = await summary();
   assert.equal(st.area, "moonwell_grove");
-  await talkViaE(15, 6);
+  await talkViaE(6, 4);
   assert.match(await page.locator(".modal h2").textContent(), /Springkeeper Niamh/);
   await clickButton(/Rest at the Moonwell/);
   st = await summary();
   assert.equal(st.hp, st.maxHp);
   assert.equal(st.mp, st.maxMp);
   await closeModalIfOpen();
-  await passThrough(15, 16, "ArrowDown");
+  await passThrough(7, 8, "ArrowDown");
   assert.equal((await summary()).area, "silverglen");
 
   // 6. Real transition to Gloamwood and a real keyboard fight with a thornling.

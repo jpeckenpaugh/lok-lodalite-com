@@ -51,7 +51,8 @@ try {
   assert.equal(s.areaId, "havenreach");
   assert.equal(s.player.vocation, "fighter");
   assert.equal(s.player.level, 1);
-  assert.equal(await page.locator(".action-btn").count(), 7);
+  assert.equal(await page.locator(".loadout-slot").count(), 8);
+  assert.equal(await page.locator(".backpack-slot").count(), 36);
 
   // Move with keyboard; grid position changes. Remember the spawn row.
   const startPos = { ...s.playerPos };
