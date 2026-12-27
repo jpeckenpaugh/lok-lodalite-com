@@ -365,5 +365,79 @@
     "role": "flavor",
     "dialogueId": "dialogue_stoker_gus",
     "motion": "working"
+  },
+  {
+    "id": "warden_sylvara",
+    "name": "Warden Sylvara",
+    "appearance": "npc_fey_warden",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_warden_sylvara",
+    "motion": "idle"
+  },
+  {
+    "id": "merchant_aelith",
+    "name": "Merchant Aelith",
+    "appearance": "npc_fey_merchant",
+    "role": "merchant",
+    "dialogueId": "dialogue_merchant_aelith",
+    "shopId": "silverglen_market",
+    "motion": "idle"
+  },
+  {
+    "id": "feywright_nim",
+    "name": "Feywright Nim",
+    "appearance": "npc_feywright",
+    "role": "smith",
+    "dialogueId": "dialogue_feywright_nim",
+    "shopId": "silverglen_forge",
+    "motion": "working"
+  },
+  {
+    "id": "springkeeper_niamh",
+    "name": "Springkeeper Niamh",
+    "appearance": "npc_springkeeper",
+    "role": "temple",
+    "dialogueId": "dialogue_springkeeper_niamh",
+    "motion": "praying"
+  },
+  {
+    "id": "wayfinder_rowan",
+    "name": "Wayfinder Rowan",
+    "appearance": "npc_wayfinder",
+    "role": "flavor",
+    "dialogueId": "dialogue_wayfinder_rowan",
+    "motion": "idle"
+  },
+  {
+    "id": "forager_briony",
+    "name": "Forager Briony",
+    "appearance": "npc_forager",
+    "role": "flavor",
+    "dialogueId": "dialogue_forager_briony",
+    "motion": "working"
+  },
+  {
+    "id": "grovekeeper_maelis",
+    "name": "Grovekeeper Maelis",
+    "appearance": "npc_grovekeeper",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_grovekeeper_maelis",
+    "motion": "idle"
+  },
+  {
+    "id": "lorekeeper_thistle",
+    "name": "Lorekeeper Thistle",
+    "appearance": "npc_fey_scholar",
+    "role": "flavor",
+    "dialogueId": "dialogue_lorekeeper_thistle",
+    "motion": "reading"
+  },
+  {
+    "id": "herald_lark",
+    "name": "Herald Lark",
+    "appearance": "npc_fey_herald",
+    "role": "guard",
+    "dialogueId": "dialogue_herald_lark",
+    "motion": "idle"
   }
 ]

@@ -431,7 +431,7 @@
     ],
     "completeText": [
       "The sea is quiet. You have done what the harbor could not \u2014 the Tidebound Hierophant is fallen.",
-      "Take this Heart of the Tide. When the western fairy woods open, the coast's singers will have a new verse to carry there."
+      "Take this Heart of the Tide. The western fairy woods lie beyond Havenreach's West Gate \u2014 the singers there will want to hear of this."
     ],
     "turnedInText": [
       "The tide bells are ringing across Coral Harbor in thanks. The eastern coast belongs to the living again."
@@ -667,10 +667,246 @@
     ],
     "completeText": [
       "The whole works just went quiet. You actually did it \u2014 the southern machinery is ours again.",
-      "Take the Heart of the Forge. It's the Regent's own core, and it's still warm. Only the western fairy woods remain sealed beyond Havenreach now."
+      "Take the Heart of the Forge. It's the Regent's own core, and it's still warm. With the southern works steady, the West Gate calls \u2014 Warden Sylvara in Silverglen will want to hear from you."
     ],
     "turnedInText": [
-      "The southern boilers are singing steady again. Cinderworks and Havenreach both owe you a debt."
+      "The southern boilers are singing steady again. Silverglen's lanterns glow beyond the West Gate whenever you're ready."
+    ]
+  },
+  {
+    "id": "west_briar",
+    "name": "Whispers in the Briar",
+    "summary": "Warden Sylvara asks you to clear thornlings from Gloamwood and check in with Wayfinder Rowan.",
+    "giverNpcId": "warden_sylvara",
+    "turnInNpcId": "warden_sylvara",
+    "prerequisites": [
+      "south_regent"
+    ],
+    "objectives": [
+      {
+        "id": "clear_thornlings",
+        "type": "kill",
+        "targetId": "thornling",
+        "count": 4,
+        "label": "Clear thornlings from Gloamwood"
+      },
+      {
+        "id": "meet_rowan",
+        "type": "talk",
+        "targetId": "wayfinder_rowan",
+        "count": 1,
+        "label": "Check in with Wayfinder Rowan in Gloamwood"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 1400
+      },
+      {
+        "type": "gold",
+        "amount": 150
+      },
+      {
+        "type": "item",
+        "itemId": "moonlit_health_potion",
+        "quantity": 1
+      }
+    ],
+    "offerText": [
+      "Gloamwood lies through the west gate. The thornlings have been uprooting the old trail and tangling the lantern posts.",
+      "Clear four of them, then find Wayfinder Rowan at his camp across the stream. He can point you toward Moonmere."
+    ],
+    "progressText": [
+      "Thornlings hide in the leaf litter and lash out when you draw near. Rowan keeps a camp on the east side of the stream."
+    ],
+    "completeText": [
+      "Four thornlings cleared and Rowan's lantern still lit. Good work.",
+      "The briar wolves and gloam moths are stirring farther in. Go back through Gloamwood, thin them out, and find Grovekeeper Maelis on the shore of Moonmere."
+    ],
+    "turnedInText": [
+      "Rowan will keep the trail markers fresh. Moonmere lies west of his camp."
+    ]
+  },
+  {
+    "id": "west_gloam",
+    "name": "Moths and Thorns",
+    "summary": "Warden Sylvara asks you to thin the gloam moths and briar wolves of Gloamwood and report to Grovekeeper Maelis at Moonmere.",
+    "giverNpcId": "warden_sylvara",
+    "turnInNpcId": "grovekeeper_maelis",
+    "prerequisites": [
+      "west_briar"
+    ],
+    "objectives": [
+      {
+        "id": "clear_moths",
+        "type": "kill",
+        "targetId": "gloam_moth",
+        "count": 4,
+        "label": "Disperse gloam moths in Gloamwood"
+      },
+      {
+        "id": "clear_wolves",
+        "type": "kill",
+        "targetId": "briar_wolf",
+        "count": 3,
+        "label": "Drive off briar wolves in Gloamwood"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 2000
+      },
+      {
+        "type": "gold",
+        "amount": 200
+      },
+      {
+        "type": "item",
+        "itemId": "moonlit_health_potion",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "superior_mana_potion",
+        "quantity": 2
+      }
+    ],
+    "offerText": [
+      "The briar wolves have grown bold and the gloam moths are dusting the old trail. Clear four moths and three wolves from Gloamwood.",
+      "Then follow the road west to Moonmere and report to Grovekeeper Maelis. She keeps the shore camp."
+    ],
+    "progressText": [
+      "Gloam moths hover near the stream banks and cast from afar. Briar wolves hunt in packs on the far side of the water."
+    ],
+    "completeText": [
+      "So the Warden sent you. The moths have been a nuisance all season, and those wolves were worrying the shore.",
+      "But there is a deeper trouble in Moonmere. The moon wisps are flaring and the mire treants have begun walking."
+    ],
+    "turnedInText": [
+      "The trail is safer for foragers already. Moonmere lies west of here, at the edge of the Dreamspire road."
+    ]
+  },
+  {
+    "id": "west_moonmere",
+    "name": "The Moonmere Stirs",
+    "summary": "Grovekeeper Maelis asks you to calm Moonmere: clear moon wisps and mire treants, and gather moonwell essence.",
+    "giverNpcId": "grovekeeper_maelis",
+    "turnInNpcId": "grovekeeper_maelis",
+    "prerequisites": [
+      "west_gloam"
+    ],
+    "objectives": [
+      {
+        "id": "clear_wisps",
+        "type": "kill",
+        "targetId": "moon_wisp",
+        "count": 3,
+        "label": "Scatter moon wisps over Moonmere"
+      },
+      {
+        "id": "clear_treants",
+        "type": "kill",
+        "targetId": "mire_treant",
+        "count": 3,
+        "label": "Fell the walking mire treants"
+      },
+      {
+        "id": "gather_essence",
+        "type": "fetch",
+        "itemId": "moonwell_essence",
+        "count": 2,
+        "consume": true,
+        "label": "Gather moonwell essence from moon wisps"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 2800
+      },
+      {
+        "type": "gold",
+        "amount": 260
+      },
+      {
+        "type": "item",
+        "itemId": "moonlit_health_potion",
+        "quantity": 4
+      },
+      {
+        "type": "item",
+        "itemId": "moonlit_mana_potion",
+        "quantity": 3
+      }
+    ],
+    "offerText": [
+      "The moon wisps are flaring out over the glade, and the mire treants have pulled up their roots. And the water needs moonwell essence to settle.",
+      "Clear three wisps, fell three treants, and bring me two doses of moonwell essence from the wisps."
+    ],
+    "progressText": [
+      "Moon wisps drift over the northern glade and carry moonwell essence. The mire treants stand in the grove to the north-east. Serpents coil along the southern shallows."
+    ],
+    "completeText": [
+      "The water is listening again. The Moonmere will hold until the moon rises.",
+      "That singing from the Dreamspire is the Gloam Sovereign. She is calling the wild things to her court. You have the strength to end her song."
+    ],
+    "turnedInText": [
+      "The shore is quiet again. The Dreamspire path lies north of the glade."
+    ]
+  },
+  {
+    "id": "west_sovereign",
+    "name": "The Gloam Sovereign",
+    "summary": "Grovekeeper Maelis asks you to enter the Dreamspire and end the Gloam Sovereign's song.",
+    "giverNpcId": "grovekeeper_maelis",
+    "turnInNpcId": "grovekeeper_maelis",
+    "prerequisites": [
+      "west_moonmere"
+    ],
+    "objectives": [
+      {
+        "id": "slay_sovereign",
+        "type": "kill",
+        "targetId": "gloam_sovereign",
+        "count": 1,
+        "label": "Defeat the Gloam Sovereign in the Dreamspire"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 5000
+      },
+      {
+        "type": "gold",
+        "amount": 360
+      },
+      {
+        "type": "item",
+        "itemId": "crown_of_the_gloam",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "moonlit_health_potion",
+        "quantity": 2
+      }
+    ],
+    "offerText": [
+      "The Dreamspire rises north of Moonmere. The Gloam Sovereign sings from its heart and will not stop until every wild thing answers.",
+      "Go to the court and end her song. When she gathers the stars around her, keep moving. If she crowns herself in shadow, break her rhythm."
+    ],
+    "progressText": [
+      "Follow the north path from Moonmere to the Dreamspire. The Gloam Sovereign holds the central court."
+    ],
+    "completeText": [
+      "The song has stopped. The Dreamspire is quiet, and the whole wood can breathe again.",
+      "Take the Crown of the Gloam. It is shorn of its thorn now \u2014 a keepsake from the edge of dreams. All four roads from Havenreach are at peace because of you."
+    ],
+    "turnedInText": [
+      "The lanterns of Silverglen burn brighter tonight. Lokarta's roads are open, and the fey hold you as a friend."
     ]
   }
 ]

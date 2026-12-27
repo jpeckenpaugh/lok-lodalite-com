@@ -14,7 +14,7 @@ Coordinator contract for the single-player browser proof of concept in this repo
   - `npm run check` → validate + tests
 - Browser tests (optional, use Playwright-core resolved from a sibling install or env):
   `tests/browser-smoke.mjs`, `tests/browser-journey.mjs`, `tests/browser-eastern.mjs`,
-  `tests/browser-southern.mjs` (not part of `npm test`).
+  `tests/browser-southern.mjs`, `tests/browser-western.mjs` (not part of `npm test`).
 
 ## Directory & ownership
 
@@ -62,7 +62,7 @@ Validation reports source file, field and ID for every error.
 - **appearances**: `{ id, name, shape, colors: { primary, secondary, accent, detail } }`.
   Shapes (`APPEARANCE_SHAPES`): `humanoid | quadruped | wolf | small | bird | spirit |
   construct | rat | rabbit | deer | boar | tortoise | crawler | imp | sheep | crab | serpent |
-  titan`.
+  titan | treant | fae`.
 - **effects**: `{ id, kind, ... }` with reusable kinds:
   - `damage`: `{ min, max, perLevel? }`
   - `heal`: `{ amount, perLevel? }` (self)
@@ -139,8 +139,8 @@ Validation reports source file, field and ID for every error.
   `_forge`, `_inn`, `_guild`, `_bank`).
   - `theme` must be one of `AREA_THEMES`: `town | farm | meadow | woods | cave | ridge |
     coast | marsh | harbor | causeway | abyss | foundry | quarry | factory | boiler | engine |
-    interior_wood | interior_temple | interior_forge`. Each theme has a renderer
-    palette/ambient setup and audio ambience.
+    feywood | gloam | moonmere | dream | interior_fey | interior_wood | interior_temple |
+    interior_forge`. Each theme has a renderer palette/ambient setup and audio ambience.
   - Bundled semantic tiles include all base terrain plus `dock` (walkable wooden pier /
     boardwalk), `coral` (non-walkable reef decoration), `iron_plate` and `grate` (walkable
     industrial floors), `rail` (walkable ore track) and `slag` (non-walkable molten pool),
@@ -150,12 +150,13 @@ Validation reports source file, field and ID for every error.
   - Spawn positions of entities/objects/transitions and target coordinates must be in bounds on
     walkable tiles; spawn zones must be in bounds and contain at least `count` walkable tiles.
   - Safe areas may not contain hostile spawns. Town transitions to unfinished gates are
-    `blocked: true` with `blockedText`, plus guards. The East Gate is open to `saltwind_shore`
-    and the South Gate is open to `cinderworks`; the West Gate remains a sealed preview. The
-    eastern coast consists of `saltwind_shore`, `tidewash_marsh`, `coral_harbor`,
-    `sunken_causeway`, `tidebound_hollow` and the walk-in `coral_harbor_shrine`. The southern
-    works consist of `cinderworks`, the walk-in `cinderworks_clinic`, `slagfall_quarry`,
-    `foundry_yard`, `boiler_deeps` and `titan_assembly`.
+    `blocked: true` with `blockedText`, plus guards; all four Havenreach gates are currently
+    open to playable regions. The eastern coast consists of `saltwind_shore`, `tidewash_marsh`,
+    `coral_harbor`, `sunken_causeway`, `tidebound_hollow` and the walk-in
+    `coral_harbor_shrine`. The southern works consist of `cinderworks`, the walk-in
+    `cinderworks_clinic`, `slagfall_quarry`, `foundry_yard`, `boiler_deeps` and
+    `titan_assembly`. The western fairy woods consist of `silverglen`, the walk-in
+    `moonwell_grove`, `gloamwood`, `moonmere` and `dreamspire`.
 - **progression**: `{ maxLevel, xpToNext: [thresholds per level], levelUpFullRestore: true,
   backpackSlots, moveIntervalTicks, deathRespawnArea }` (`xpToNext[level-1]` = XP needed to go
   from `level` to `level+1`; length `maxLevel - 1`).
@@ -244,7 +245,9 @@ Validation reports source file, field and ID for every error.
   `dock`/`coral` tiles, the `boat` prop, five coastal palettes and themed ambience. Southern
   additions include the `titan` boss silhouette, `iron_plate`/`grate`/`rail`/`slag` tiles,
   `boiler`/`gear_pile`/`steam_vent`/`crane` props, five industrial palettes and themed
-  embers/steam ambience.
+  embers/steam ambience. Western additions include the `fae` and `treant` silhouettes, five
+  twilight/moonlit palettes (`feywood`, `gloam`, `moonmere`, `dream`, `interior_fey`), and
+  drifting star/mote particles with themed ambience beds.
 - Save: automatic after area change, combat rewards/level-up, loot, trades, quest events, and
   every 5 s during play; also on `beforeunload`. Title offers Continue when a save exists.
 - Build in Havenreach; prefer clarity and reliability over effects. Defer broad device testing.
@@ -261,6 +264,7 @@ Validation reports source file, field and ID for every error.
 | 5 · Playability | Browser journeys, tuning, readability, polish | browser smoke + human playtest notes |
 | 6 · Eastern coast | Levels 9–16 reachable via play through Saltwind Shore, Tidewash Marsh, Coral Harbor, Sunken Causeway and Tidebound Hollow; Tidebound Hierophant boss | full eastern campaign test for all vocations + browser eastern check |
 | 7 · Southern works | Levels 17–24 reachable via play through Cinderworks, Slagfall Quarry, Foundry Yard, Boiler Deeps and Titan Assembly; Iron Regent boss | full southern campaign test for all vocations + browser southern check |
+| 8 · Western fairy woods | Levels 25–32 reachable via play through Silverglen, Moonwell Grove, Gloamwood, Moonmere and Dreamspire; Gloam Sovereign boss | full western campaign test for all vocations + browser western check |
 
 ## Dispatch notes
 

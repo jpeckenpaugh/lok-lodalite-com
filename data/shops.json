@@ -88,5 +88,40 @@
       "superior_mana_potion",
       "arrows"
     ]
+  },
+  {
+    "id": "silverglen_market",
+    "name": "Aelith's Moon Market",
+    "greeting": "Moonlit tonics, arrows, and fair silver for forest finds. Stock up before the boughs grow dark.",
+    "buyRate": 0.5,
+    "stock": [
+      "health_potion",
+      "mana_potion",
+      "greater_health_potion",
+      "greater_mana_potion",
+      "superior_health_potion",
+      "superior_mana_potion",
+      "moonlit_health_potion",
+      "moonlit_mana_potion",
+      "arrows"
+    ]
+  },
+  {
+    "id": "silverglen_forge",
+    "name": "Nim's Feywright Forge",
+    "greeting": "Gloamsteel, moonweave, and a shield that remembers starlight. Let's see what suits you.",
+    "buyRate": 0.5,
+    "stock": [
+      "gloamsteel_blade",
+      "moonstring_bow",
+      "starlight_staff",
+      "briarwarden_maul",
+      "moonweave_mantle",
+      "moonglass_aegis",
+      "gloam_amulet",
+      "moonlit_health_potion",
+      "moonlit_mana_potion",
+      "arrows"
+    ]
   }
 ]

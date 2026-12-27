@@ -811,5 +811,311 @@
         "chance": 1.0
       }
     ]
+  },
+  {
+    "id": "thornling_loot",
+    "gold": {
+      "min": 20,
+      "max": 32
+    },
+    "entries": [
+      {
+        "itemId": "briar_heart",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "gloam_silk",
+        "min": 1,
+        "max": 1,
+        "chance": 0.35
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.08
+      }
+    ]
+  },
+  {
+    "id": "gloam_moth_loot",
+    "gold": {
+      "min": 22,
+      "max": 34
+    },
+    "entries": [
+      {
+        "itemId": "fairy_dust",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "moonstone",
+        "min": 1,
+        "max": 1,
+        "chance": 0.25
+      },
+      {
+        "itemId": "greater_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "briar_wolf_loot",
+    "gold": {
+      "min": 25,
+      "max": 38
+    },
+    "entries": [
+      {
+        "itemId": "gloam_silk",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "briar_heart",
+        "min": 1,
+        "max": 1,
+        "chance": 0.5
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.12
+      }
+    ]
+  },
+  {
+    "id": "moon_wisp_loot",
+    "gold": {
+      "min": 28,
+      "max": 42
+    },
+    "entries": [
+      {
+        "itemId": "moonwell_essence",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "fairy_dust",
+        "min": 1,
+        "max": 1,
+        "chance": 0.5
+      },
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "mire_treant_loot",
+    "gold": {
+      "min": 34,
+      "max": 50
+    },
+    "entries": [
+      {
+        "itemId": "moonstone",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "briar_heart",
+        "min": 1,
+        "max": 2,
+        "chance": 0.6
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "moonmere_serpent_loot",
+    "gold": {
+      "min": 32,
+      "max": 48
+    },
+    "entries": [
+      {
+        "itemId": "moonstone",
+        "min": 1,
+        "max": 1,
+        "chance": 0.9
+      },
+      {
+        "itemId": "gloam_silk",
+        "min": 1,
+        "max": 1,
+        "chance": 0.5
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.1
+      }
+    ]
+  },
+  {
+    "id": "briar_knight_loot",
+    "gold": {
+      "min": 40,
+      "max": 60
+    },
+    "entries": [
+      {
+        "itemId": "moonstone",
+        "min": 1,
+        "max": 2,
+        "chance": 0.9
+      },
+      {
+        "itemId": "fairy_dust",
+        "min": 1,
+        "max": 2,
+        "chance": 0.6
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      },
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 0.15
+      }
+    ]
+  },
+  {
+    "id": "gloam_sovereign_loot",
+    "gold": {
+      "min": 180,
+      "max": 260
+    },
+    "entries": [
+      {
+        "itemId": "sovereign_star",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "moonlit_health_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      },
+      {
+        "itemId": "moonlit_mana_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "silverglen_chest_loot",
+    "gold": {
+      "min": 35,
+      "max": 55
+    },
+    "entries": [
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "arrows",
+        "min": 25,
+        "max": 25,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "gloamwood_chest_loot",
+    "gold": {
+      "min": 45,
+      "max": 65
+    },
+    "entries": [
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "moonmere_chest_loot",
+    "gold": {
+      "min": 60,
+      "max": 85
+    },
+    "entries": [
+      {
+        "itemId": "moonlit_health_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      },
+      {
+        "itemId": "superior_mana_potion",
+        "min": 1,
+        "max": 1,
+        "chance": 1.0
+      }
+    ]
+  },
+  {
+    "id": "dreamspire_chest_loot",
+    "gold": {
+      "min": 100,
+      "max": 150
+    },
+    "entries": [
+      {
+        "itemId": "moonlit_health_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      },
+      {
+        "itemId": "moonlit_mana_potion",
+        "min": 2,
+        "max": 2,
+        "chance": 1.0
+      }
+    ]
   }
 ]

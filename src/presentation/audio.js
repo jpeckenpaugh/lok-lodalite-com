@@ -218,6 +218,11 @@ export function createAudio() {
       factory: { noiseFreq: 220, noiseType: "lowpass", noiseVol: 0.04, drone: [61.5, 92.5], droneVol: 0.02 },
       boiler: { noiseFreq: 340, noiseType: "bandpass", noiseVol: 0.036, drone: [49, 73.5], droneVol: 0.022 },
       engine: { noiseFreq: 150, noiseType: "lowpass", noiseVol: 0.05, drone: [43.5, 65], droneVol: 0.026 },
+      feywood: { noiseFreq: 620, noiseType: "bandpass", noiseVol: 0.018, drone: [123, 185], droneVol: 0.009 },
+      gloam: { noiseFreq: 360, noiseType: "lowpass", noiseVol: 0.028, drone: [73.5, 110], droneVol: 0.014 },
+      moonmere: { noiseFreq: 520, noiseType: "bandpass", noiseVol: 0.024, drone: [98, 147], droneVol: 0.011 },
+      dream: { noiseFreq: 300, noiseType: "lowpass", noiseVol: 0.026, drone: [55, 82.5], droneVol: 0.018 },
+      interior_fey: { noiseFreq: 450, noiseType: "lowpass", noiseVol: 0.016, drone: [110, 165], droneVol: 0.010 },
     };
     const p = presets[theme] || presets.town;
     const gain = ctx.createGain();

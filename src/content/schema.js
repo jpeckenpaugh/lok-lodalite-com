@@ -42,6 +42,8 @@ export const APPEARANCE_SHAPES = [
   "crab",
   "serpent",
   "titan",
+  "treant",
+  "fae",
 ];
 
 export const ITEM_TYPES = [
@@ -138,6 +140,11 @@ export const AREA_THEMES = [
   "factory",
   "boiler",
   "engine",
+  "feywood",
+  "gloam",
+  "moonmere",
+  "dream",
+  "interior_fey",
   "interior_wood",
   "interior_temple",
   "interior_forge",

@@ -19,8 +19,8 @@ Please record what you actually did and anything confusing, unfair, or broken.
    Did you understand targeting, loot, and the way back to town?
 5. Return to Captain Orla and turn in the quest. Sell rat tails to Tobin, buy a supply, and
    rest at Sister Elowen if hurt. Does the economy feel worth it?
-6. Walk past the temple/smith/inn/guards. Does the East Gate read as an open road to
-   Saltwind Shore, while South and West remain clearly marked sealed previews?
+6. Walk past the temple/smith/inn/guards. Do the East, South and West gates read as open
+   roads to their regions, with clear signage and guards?
 
 ## Mid-run
 
@@ -81,7 +81,27 @@ Please record what you actually did and anything confusing, unfair, or broken.
     furnace core, telegraphs and enrage phase feel boss-worthy without being unfair?
 21. Confirm you reach level 24, receive the Heart of the Forge, and can return to Havenreach.
     Check labels, tile/prop art, lighting/ambience and overlapping names in the southern
-    areas; note that only the West Gate remains sealed.
+    areas.
+
+## Western fairy woods (levels 25–32)
+
+22. Return to Havenreach and pass through the **West Gate** to Silverglen. Meet Warden
+    Sylvara, browse Merchant Aelith's Moon Market and Feywright Nim's forge, rest at
+    Springkeeper Niamh in the Moonwell Grove, and greet the friendly moonhare. Is the hub
+    readable and atmospheric?
+23. Take the west road into Gloamwood: check in with Wayfinder Rowan and clear thornlings,
+    gloam moths and briar wolves. Do the lantern-lit stream, bridge, camp and new creature
+    telegraphs read clearly?
+24. Continue west to Moonmere, meet Grovekeeper Maelis, and deal with moon wisps, mire
+    treants and moonmere serpents while gathering moonwell essence. Is the lake route
+    discoverable and fair?
+25. Follow the north path into the Dreamspire and face the **Gloam Sovereign**. Check her
+    fae silhouette, wing/telegraph readability, nova/enrage phase and whether the fight is
+    fair for every vocation.
+26. Confirm you reach **level 32**, receive the Crown of the Gloam, and can return through
+    Moonmere, Gloamwood and Silverglen to Havenreach. Check labels, tile art, lighting and
+    ambient particles in all western areas.
+27. Confirm all four gates and the full world loop feel complete for the POC.
 
 Report format: step, what happened, device/browser, smallest proposed fix (if any), and
 whether you'd retest. Screenshots welcome.

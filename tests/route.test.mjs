@@ -7,7 +7,7 @@ import { createGame, dispatchCommand, tickGame, drainEvents } from "../src/sim/g
 import { createDriver } from "./helpers/driver.mjs";
 import { countItem, getDerivedStats } from "../src/player/character.js";
 import { saveToStorage, loadGameFromStorage } from "../src/persistence/save.js";
-import { runNorthernCampaign, runEasternCampaign, runSouthernCampaign } from "./helpers/campaign.mjs";
+import { runNorthernCampaign, runEasternCampaign, runSouthernCampaign, runWesternCampaign } from "./helpers/campaign.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const registry = loadRegistryFromDisk(root);
@@ -348,6 +348,21 @@ test("all four vocations can complete the southern campaign and reach level 24",
     assert.equal(result.state.player.level, 24, `${vocation} should finish the southern band at level 24`);
     assert.equal(countItem(result.state.player, "heart_of_the_forge"), 1);
     assert.equal(result.state.flags["spawn:titan_assembly:iron_regent"], true);
+    assert.equal(result.state.dead, false);
+  }
+});
+
+test("all four vocations can complete the western campaign and reach max level 32", () => {
+  for (const vocation of ["fighter", "archer", "magician", "paladin"]) {
+    const result = runWesternCampaign(registry, vocation);
+    assert.equal(result.ok, true, `${vocation} should complete the western campaign${result.where ? ` (failed at ${result.where})` : ""}`);
+    for (const questId of ["west_briar", "west_gloam", "west_moonmere", "west_sovereign"]) {
+      assert.equal(result.state.quests[questId]?.status, "turned_in", `${vocation} should turn in ${questId}`);
+    }
+    assert.equal(result.level, 32, `${vocation} expected max level 32`);
+    assert.equal(result.state.player.xp, 0);
+    assert.equal(countItem(result.state.player, "crown_of_the_gloam"), 1);
+    assert.equal(result.state.flags["spawn:dreamspire:gloam_sovereign"], true);
     assert.equal(result.state.dead, false);
   }
 });

@@ -2,6 +2,70 @@
 
 **Destination:** `lok.lodalite.com` static build · **Playable locally:** `python3 -m http.server 8080`
 
+## Western fairy-woods campaign (sprint 6)
+
+The West Gate is now open and completes the four-region POC with an original enchanted-forest
+campaign for levels 25–32 and the level-32 cap:
+
+- **New areas (5, total 30):**
+  - **Silverglen** (40×28, feywood, safe) — lantern-lit fairy market hub with Warden Lodge,
+    Moonwell Grove entrance, Aelith's Moon Market, Feywright Forge, The Mossy Lantern inn,
+    plaza/fountain, pond, Warden Sylvara, Merchant Aelith, Feywright Nim, Lorekeeper Thistle,
+    friendly moonhare, lantern board and chest.
+  - **Moonwell Grove** (30×18, interior_fey, safe) — walk-in moonwell sanctuary with glowing
+    pool, crystal corners, altar, benches, Springkeeper Niamh healing.
+  - **Gloamwood** (38×26, gloam) — twilight stream and bridge, Wayfinder Rowan and Forager
+    Briony's camp, thornlings, gloam moths and briar wolves across four zones, trail marker
+    and cache.
+  - **Moonmere** (38×26, moonmere) — moonlit lake with crystal islets, shore trails, camp of
+    Grovekeeper Maelis, moon wisps, mire treants and moonmere serpents, shore marker and
+    offering chest.
+  - **The Dreamspire** (36×26, dream) — star-drowned floating court with carpeted cross,
+    crystal/monolith dais, side terraces with briar knights and cache, Herald Lark, threshold
+    sign and the unique **Gloam Sovereign** boss (1,600 HP, three abilities, enrages).
+- **New quest chain (4, total 16), unlocked by `south_regent`:**
+  `west_briar` (4 thornlings, check in with Rowan) → `west_gloam` (4 gloam moths, 3 briar
+  wolves, report to Maelis) → `west_moonmere` (3 moon wisps, 3 mire treants, 2 moonwell
+  essence consumed) → `west_sovereign` (defeat the Gloam Sovereign; rewards the Crown of the
+  Gloam relic and ends at max level 32).
+- **New creatures (9, total 35):** friendly moonhare; thornling (ambush), gloam moth
+  (ranged), briar wolf (pack), moon wisp (ranged, always drops moonwell essence), mire
+  treant (charge), moonmere serpent (dart), briar knight (charge) and the Gloam Sovereign
+  (boss). All use existing tactics/effect kinds.
+- **New NPCs (9, total 55):** Warden Sylvara, Merchant Aelith, Feywright Nim, Springkeeper
+  Niamh, Wayfinder Rowan, Forager Briony, Grovekeeper Maelis, Lorekeeper Thistle and Herald
+  Lark, with custom looks, dialogue, quests, shops and healing. Town guards/notice board/
+  traveler/clerk/banker and prior quest hints now reflect all four gates being open.
+- **New gear/items/tables:** gloamsteel blade, moonstring bow, starlight staff, briarwarden
+  maul, moonweave mantle, moonglass aegis, gloam amulet, Crown of the Gloam; moonlit
+  health/mana potions (150 HP / 100 MP); moonwell essence, gloam silk, fairy dust, briar
+  heart, moonstone and sovereign star; 12 loot tables and 2 shops (Aelith's Moon Market,
+  Nim's Feywright Forge). Hotkey potion selection now includes the moonlit tier.
+- **Tuning:** level 24–32 XP thresholds are 2,200–4,300 per level; all four vocations finish
+  the complete northern+eastern+southern+western run at **level 32 / max level** with
+  ~1,650–2,600 gold. Boss damage/HP and quest potion rewards were tuned so every vocation
+  can defeat the Gloam Sovereign with sensible gear/supply shopping.
+- **New renderer/audio content:** `fae` and `treant` silhouettes, nine NPC looks, five
+  palettes (`feywood`, `gloam`, `moonmere`, `dream`, `interior_fey`), vignette/lighting,
+  drifting star-mote particles and procedural ambience beds. No new tiles/props were needed;
+  the region reuses the existing tile/prop primitives.
+- **Verification:** `npm run validate` → 0 errors (`tiles=37, appearances=86, effects=62,
+  abilities=62, items=79, vocations=4, lootTables=47, creatures=35, npcs=55, shops=8,
+  dialogues=55, quests=16, areas=30`); `npm test` → **46 passed, 0 failed** (~4 s), including
+  all four vocations completing all four campaigns to level 32; browser smoke, northern
+  journey, eastern, southern and new `tests/browser-western.mjs` pass with no console
+  errors; all western areas visually inspected via canvas screenshots.
+
+### Deployment state
+
+- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
+  `https://lok.lodalite.com/` passed browser smoke.
+- Eastern coast expansion was committed as `527c641` and pushed as `8c8b28c`; GitHub Pages
+  rebuilt and the live site passed smoke, northern journey and eastern browser checks.
+- Southern works were committed locally as `2ec854d` (not yet pushed/deployed). Western works
+  plus minor post-commit south/west tuning are present in the working tree for local
+  playtest at `http://127.0.0.1:8080/` (not yet committed/pushed).
+
 ## Southern machine-workshop campaign (sprint 5)
 
 The South Gate is now open to a full original industrial campaign for levels 17–24, built
@@ -55,15 +119,6 @@ data-first on the existing primitives plus clustered industrial art/audio themes
   all four vocations completing all three regional campaigns to level 24; browser smoke,
   northern journey, eastern check and new `tests/browser-southern.mjs` pass with no console
   errors; new areas visually inspected via canvas screenshots.
-
-### Deployment state
-
-- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
-  `https://lok.lodalite.com/` passed browser smoke.
-- Eastern coast expansion was committed as `527c641` and pushed as `8c8b28c`; GitHub Pages
-  rebuilt and the live site passed smoke, northern journey and eastern browser checks.
-- Southern works are present in the working tree for local playtest at
-  `http://127.0.0.1:8080/` (not yet committed/pushed pending review).
 
 ## Eastern coast campaign (sprint 4)
 
@@ -243,19 +298,20 @@ A focused craft pass addressed the feel first:
 | 5 · Playability | **In progress** | Browser smoke/journey/eastern checks pass with no console/page errors; autosave/reload, dialogue, shop, sign and help modals visually checked. **Human playtest pending** using `docs/playtest-checklist.md`. |
 | 6 · Eastern coast | **Done and deployed** | Full original eastern pack: 6 areas, 4-quest chain, 7 NPCs, 7 creatures, gear, shops, boss, themes/art/audio; all four vocations reach level 16; browser eastern check passes. |
 | 7 · Southern works | **Done (local, pending review)** | Full southern pack: 6 areas, 4-quest chain, 9 NPCs, 8 creatures, gear, shops, Iron Regent boss, 5 themes/tiles/props/art/audio; all four vocations reach level 24; browser southern check passes. |
+| 8 · Western fairy woods | **Done (local, pending review)** | Full western pack: 5 areas, 4-quest chain, 9 NPCs, 9 creatures, gear, shops, Gloam Sovereign boss, 5 themes/2 new shapes/art/audio; all four vocations reach level 32; browser western check passes. |
 
 ## Verification commands
 
-- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (25 areas,
-  12 quests, 46 NPCs, 68 appearances, 37 tiles).
-- `npm test` — 43 headless tests, 0 failures (~2 s): content validation, all four vocations
-  completing the full northern campaign (level 8), eastern campaign (level 16) and southern
-  campaign (level 24), second abilities/AoE/unlock rules, deterministic combat/RNG/loot,
-  ranges/cooldowns/ammo/mana, inventory/equipment/backpack, potion tier selection, shops,
-  quest gating/idempotency/fetch consumption, level-up restore, death/respawn, save
-  round-trip + dead-save + missing-content handling, open East/South gates + sealed west
-  gate, content-only quest flag triggers, friendly/smith flows, unique boss persistence,
-  eastern and southern content flows, full northern route with mid-run save/reload.
+- `npm run validate` — content schema/refs/maps/quests/themes validation, 0 errors (30 areas,
+  16 quests, 55 NPCs, 86 appearances, 79 items, 37 tiles).
+- `npm test` — 46 headless tests, 0 failures (~4 s): content validation, all four vocations
+  completing the full northern campaign (level 8), eastern campaign (level 16), southern
+  campaign (level 24) and western campaign (max level 32), second abilities/AoE/unlock rules,
+  deterministic combat/RNG/loot, ranges/cooldowns/ammo/mana, inventory/equipment/backpack,
+  potion tier selection, shops, quest gating/idempotency/fetch consumption, level-up restore,
+  death/respawn, save round-trip + dead-save + missing-content handling, all four Havenreach
+  gates, content-only quest flag triggers, friendly/smith flows, unique boss persistence,
+  eastern/southern/western content flows, full northern route with mid-run save/reload.
 - `tests/browser-smoke.mjs` — optional Playwright smoke (new game, movement, sign, help,
   title/continue, no browser errors).
 - `tests/browser-journey.mjs` — optional full northern UI journey, finishing at level 8.
@@ -264,16 +320,18 @@ A focused craft pass addressed the feel first:
 - `tests/browser-southern.mjs` — optional southern UI check: South Gate, Hester's quest,
   Della's supplies, Brann's forge, Steamclinic heal, superior potion hotkey, quarry travel
   and a real scrap hound fight.
+- `tests/browser-western.mjs` — optional western UI check: West Gate, Sylvara's quest,
+  Aelith's market, Nim's forge, Moonwell Grove heal, Gloamwood thornling fight, Moonmere and
+  the Dreamspire threshold with Herald Lark.
 
 ## Known gaps / deferred
 
-- Human playtest feedback (combat feel, route clarity, balance, readability, eastern and
-  southern tuning) not yet collected.
+- Human playtest feedback (combat feel, route clarity, balance, readability, all four
+  regional tuning) not yet collected.
 - No touch/mobile controls; broad device/performance sweeps deferred as planned.
-- The Western fairy-woods region remains a blocked gate preview; the northern, eastern and
-  southern regions are playable.
-- Sprint 3 POC, eastern coast and status are deployed live (`2b0024e`, `527c641`, `8c8b28c`);
-  southern works remain uncommitted in the working tree pending review/playtest.
+- All four regions of the four-region POC are playable; no blocked region gates remain.
+- Live site is at `8c8b28c` (northern + eastern). Southern is committed locally at
+  `2ec854d`; western works and follow-up tuning remain in the working tree pending review.
 
 ## Independent audit (verification agent G)
 

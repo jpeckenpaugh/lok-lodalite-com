@@ -147,11 +147,14 @@ export function createHud({ root, registry, onAction }) {
       }
       return `Speak with ${npc?.name || "the quest giver"} in ${areaName} to take on “${quest.name}”.`;
     }
+    if (state.quests?.west_sovereign?.status === "turned_in") {
+      return "All four regions are at peace. Every road out of Havenreach is open.";
+    }
     if (state.quests?.south_regent?.status === "turned_in") {
-      return "The northern, eastern and southern roads are at peace. The western fairy woods remain sealed for now.";
+      return "The northern, eastern and southern roads are at peace. Lanterns glow beyond the West Gate.";
     }
     if (state.quests?.east_hierophant?.status === "turned_in") {
-      return "The eastern coast is at peace. The southern roads are open; the western fairy woods remain sealed.";
+      return "The eastern coast is at peace. The southern and western roads are open.";
     }
     if (state.quests?.q4_moonfang_alpha?.status === "turned_in") {
       return "The northern road is safe. The East Gate is open to Saltwind Shore and the eastern coast.";

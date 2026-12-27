@@ -129,7 +129,7 @@
         "y": 15,
         "lines": [
           "HAVENREACH \u2014 MARKET SQUARE. North gate: Silverbrook Farms and the northern road.",
-          "East gate: Saltwind Shore and Coral Harbor. South gate: Cinderworks and the machine workshops. West gate remains sealed.",
+          "East gate: Saltwind Shore and Coral Harbor. South gate: Cinderworks and the machine workshops. West gate: Silverglen and the fairy woods.",
           "North lane: Temple of the Dawn, Guildhall, Tobin's Trading Post, Bank of Havenreach. South side: The Silver Stag, Hagar's Forge."
         ]
       },
@@ -180,11 +180,12 @@
       {
         "id": "west_gate_sign",
         "type": "sign",
-        "name": "West Gate Notice",
+        "name": "West Gate Lantern",
         "x": 2,
         "y": 17,
         "lines": [
-          "WEST GATE \u2014 Sealed. The enchanted woods belong to the fairies now."
+          "WEST GATE \u2014 Open to Silverglen and the fairy woods.",
+          "Follow the lanterns west. Warden Sylvara keeps the glade, and the road beyond leads to Gloamwood, Moonmere and the Dreamspire."
         ]
       },
       {
@@ -237,13 +238,11 @@
         "id": "west_gate",
         "x": 0,
         "y": 16,
-        "label": "West Gate \u2014 Sealed",
-        "blocked": true,
-        "blockedText": "The West Gate is sealed. The fairy woods beyond are closed to travelers for now.",
+        "label": "West Gate \u2014 Silverglen",
         "target": {
-          "area": "havenreach",
-          "x": 2,
-          "y": 16
+          "area": "silverglen",
+          "x": 36,
+          "y": 14
         }
       },
       {
@@ -6108,6 +6107,1318 @@
           "area": "boiler_deeps",
           "x": 34,
           "y": 13
+        }
+      }
+    ]
+  },
+  {
+    "id": "silverglen",
+    "name": "Silverglen",
+    "region": "west",
+    "safe": true,
+    "theme": "feywood",
+    "levelRange": [
+      25,
+      26
+    ],
+    "dangerLabel": "Safe \u2014 fairy market glade",
+    "ambientText": "Silver lanterns hang from the boughs of an ancient glade. The air smells of rain, night-blooming flowers and warm bread.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "T....................T.....T...........T",
+      "T.TT....T.....................T......T.T",
+      "T............WWWWWWW.x.................T",
+      "T...WWWWWWW.xWWWWWWW....WWWWWW..WWWWWW.T",
+      "T...WWWWWWW..WWWWWWW....WWWWWW..WWWWWW.T",
+      "T...WWWWWWW..WWWWWWW....WWWWWW..WWWWWW.T",
+      "T...WWWWWWW..WWWDWWW....WWWWWW..WWWWWW.T",
+      "T...WWWWWWW.....=..L.L..WWWWWW..WWWWWW.T",
+      "T......=........=.........=.......=....T",
+      "T.T....=........=.........=.......=....T",
+      "T..x...=......LSSSSSSSSSSSSL......=..T.T",
+      "T.x....=......SSSBBSSSSSSBBS......=....T",
+      "T......=....L.SxSSSSSSSSSSSS..L...=....T",
+      "==============SSSSSSSSSSSSSS============",
+      "T......=.....LSxSSSSSOOxSSSS.......L...T",
+      "T......=......SSSSSSSOOSSSxSL..........T",
+      "T...WWWWWWW...SSSSSSSSSSSSSS...........T",
+      "T...WWWWWWWx..SSSSSSSSSSSSSS...........T",
+      "T...WWWWWWW...SSSBBSSSSSSBBS...........T",
+      "T...WWWWWWW...LSSSSSSSSSSSSL.........x.T",
+      "T...WWWWWWW........x...L....x..x.......T",
+      "T..x........x................~~~~~~~...T",
+      "T.x..........................~~~~~~~...T",
+      "T..........x.................~~~~~~~...T",
+      "T.T.............x...........T..........T",
+      "T....................................T.T",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "C": "carpet",
+      "b": "bridge",
+      "~": "water",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 36,
+      "y": 14
+    },
+    "zones": {
+      "hare_glade": {
+        "x": 19,
+        "y": 18,
+        "w": 5,
+        "h": 3
+      }
+    },
+    "spawns": [
+      {
+        "id": "moonhare",
+        "zone": "hare_glade",
+        "creature": "moonhare",
+        "count": 1,
+        "respawnTicks": 900
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "warden_sylvara",
+        "x": 12,
+        "y": 11
+      },
+      {
+        "npcId": "merchant_aelith",
+        "x": 25,
+        "y": 9
+      },
+      {
+        "npcId": "feywright_nim",
+        "x": 33,
+        "y": 13
+      },
+      {
+        "npcId": "lorekeeper_thistle",
+        "x": 22,
+        "y": 13
+      }
+    ],
+    "objects": [
+      {
+        "id": "silverglen_notice",
+        "type": "sign",
+        "name": "Silverglen Lantern Board",
+        "x": 19,
+        "y": 10,
+        "lines": [
+          "SILVERGLEN \u2014 East gate: Havenreach. West gate: Gloamwood and Moonmere. The Dreamspire rises beyond Moonmere.",
+          "Warden Sylvara keeps watch by the plaza. Aelith's Moon Market and Nim's Feywright Forge stock travelers. The Moonwell Grove is open for rest."
+        ]
+      },
+      {
+        "id": "silverglen_chest",
+        "type": "chest",
+        "name": "Traveler's Moonbox",
+        "x": 36,
+        "y": 25,
+        "lootTable": "silverglen_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "silverglen_mushroom_0",
+        "type": "mushroom",
+        "x": 3,
+        "y": 11
+      },
+      {
+        "id": "silverglen_mushroom_1",
+        "type": "mushroom",
+        "x": 2,
+        "y": 12
+      },
+      {
+        "id": "silverglen_log_2",
+        "type": "log",
+        "x": 12,
+        "y": 22
+      },
+      {
+        "id": "silverglen_stump_3",
+        "type": "stump",
+        "x": 11,
+        "y": 24
+      },
+      {
+        "id": "silverglen_bench_4",
+        "type": "bench",
+        "x": 15,
+        "y": 13
+      },
+      {
+        "id": "silverglen_bench_5",
+        "type": "bench",
+        "x": 26,
+        "y": 16
+      },
+      {
+        "id": "silverglen_planter_6",
+        "type": "planter",
+        "x": 15,
+        "y": 15
+      },
+      {
+        "id": "silverglen_planter_7",
+        "type": "planter",
+        "x": 23,
+        "y": 15
+      },
+      {
+        "id": "silverglen_banner_8",
+        "type": "banner",
+        "x": 12,
+        "y": 4
+      },
+      {
+        "id": "silverglen_banner_9",
+        "type": "banner",
+        "x": 21,
+        "y": 3
+      },
+      {
+        "id": "silverglen_well_10",
+        "type": "well",
+        "x": 11,
+        "y": 18
+      },
+      {
+        "id": "silverglen_cart_11",
+        "type": "cart",
+        "x": 28,
+        "y": 21
+      },
+      {
+        "id": "silverglen_statue_12",
+        "type": "statue",
+        "x": 19,
+        "y": 21
+      },
+      {
+        "id": "silverglen_mushroom_13",
+        "type": "mushroom",
+        "x": 31,
+        "y": 21
+      },
+      {
+        "id": "silverglen_stump_14",
+        "type": "stump",
+        "x": 37,
+        "y": 20
+      },
+      {
+        "id": "silverglen_log_15",
+        "type": "log",
+        "x": 2,
+        "y": 23
+      },
+      {
+        "id": "silverglen_mushroom_16",
+        "type": "mushroom",
+        "x": 3,
+        "y": 22
+      },
+      {
+        "id": "silverglen_mushroom_17",
+        "type": "mushroom",
+        "x": 16,
+        "y": 25
+      }
+    ],
+    "buildings": [
+      {
+        "id": "warden_lodge",
+        "name": "Warden Lodge",
+        "style": "guild",
+        "x": 4,
+        "y": 4,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 8
+        },
+        "roof": "#4f7f7a"
+      },
+      {
+        "id": "moonwell_entrance",
+        "name": "Moonwell Grove",
+        "style": "temple",
+        "x": 13,
+        "y": 3,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 16,
+          "y": 7
+        },
+        "roof": "#6a6fa8"
+      },
+      {
+        "id": "fey_market",
+        "name": "Aelith's Moon Market",
+        "style": "trade",
+        "x": 24,
+        "y": 4,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 26,
+          "y": 8
+        },
+        "roof": "#3f8a7a"
+      },
+      {
+        "id": "feywright_forge",
+        "name": "Feywright Forge",
+        "style": "forge",
+        "x": 32,
+        "y": 4,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 34,
+          "y": 8
+        },
+        "roof": "#5a4f7a"
+      },
+      {
+        "id": "mossy_lantern",
+        "name": "The Mossy Lantern",
+        "style": "inn",
+        "x": 4,
+        "y": 17,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 17
+        },
+        "roof": "#7a4a68"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_town",
+        "x": 39,
+        "y": 14,
+        "label": "East \u2014 Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 2,
+          "y": 16
+        }
+      },
+      {
+        "id": "to_gloamwood",
+        "x": 0,
+        "y": 14,
+        "label": "West \u2014 Gloamwood",
+        "target": {
+          "area": "gloamwood",
+          "x": 36,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_moonwell",
+        "x": 16,
+        "y": 7,
+        "label": "Enter the Moonwell Grove",
+        "target": {
+          "area": "moonwell_grove",
+          "x": 15,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "moonwell_grove",
+    "name": "Moonwell Grove",
+    "region": "west",
+    "safe": true,
+    "theme": "interior_fey",
+    "levelRange": [
+      25,
+      26
+    ],
+    "dangerLabel": "Safe \u2014 moonwell sanctuary",
+    "ambientText": "Silver water breathes in a stone basin under hanging lanterns. Glowcaps bloom along the walls, and every sound seems softened by the light.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSSxSSSSSSSSSxSSSSSSSS#",
+      "#SSSSSSSSSSSxSSxSSxSSSSSSSSSS#",
+      "#SSSSSSSSxSSSxSSSxSSSxSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSxSSSSSSSSSSSSSxSSSSSS#",
+      "#SSSSSSSSSSYS~~~~~SYSSSSSSSSS#",
+      "#SSSSSSSSSSSS~~~~~SSSSSSSSSSS#",
+      "#SSSSSSSSSSSS~~~~~SSSSSSSSSSS#",
+      "#SSSSSSSSSSYS~~~~~SYSSSSSSSSS#",
+      "#SSSSSSSxSSSSSSCSSSSSSxSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSxSSSSCSSSSxSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSxSSSSSCSSSSSxSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      "S": "stone_floor",
+      "C": "carpet",
+      "~": "water",
+      "x": "prop_slot",
+      "D": "doorway",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "springkeeper_niamh",
+        "x": 15,
+        "y": 5
+      }
+    ],
+    "objects": [
+      {
+        "id": "moonwell_sign",
+        "type": "sign",
+        "name": "Moonwell Inscription",
+        "x": 17,
+        "y": 14,
+        "lines": [
+          "MOONWELL GROVE \u2014 Drink of the silver water and rest. The spring asks no coin.",
+          "Springkeeper Niamh tends the well. The pool reflects starlight even at noon."
+        ]
+      }
+    ],
+    "props": [
+      {
+        "id": "moonwell_altar_0",
+        "type": "altar",
+        "x": 15,
+        "y": 3
+      },
+      {
+        "id": "moonwell_candle_stand_1",
+        "type": "candle_stand",
+        "x": 13,
+        "y": 4
+      },
+      {
+        "id": "moonwell_candle_stand_2",
+        "type": "candle_stand",
+        "x": 17,
+        "y": 4
+      },
+      {
+        "id": "moonwell_statue_3",
+        "type": "statue",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "moonwell_statue_4",
+        "type": "statue",
+        "x": 21,
+        "y": 4
+      },
+      {
+        "id": "moonwell_banner_5",
+        "type": "banner",
+        "x": 10,
+        "y": 2
+      },
+      {
+        "id": "moonwell_banner_6",
+        "type": "banner",
+        "x": 20,
+        "y": 2
+      },
+      {
+        "id": "moonwell_bench_7",
+        "type": "bench",
+        "x": 10,
+        "y": 13
+      },
+      {
+        "id": "moonwell_bench_8",
+        "type": "bench",
+        "x": 20,
+        "y": 13
+      },
+      {
+        "id": "moonwell_mushroom_9",
+        "type": "mushroom",
+        "x": 8,
+        "y": 6
+      },
+      {
+        "id": "moonwell_mushroom_10",
+        "type": "mushroom",
+        "x": 22,
+        "y": 6
+      },
+      {
+        "id": "moonwell_mushroom_11",
+        "type": "mushroom",
+        "x": 8,
+        "y": 11
+      },
+      {
+        "id": "moonwell_mushroom_12",
+        "type": "mushroom",
+        "x": 22,
+        "y": 11
+      },
+      {
+        "id": "moonwell_planter_13",
+        "type": "planter",
+        "x": 9,
+        "y": 15
+      },
+      {
+        "id": "moonwell_planter_14",
+        "type": "planter",
+        "x": 21,
+        "y": 15
+      },
+      {
+        "id": "moonwell_mushroom_15",
+        "type": "mushroom",
+        "x": 12,
+        "y": 3
+      },
+      {
+        "id": "moonwell_mushroom_16",
+        "type": "mushroom",
+        "x": 18,
+        "y": 3
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_moonwell",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Silverglen",
+        "target": {
+          "area": "silverglen",
+          "x": 16,
+          "y": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "gloamwood",
+    "name": "Gloamwood",
+    "region": "west",
+    "safe": false,
+    "theme": "gloam",
+    "levelRange": [
+      25,
+      27
+    ],
+    "dangerLabel": "High \u2014 thornlings, gloam moths and briar wolves",
+    "ambientText": "Lantern moss glimmers on black bark. A narrow stream chatters under a wooden bridge, and pale wings flicker between the boughs.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "T...............~~...................T",
+      "T.TT.........TT.~~..TT.............TRT",
+      "TT..............~~..................TT",
+      "T...............~~...................T",
+      "T...............~~...................T",
+      "T...............~~..T................T",
+      "T.............T.~~..x................T",
+      "T.............x.~~...................T",
+      "T...............~~...................T",
+      "T...............~~...................T",
+      "T...............~~...................T",
+      "T.........x....x~~...................T",
+      "TTRx.xR......L..~~.xL.........T..L.x.T",
+      "================bb====================",
+      "T..L............~~..x..=..L..........T",
+      "T...............~~.....=L............T",
+      "T...............~~.....=.............T",
+      "T...............~~...xSSxS...........T",
+      "T...............~~...SSxSS...........T",
+      "T...............~~...SSSSx...........T",
+      "T...............~~...SSSSS...........T",
+      "T.............x.~~.x.xSxSx...........T",
+      "TT..............~~.T................RT",
+      "T.T.x.....R..T..~~....R............T.T",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "C": "carpet",
+      "b": "bridge",
+      "~": "water",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 36,
+      "y": 14
+    },
+    "zones": {
+      "thornling_east": {
+        "x": 24,
+        "y": 3,
+        "w": 12,
+        "h": 9
+      },
+      "thornling_west": {
+        "x": 2,
+        "y": 16,
+        "w": 11,
+        "h": 8
+      },
+      "moth_canopy": {
+        "x": 2,
+        "y": 3,
+        "w": 11,
+        "h": 9
+      },
+      "wolf_glade": {
+        "x": 29,
+        "y": 16,
+        "w": 8,
+        "h": 8
+      }
+    },
+    "spawns": [
+      {
+        "id": "gloam_thornlings_east",
+        "zone": "thornling_east",
+        "creature": "thornling",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "gloam_thornlings_west",
+        "zone": "thornling_west",
+        "creature": "thornling",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "gloam_moths",
+        "zone": "moth_canopy",
+        "creature": "gloam_moth",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "gloam_wolves",
+        "zone": "wolf_glade",
+        "creature": "briar_wolf",
+        "count": 4,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "wayfinder_rowan",
+        "x": 22,
+        "y": 20
+      },
+      {
+        "npcId": "forager_briony",
+        "x": 24,
+        "y": 21
+      }
+    ],
+    "objects": [
+      {
+        "id": "gloamwood_sign",
+        "type": "sign",
+        "name": "Gloamwood Trail Marker",
+        "x": 36,
+        "y": 13,
+        "lines": [
+          "GLOAMWOOD \u2014 East: Silverglen. West: Moonmere. Wayfinder Rowan's camp lies south of the trail.",
+          "Thornlings nest in the thickets. Gloam moths drift near the stream and briar wolves hunt the far glade."
+        ]
+      },
+      {
+        "id": "gloamwood_chest",
+        "type": "chest",
+        "name": "Forager's Cache",
+        "x": 34,
+        "y": 24,
+        "lootTable": "gloamwood_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "gloam_tent_0",
+        "type": "tent",
+        "x": 21,
+        "y": 18
+      },
+      {
+        "id": "gloam_campfire_1",
+        "type": "campfire",
+        "x": 23,
+        "y": 19
+      },
+      {
+        "id": "gloam_table_2",
+        "type": "table",
+        "x": 24,
+        "y": 18
+      },
+      {
+        "id": "gloam_crate_3",
+        "type": "crate",
+        "x": 25,
+        "y": 20
+      },
+      {
+        "id": "gloam_barrel_4",
+        "type": "barrel",
+        "x": 25,
+        "y": 22
+      },
+      {
+        "id": "gloam_bench_5",
+        "type": "bench",
+        "x": 21,
+        "y": 22
+      },
+      {
+        "id": "gloam_log_6",
+        "type": "log",
+        "x": 23,
+        "y": 22
+      },
+      {
+        "id": "gloam_mushroom_7",
+        "type": "mushroom",
+        "x": 3,
+        "y": 13
+      },
+      {
+        "id": "gloam_mushroom_8",
+        "type": "mushroom",
+        "x": 5,
+        "y": 13
+      },
+      {
+        "id": "gloam_log_9",
+        "type": "log",
+        "x": 10,
+        "y": 12
+      },
+      {
+        "id": "gloam_stump_10",
+        "type": "stump",
+        "x": 20,
+        "y": 15
+      },
+      {
+        "id": "gloam_bench_11",
+        "type": "bench",
+        "x": 15,
+        "y": 12
+      },
+      {
+        "id": "gloam_banner_12",
+        "type": "banner",
+        "x": 19,
+        "y": 13
+      },
+      {
+        "id": "gloam_mushroom_13",
+        "type": "mushroom",
+        "x": 14,
+        "y": 22
+      },
+      {
+        "id": "gloam_mushroom_14",
+        "type": "mushroom",
+        "x": 19,
+        "y": 22
+      },
+      {
+        "id": "gloam_log_15",
+        "type": "log",
+        "x": 4,
+        "y": 24
+      },
+      {
+        "id": "gloam_stump_16",
+        "type": "stump",
+        "x": 35,
+        "y": 13
+      },
+      {
+        "id": "gloam_mushroom_17",
+        "type": "mushroom",
+        "x": 20,
+        "y": 7
+      },
+      {
+        "id": "gloam_mushroom_18",
+        "type": "mushroom",
+        "x": 14,
+        "y": 8
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_silverglen",
+        "x": 37,
+        "y": 14,
+        "label": "East \u2014 Silverglen",
+        "target": {
+          "area": "silverglen",
+          "x": 1,
+          "y": 14
+        }
+      },
+      {
+        "id": "to_moonmere",
+        "x": 0,
+        "y": 14,
+        "label": "West \u2014 Moonmere",
+        "target": {
+          "area": "moonmere",
+          "x": 36,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "moonmere",
+    "name": "Moonmere",
+    "region": "west",
+    "safe": false,
+    "theme": "moonmere",
+    "levelRange": [
+      28,
+      30
+    ],
+    "dangerLabel": "High \u2014 moon wisps, mire treants and moonmere serpents",
+    "ambientText": "Moonlight pools on a still lake like spilled silver. Glowcaps fringe the shore, and distant chimes drift across the water.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTTT",
+      "T..................=.................T",
+      "T.TT............TT.=........T.......TT",
+      "T..................=................RT",
+      "T..................=.................T",
+      "T..................=.................T",
+      "T..................=.................T",
+      "TT.x.x.............=.................T",
+      "T.==================.................T",
+      "T.~~~~~~~~~~~~~~...=.................T",
+      "T.~~~~~~~~~~~~~~...=.................T",
+      "T.~~~~~~~~~~~~~~...SxSSSxS........T..T",
+      "T.~~~~~~~~~~~~~~.x.SSSSSSx....L....R.T",
+      "T.~~~~~~~~~~Y~~~...SSSSSSSL.....L....T",
+      "T.~~~Y~~~~~~~~~~.xxSSSSSSS============",
+      "T.~~~~~~~~~~~~~~..LSSxSSSS........L..T",
+      "T.~~~~~~~Y~~~~~~x..SxSSxSx...........T",
+      "T.~~~~~~~~~~~~~~x..=.................T",
+      "T.~~~~~~~~~~~~~~..L=.................T",
+      "T.~~~~~~~~~~~~~~..x=.................T",
+      "T.~~~~~~~~~~~~~~...=.................T",
+      "T.==================.................T",
+      "TT.................=..............T..T",
+      "T...............x..=................TT",
+      "T.R................=.................T",
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "C": "carpet",
+      "b": "bridge",
+      "~": "water",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 36,
+      "y": 14
+    },
+    "zones": {
+      "wisp_glade": {
+        "x": 2,
+        "y": 2,
+        "w": 13,
+        "h": 5
+      },
+      "treant_grove": {
+        "x": 25,
+        "y": 3,
+        "w": 11,
+        "h": 8
+      },
+      "serpent_shallows": {
+        "x": 2,
+        "y": 22,
+        "w": 13,
+        "h": 3
+      }
+    },
+    "spawns": [
+      {
+        "id": "mere_wisps",
+        "zone": "wisp_glade",
+        "creature": "moon_wisp",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "mere_treants",
+        "zone": "treant_grove",
+        "creature": "mire_treant",
+        "count": 3,
+        "respawnTicks": 420
+      },
+      {
+        "id": "mere_serpents",
+        "zone": "serpent_shallows",
+        "creature": "moonmere_serpent",
+        "count": 3,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "grovekeeper_maelis",
+        "x": 22,
+        "y": 13
+      }
+    ],
+    "objects": [
+      {
+        "id": "moonmere_sign",
+        "type": "sign",
+        "name": "Moonmere Shore Marker",
+        "x": 36,
+        "y": 13,
+        "lines": [
+          "MOONMERE \u2014 East: Gloamwood. North path: the Dreamspire. A camp lies on the east shore.",
+          "Moon wisps drift over the north glade, mire treants stand in the north-east grove, and moonmere serpents coil in the southern shallows."
+        ]
+      },
+      {
+        "id": "moonmere_chest",
+        "type": "chest",
+        "name": "Moonlit Offering",
+        "x": 35,
+        "y": 24,
+        "lootTable": "moonmere_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "moonmere_tent_0",
+        "type": "tent",
+        "x": 20,
+        "y": 11
+      },
+      {
+        "id": "moonmere_campfire_1",
+        "type": "campfire",
+        "x": 21,
+        "y": 15
+      },
+      {
+        "id": "moonmere_table_2",
+        "type": "table",
+        "x": 24,
+        "y": 11
+      },
+      {
+        "id": "moonmere_bench_3",
+        "type": "bench",
+        "x": 20,
+        "y": 16
+      },
+      {
+        "id": "moonmere_crate_4",
+        "type": "crate",
+        "x": 25,
+        "y": 12
+      },
+      {
+        "id": "moonmere_barrel_5",
+        "type": "barrel",
+        "x": 25,
+        "y": 16
+      },
+      {
+        "id": "moonmere_mushroom_6",
+        "type": "mushroom",
+        "x": 18,
+        "y": 14
+      },
+      {
+        "id": "moonmere_banner_7",
+        "type": "banner",
+        "x": 23,
+        "y": 16
+      },
+      {
+        "id": "moonmere_mushroom_8",
+        "type": "mushroom",
+        "x": 3,
+        "y": 7
+      },
+      {
+        "id": "moonmere_mushroom_9",
+        "type": "mushroom",
+        "x": 5,
+        "y": 7
+      },
+      {
+        "id": "moonmere_log_10",
+        "type": "log",
+        "x": 16,
+        "y": 17
+      },
+      {
+        "id": "moonmere_stump_11",
+        "type": "stump",
+        "x": 17,
+        "y": 12
+      },
+      {
+        "id": "moonmere_banner_12",
+        "type": "banner",
+        "x": 17,
+        "y": 14
+      },
+      {
+        "id": "moonmere_mushroom_13",
+        "type": "mushroom",
+        "x": 16,
+        "y": 23
+      },
+      {
+        "id": "moonmere_planter_14",
+        "type": "planter",
+        "x": 16,
+        "y": 16
+      },
+      {
+        "id": "moonmere_mushroom_15",
+        "type": "mushroom",
+        "x": 18,
+        "y": 19
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_gloamwood",
+        "x": 37,
+        "y": 14,
+        "label": "East \u2014 Gloamwood",
+        "target": {
+          "area": "gloamwood",
+          "x": 1,
+          "y": 14
+        }
+      },
+      {
+        "id": "to_dreamspire",
+        "x": 19,
+        "y": 0,
+        "label": "North \u2014 Dreamspire",
+        "target": {
+          "area": "dreamspire",
+          "x": 18,
+          "y": 23
+        }
+      }
+    ]
+  },
+  {
+    "id": "dreamspire",
+    "name": "The Dreamspire",
+    "region": "west",
+    "safe": false,
+    "theme": "dream",
+    "levelRange": [
+      31,
+      32
+    ],
+    "dangerLabel": "Extreme \u2014 the Gloam Sovereign",
+    "ambientText": "A star-drowned court floats above still water. Silver pathways lead to a central dais where dark starlight gathers like a crown.",
+    "map": [
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~SSSSSSSSSSSSSSSSSS~~~~~~~~R",
+      "R~~~~~~~~SYSxSSSSSSSSSSxSYS~~~~~~~~R",
+      "R~~~~~~~~SSSSSHSSCCSSHSSSSS~~~~~~~~R",
+      "R~~~~~~~~SSSSSSSSCCSSSSSSSS~~~~~~~~R",
+      "R~~~~~~~~SSSSSSSSCCSSSSSSSS~~~~~~~~R",
+      "R~xSSSSS~SLSSSSSSCCSSSSSSLS~SSSSSx~R",
+      "R~SSSSSS~SSSSSSSSCCSSSSSSSS~SSSSSS~R",
+      "R~SSSSSSSSSCCCCCCCCCCCCCCCCSSSSSSS~R",
+      "R~SSSSSSSSSCCCCCCCCCCCCCCCCSSSSSSS~R",
+      "R~SSSSSSSSSSSSSSSCCSSSSSSSSSSSSSSS~R",
+      "R~SSSSSS~SLSSSSSSCCSSSSSSLS~SSSSSS~R",
+      "R~xSSSSx~SSSSSHSSCCSSHSSSSS~xSSSSx~R",
+      "R~~~~~~~~SYSxSSSSCCSSSSxSYS~~~~~~~~R",
+      "R~~~~~~~~SSSSSSSSSSSSSSSSSS~~~~~~~~R",
+      "R~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~xSSSSSSSx~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~SLSSSSSLS~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~SSSSSSSSS~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~SSSSSSSSS~~~~~~~~~~~~R",
+      "R~~~~~~~~~~~~~xSSSSSSSx~~~~~~~~~~~~R",
+      "RRRRRRRRRRRRRRRRRR=RRRRRRRRRRRRRRRRR"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "C": "carpet",
+      "b": "bridge",
+      "~": "water",
+      "T": "tree",
+      "R": "rock",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 18,
+      "y": 23
+    },
+    "zones": {
+      "sovereign_court": {
+        "x": 10,
+        "y": 6,
+        "w": 16,
+        "h": 12
+      },
+      "briar_left": {
+        "x": 2,
+        "y": 10,
+        "w": 6,
+        "h": 7
+      },
+      "briar_right": {
+        "x": 28,
+        "y": 10,
+        "w": 6,
+        "h": 7
+      }
+    },
+    "spawns": [
+      {
+        "id": "gloam_sovereign",
+        "zone": "sovereign_court",
+        "creature": "gloam_sovereign",
+        "count": 1,
+        "unique": true
+      },
+      {
+        "id": "briar_knight_left",
+        "zone": "briar_left",
+        "creature": "briar_knight",
+        "count": 1,
+        "respawnTicks": 420
+      },
+      {
+        "id": "briar_knight_right",
+        "zone": "briar_right",
+        "creature": "briar_knight",
+        "count": 1,
+        "respawnTicks": 420
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "herald_lark",
+        "x": 20,
+        "y": 22
+      }
+    ],
+    "objects": [
+      {
+        "id": "dreamspire_sign",
+        "type": "sign",
+        "name": "Dreamspire Threshold",
+        "x": 16,
+        "y": 22,
+        "lines": [
+          "THE DREAMSPIRE \u2014 The Gloam Sovereign holds the central court.",
+          "When she gathers starlight in a ring, move clear. Side terraces hold old offerings, but her briar knights keep watch there."
+        ]
+      },
+      {
+        "id": "dreamspire_chest",
+        "type": "chest",
+        "name": "Moonlit Offering",
+        "x": 3,
+        "y": 15,
+        "lootTable": "dreamspire_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "dreamspire_banner_0",
+        "type": "banner",
+        "x": 14,
+        "y": 20
+      },
+      {
+        "id": "dreamspire_banner_1",
+        "type": "banner",
+        "x": 22,
+        "y": 20
+      },
+      {
+        "id": "dreamspire_planter_2",
+        "type": "planter",
+        "x": 14,
+        "y": 24
+      },
+      {
+        "id": "dreamspire_planter_3",
+        "type": "planter",
+        "x": 22,
+        "y": 24
+      },
+      {
+        "id": "dreamspire_statue_4",
+        "type": "statue",
+        "x": 12,
+        "y": 6
+      },
+      {
+        "id": "dreamspire_statue_5",
+        "type": "statue",
+        "x": 23,
+        "y": 6
+      },
+      {
+        "id": "dreamspire_banner_6",
+        "type": "banner",
+        "x": 12,
+        "y": 17
+      },
+      {
+        "id": "dreamspire_banner_7",
+        "type": "banner",
+        "x": 23,
+        "y": 17
+      },
+      {
+        "id": "dreamspire_mushroom_8",
+        "type": "mushroom",
+        "x": 2,
+        "y": 10
+      },
+      {
+        "id": "dreamspire_mushroom_9",
+        "type": "mushroom",
+        "x": 7,
+        "y": 16
+      },
+      {
+        "id": "dreamspire_planter_10",
+        "type": "planter",
+        "x": 2,
+        "y": 16
+      },
+      {
+        "id": "dreamspire_mushroom_11",
+        "type": "mushroom",
+        "x": 33,
+        "y": 10
+      },
+      {
+        "id": "dreamspire_mushroom_12",
+        "type": "mushroom",
+        "x": 28,
+        "y": 16
+      },
+      {
+        "id": "dreamspire_planter_13",
+        "type": "planter",
+        "x": 33,
+        "y": 16
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_moonmere",
+        "x": 18,
+        "y": 25,
+        "label": "South \u2014 Moonmere",
+        "target": {
+          "area": "moonmere",
+          "x": 19,
+          "y": 1
         }
       }
     ]

@@ -51,8 +51,8 @@
   {
     "id": "dialogue_guard_pell",
     "lines": [
-      "West gate's closed. The enchanted woods past it belong to the fairies now.",
-      "Even the road signs have started answering back."
+      "West gate's open now. The lantern road leads to Silverglen, and the fairy woods beyond.",
+      "Even the road signs have started answering back. Mind the briars \u2014 and the briar wolves."
     ]
   },
   {
@@ -132,7 +132,7 @@
     "id": "dialogue_clerk_sylvie",
     "lines": [
       "Tobin keeps us busy sorting potions, arrows and traveler's odds and ends. He buys pelts, tusks and tails too \u2014 fair rates, no haggling.",
-      "The eastern coast and southern works are both open now. Tobin says trade from Coral Harbor and Cinderworks will double Havenreach's market in a season."
+      "With every gate open, trade from Coral Harbor, Cinderworks and Silverglen will double Havenreach's market in a season."
     ]
   },
   {
@@ -153,7 +153,7 @@
     "id": "dialogue_traveler_garrick",
     "lines": [
       "I carried letters up from Saltwind Shore before the East Gate opened. You can smell salt on the east wind some mornings.",
-      "Now the East Gate and South Gate both stand open. Only the West Gate stays sealed \u2014 no telling when the fairy woods will clear."
+      "Now all four gates stand open. The lanterns of Silverglen glow past the West Gate \u2014 I'd wager that road is paved in old songs."
     ]
   },
   {
@@ -174,7 +174,7 @@
     "id": "dialogue_banker_quill",
     "lines": [
       "Coin is safest where the ledgers are kept. We hold merchant accounts here, though a traveling adventurer need only keep their purse close.",
-      "With the East Gate and South Gate open, this bank will need a second vault. Sea-trade and foundry caravans are already asking about the north road's safety."
+      "With all four gates open, this bank will need a second vault. Sea-trade, foundry caravans and even the fey are asking about the north road's safety."
     ]
   },
   {
@@ -329,6 +329,69 @@
     "lines": [
       "Pressure's holding for now. The needle only dances when the deep boilers start up by themselves.",
       "Ticker's been restless too. Machines know when something's wrong before we do."
+    ]
+  },
+  {
+    "id": "dialogue_warden_sylvara",
+    "lines": [
+      "Welcome to Silverglen. The lanterns are bright, but the wood beyond them has been uneasy since the Gloam Sovereign woke.",
+      "If the southern works sent you, you've the steel for the boughs. Speak to me when you're ready to help."
+    ]
+  },
+  {
+    "id": "dialogue_merchant_aelith",
+    "lines": [
+      "Moonlit tonics, silver arrows, and a fair price for anything the wood lets you carry home.",
+      "Aelith's Moon Market never closes. The lanterns are always lit for travelers."
+    ]
+  },
+  {
+    "id": "dialogue_feywright_nim",
+    "lines": [
+      "Gloamsteel is quenched in moonwell water. It holds an edge against shadow and thorn alike.",
+      "If you're heading for the Dreamspire, take the moonglass aegis if you favor a shield. It remembers starlight."
+    ]
+  },
+  {
+    "id": "dialogue_springkeeper_niamh",
+    "lines": [
+      "The Moonwell Grove is open to every traveler. Sit by the water and let the silver light mend what ails you.",
+      "No coin is asked here. Carry the quiet with you when you leave."
+    ]
+  },
+  {
+    "id": "dialogue_wayfinder_rowan",
+    "lines": [
+      "Briars have been moving on their own out here. The thornlings nest in the thickets, and the briar wolves have grown bold.",
+      "Follow the old road west to Moonmere. Grovekeeper Maelis keeps watch over the water."
+    ]
+  },
+  {
+    "id": "dialogue_forager_briony",
+    "lines": [
+      "I gather moon-cap mushrooms and fairy moss along the stream. The glow is prettier when it isn't attached to something with teeth.",
+      "If you pass the bridge, mind the gloam moths. Their dust stings worse than nettles."
+    ]
+  },
+  {
+    "id": "dialogue_grovekeeper_maelis",
+    "lines": [
+      "Moonmere remembers every star that ever fell into it. Lately the water has been restless, and things are waking in the reeds.",
+      "The Gloam Sovereign sings from the Dreamspire north of here. As long as she sings, the briars will not sleep."
+    ]
+  },
+  {
+    "id": "dialogue_lorekeeper_thistle",
+    "lines": [
+      "The old songs say Silverglen was built where the first moonbeam touched the forest floor. The lanterns are lit from that same light.",
+      "Four roads leave Havenreach now. North, east, south and west \u2014 and every one of them ends in a story worth telling."
+    ]
+  },
+  {
+    "id": "dialogue_herald_lark",
+    "lines": [
+      "The Dreamspire rises beyond this threshold. The Gloam Sovereign holds her court at its heart.",
+      "When she sings and the stars gather in a ring, move \u2014 do not stand beneath her nova."
     ]
   }
 ]

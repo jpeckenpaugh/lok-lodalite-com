@@ -401,12 +401,15 @@ test("potion hotkey selection uses basic doses first, then advanced tiers", () =
   addItem(registry, c, "superior_health_potion", 1);
   addItem(registry, c, "greater_health_potion", 1);
   addItem(registry, c, "superior_mana_potion", 1);
+  addItem(registry, c, "moonlit_health_potion", 1);
   assert.equal(selectPotionItem(c, "health"), "health_potion");
-  assert.equal(countPotions(c, "health"), 4);
+  assert.equal(countPotions(c, "health"), 5);
   removeItem(c, "health_potion", countItem(c, "health_potion"));
   assert.equal(selectPotionItem(c, "health"), "greater_health_potion");
   removeItem(c, "greater_health_potion", countItem(c, "greater_health_potion"));
   assert.equal(selectPotionItem(c, "health"), "superior_health_potion");
+  removeItem(c, "superior_health_potion", countItem(c, "superior_health_potion"));
+  assert.equal(selectPotionItem(c, "health"), "moonlit_health_potion");
   assert.equal(selectPotionItem(c, "mana"), "superior_mana_potion");
   assert.equal(countPotions(c, "mana"), 1);
 });
@@ -540,29 +543,22 @@ test("restoring a dead save wakes at the temple; missing content is reported", (
   assert.equal(corrupt.ok, false);
 });
 
-test("east and south gates open to their regions while the west gate stays blocked", () => {
+test("all four Havenreach gates open to their regions", () => {
   const state = createGame(registry, { seed: 14, vocation: "fighter" });
   const d = createDriver(registry, state);
-  const east = d.goThroughTransition("east_gate");
-  assert.equal(east.ok, true);
-  assert.equal(state.areaId, "saltwind_shore");
-  const backEast = d.goThroughTransition("to_town");
-  assert.equal(backEast.ok, true);
-  assert.equal(state.areaId, "havenreach");
-
-  const south = d.goThroughTransition("south_gate");
-  assert.equal(south.ok, true);
-  assert.equal(state.areaId, "cinderworks");
-  const backSouth = d.goThroughTransition("to_town");
-  assert.equal(backSouth.ok, true);
-  assert.equal(state.areaId, "havenreach");
-
-  // West remains a sealed preview.
-  d.goThroughTransition("west_gate");
-  assert.equal(state.areaId, "havenreach");
-  const blocked = d.events.filter((e) => e.type === "transition_blocked");
-  assert.ok(blocked.length >= 1);
-  assert.ok(blocked.every((e) => /West Gate/.test(e.text)));
+  for (const [gate, region, back] of [
+    ["east_gate", "saltwind_shore", "to_town"],
+    ["south_gate", "cinderworks", "to_town"],
+    ["west_gate", "silverglen", "to_town"],
+  ]) {
+    const out = d.goThroughTransition(gate);
+    assert.equal(out.ok, true, `${gate} should open`);
+    assert.equal(state.areaId, region);
+    const home = d.goThroughTransition(back);
+    assert.equal(home.ok, true, `${region} should return to Havenreach`);
+    assert.equal(state.areaId, "havenreach");
+  }
+  assert.equal(d.events.some((e) => e.type === "transition_blocked"), false);
 });
 test("quest completionEffects can set a flag that opens a flagged transition", () => {
   const sections = JSON.parse(JSON.stringify(registry.sections));

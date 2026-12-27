@@ -553,5 +553,203 @@
     "size": "large",
     "tactic": "boss",
     "lootTable": "iron_regent_loot"
+  },
+  {
+    "id": "moonhare",
+    "name": "Moonhare",
+    "appearance": "moonhare",
+    "family": "animal",
+    "disposition": "friendly",
+    "behavior": "wanderer",
+    "level": 2,
+    "maxHp": 24,
+    "defense": 0,
+    "xp": 0,
+    "abilities": [],
+    "aggroRadius": 0,
+    "leashRadius": 6,
+    "moveCooldownTicks": 3,
+    "size": "small",
+    "talkLines": [
+      "The moonhare's ears twitch silver in the lantern light, and it nibbles a glowing clover.",
+      "\"The lanterns of Silverglen keep the gloom at bay,\" a passing forager says. \"Beyond the boughs, keep your wits about you.\""
+    ]
+  },
+  {
+    "id": "thornling",
+    "name": "Thornling",
+    "appearance": "thornling",
+    "family": "plant",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 25,
+    "maxHp": 260,
+    "defense": 5,
+    "xp": 420,
+    "abilities": [
+      "thornling_bite",
+      "thornling_lash"
+    ],
+    "aggroRadius": 2,
+    "leashRadius": 7,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "ambush",
+    "lootTable": "thornling_loot"
+  },
+  {
+    "id": "gloam_moth",
+    "name": "Gloam Moth",
+    "appearance": "gloam_moth",
+    "family": "fey",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 26,
+    "maxHp": 250,
+    "defense": 4,
+    "xp": 440,
+    "abilities": [
+      "gloam_moth_dust",
+      "gloam_moth_gust"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "small",
+    "tactic": "ranged",
+    "lootTable": "gloam_moth_loot"
+  },
+  {
+    "id": "briar_wolf",
+    "name": "Briar Wolf",
+    "appearance": "briar_wolf",
+    "family": "beast",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 27,
+    "maxHp": 330,
+    "defense": 6,
+    "xp": 500,
+    "abilities": [
+      "briar_wolf_bite",
+      "briar_wolf_pounce"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "pack",
+    "lootTable": "briar_wolf_loot"
+  },
+  {
+    "id": "moon_wisp",
+    "name": "Moon Wisp",
+    "appearance": "moon_wisp",
+    "family": "spirit",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 28,
+    "maxHp": 290,
+    "defense": 4,
+    "xp": 540,
+    "abilities": [
+      "moon_wisp_bolt",
+      "moon_wisp_burst"
+    ],
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "ranged",
+    "lootTable": "moon_wisp_loot"
+  },
+  {
+    "id": "mire_treant",
+    "name": "Mire Treant",
+    "appearance": "mire_treant",
+    "family": "plant",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 29,
+    "maxHp": 500,
+    "defense": 9,
+    "xp": 720,
+    "abilities": [
+      "mire_treant_slam",
+      "mire_treant_sweep"
+    ],
+    "aggroRadius": 3,
+    "leashRadius": 7,
+    "moveCooldownTicks": 3,
+    "size": "large",
+    "tactic": "charge",
+    "lootTable": "mire_treant_loot"
+  },
+  {
+    "id": "moonmere_serpent",
+    "name": "Moonmere Serpent",
+    "appearance": "moonmere_serpent",
+    "family": "beast",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 30,
+    "maxHp": 420,
+    "defense": 7,
+    "xp": 760,
+    "abilities": [
+      "moonmere_serpent_bite",
+      "moonmere_serpent_breath"
+    ],
+    "aggroRadius": 3,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal",
+    "tactic": "dart",
+    "lootTable": "moonmere_serpent_loot"
+  },
+  {
+    "id": "briar_knight",
+    "name": "Briar Knight",
+    "appearance": "briar_knight",
+    "family": "fey",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 31,
+    "maxHp": 480,
+    "defense": 8,
+    "xp": 860,
+    "abilities": [
+      "briar_knight_blade",
+      "briar_knight_volley"
+    ],
+    "aggroRadius": 3,
+    "leashRadius": 8,
+    "moveCooldownTicks": 3,
+    "size": "normal",
+    "tactic": "charge",
+    "lootTable": "briar_knight_loot"
+  },
+  {
+    "id": "gloam_sovereign",
+    "name": "The Gloam Sovereign",
+    "appearance": "gloam_sovereign",
+    "family": "fey",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "level": 32,
+    "maxHp": 1600,
+    "defense": 9,
+    "xp": 5200,
+    "abilities": [
+      "gloam_sovereign_crush",
+      "gloam_sovereign_bolt",
+      "gloam_sovereign_nova"
+    ],
+    "aggroRadius": 5,
+    "leashRadius": 16,
+    "moveCooldownTicks": 2,
+    "size": "large",
+    "tactic": "boss",
+    "lootTable": "gloam_sovereign_loot"
   }
 ]

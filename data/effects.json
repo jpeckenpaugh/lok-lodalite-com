@@ -249,14 +249,14 @@
   {
     "id": "gear_sentinel_cleave_damage",
     "kind": "damage",
-    "min": 20,
-    "max": 27
+    "min": 16,
+    "max": 22
   },
   {
     "id": "gear_sentinel_volley_damage",
     "kind": "damage",
-    "min": 16,
-    "max": 23
+    "min": 13,
+    "max": 19
   },
   {
     "id": "iron_regent_hammer_damage",
@@ -275,5 +275,107 @@
     "kind": "damage",
     "min": 24,
     "max": 35
+  },
+  {
+    "id": "thornling_bite_damage",
+    "kind": "damage",
+    "min": 16,
+    "max": 22
+  },
+  {
+    "id": "thornling_lash_damage",
+    "kind": "damage",
+    "min": 19,
+    "max": 26
+  },
+  {
+    "id": "gloam_moth_dust_damage",
+    "kind": "damage",
+    "min": 18,
+    "max": 25
+  },
+  {
+    "id": "gloam_moth_gust_damage",
+    "kind": "damage",
+    "min": 20,
+    "max": 27
+  },
+  {
+    "id": "briar_wolf_bite_damage",
+    "kind": "damage",
+    "min": 20,
+    "max": 27
+  },
+  {
+    "id": "briar_wolf_pounce_damage",
+    "kind": "damage",
+    "min": 23,
+    "max": 31
+  },
+  {
+    "id": "moon_wisp_bolt_damage",
+    "kind": "damage",
+    "min": 21,
+    "max": 29
+  },
+  {
+    "id": "moon_wisp_burst_damage",
+    "kind": "damage",
+    "min": 24,
+    "max": 33
+  },
+  {
+    "id": "mire_treant_slam_damage",
+    "kind": "damage",
+    "min": 26,
+    "max": 36
+  },
+  {
+    "id": "mire_treant_sweep_damage",
+    "kind": "damage",
+    "min": 30,
+    "max": 42
+  },
+  {
+    "id": "moonmere_serpent_bite_damage",
+    "kind": "damage",
+    "min": 24,
+    "max": 34
+  },
+  {
+    "id": "moonmere_serpent_breath_damage",
+    "kind": "damage",
+    "min": 22,
+    "max": 32
+  },
+  {
+    "id": "briar_knight_blade_damage",
+    "kind": "damage",
+    "min": 28,
+    "max": 38
+  },
+  {
+    "id": "briar_knight_volley_damage",
+    "kind": "damage",
+    "min": 24,
+    "max": 34
+  },
+  {
+    "id": "gloam_sovereign_crush_damage",
+    "kind": "damage",
+    "min": 28,
+    "max": 40
+  },
+  {
+    "id": "gloam_sovereign_bolt_damage",
+    "kind": "damage",
+    "min": 22,
+    "max": 32
+  },
+  {
+    "id": "gloam_sovereign_nova_damage",
+    "kind": "damage",
+    "min": 28,
+    "max": 40
   }
 ]

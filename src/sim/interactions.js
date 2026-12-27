@@ -123,6 +123,7 @@ export function buildNpcInteraction(state, registry, npc, talkEvents = []) {
     const healLabels = {
       tide_sister_mira: "Rest at the Tide shrine (full heal)",
       mender_ysolde: "Rest at the Steamclinic (full heal)",
+      springkeeper_niamh: "Rest at the Moonwell (full heal)",
     };
     actions.push({ id: "heal", npcId: npc.id, label: healLabels[npc.id] || "Rest at the Dawn altar (full heal)" });
   }

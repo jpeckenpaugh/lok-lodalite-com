@@ -261,6 +261,71 @@ PALETTES.engine = {
   lampGlow: "#ff9b52", crystal: "#ff9b52", monolith: "#8f9ab5", fountain: "#3f7d9e",
   metal: "#6b7385", metalAlt: "#3f4658", metalHi: "#9fabc0", rust: "#b35d43", ember: "#ff7a3a", steam: "#cbd5e8",
 };
+PALETTES.feywood = {
+  ...PALETTES.meadow,
+  ground: "#3f5a52", grassA: "#365048", grassB: "#4f6e63", flower: "#e6d890",
+  path: "#b8a98c", pathAlt: "#9c8d72", pathEdge: "#746953",
+  stone: "#9fa8a8", stoneAlt: "#858f92", stoneEdge: "#5f6a70",
+  wall: "#6f7f80", wallAlt: "#4f5f62", wallHi: "#94a4a2",
+  roof: "#4f7f7a", roofAlt: "#365f5c", roofHi: "#75a8a0", roofDark: "#234442",
+  facade: "#b8b09a", facadeDark: "#7d7564", window: "#ffe0a0", door: "#3a2c30",
+  tree: "#2e5a4a", treeHi: "#4b846c", treeDark: "#19382f", trunk: "#5d4636",
+  water: "#3d7f96", waterAlt: "#6ab2c4", foam: "#d2f0f2",
+  rock: "#878f8d", rockAlt: "#646c6b", snow: "rgba(0,0,0,0)",
+  fence: "#816b50", field: "#75825a", fieldAlt: "#616e4a",
+  caveFloor: "#3f3b44", caveFloorAlt: "#35313a", caveWall: "#25222b", caveWallAlt: "#19171e",
+  caveMouth: "#111017", sand: "#c9bd9a", bridge: "#967a58",
+  lampGlow: "#ffe6a0", crystal: "#b8f2ff", monolith: "#9ab2c0", fountain: "#5ac0d0",
+};
+PALETTES.gloam = {
+  ...PALETTES.woods,
+  ground: "#33354f", grassA: "#2c2e45", grassB: "#404261", flower: "#9fe0d0",
+  path: "#6f6884", pathAlt: "#5d566f", pathEdge: "#423d54",
+  stone: "#7a7b96", stoneAlt: "#62637d", stoneEdge: "#45465e",
+  wall: "#5d5c72", wallAlt: "#414054", wallHi: "#7c7b93",
+  roof: "#4f4266", roofAlt: "#39304c", roofHi: "#71609a", roofDark: "#241e33",
+  facade: "#8a82a0", facadeDark: "#5d5670", window: "#ffe8a0", door: "#252033",
+  tree: "#1e3a3d", treeHi: "#32606a", treeDark: "#12272b", trunk: "#473a48",
+  water: "#2a4a62", waterAlt: "#4d7d9a", foam: "#b8dddd",
+  rock: "#5d5d74", rockAlt: "#43435a", snow: "rgba(0,0,0,0)",
+  fence: "#655a70", field: "#4a5565", fieldAlt: "#3d4758",
+  caveFloor: "#37344a", caveFloorAlt: "#2d2b3e", caveWall: "#201e30", caveWallAlt: "#141322",
+  caveMouth: "#0a0914", sand: "#9a93a8", bridge: "#7a6a7a",
+  lampGlow: "#b8f2e0", crystal: "#9ff2ee", monolith: "#8e9ab5", fountain: "#4d8ea8",
+};
+PALETTES.moonmere = {
+  ...PALETTES.feywood,
+  ground: "#486a68", grassA: "#3f605e", grassB: "#5c807a", flower: "#f0e6a8",
+  path: "#b8b4a8", pathAlt: "#9c998d", pathEdge: "#747369",
+  stone: "#a5b2b8", stoneAlt: "#8a989f", stoneEdge: "#637178",
+  wall: "#728a92", wallAlt: "#536a72", wallHi: "#94adb2",
+  roof: "#5a6f9a", roofAlt: "#425378", roofHi: "#7f94c0", roofDark: "#2d3a57",
+  facade: "#b0b6c2", facadeDark: "#767d8c", window: "#fff0b0", door: "#2f3448",
+  tree: "#2a505a", treeHi: "#447c88", treeDark: "#18343e", trunk: "#4f4658",
+  water: "#3a6f9a", waterAlt: "#72add4", foam: "#e6f6ff",
+  rock: "#88939f", rockAlt: "#657080", snow: "rgba(0,0,0,0)",
+  fence: "#7d7c8a", field: "#647c86", fieldAlt: "#526a74",
+  caveFloor: "#33405a", caveFloorAlt: "#2a354c", caveWall: "#1e273a", caveWallAlt: "#131b2a",
+  caveMouth: "#0a0f1a", sand: "#cfd0c8", bridge: "#8f93a0",
+  lampGlow: "#e6f2ff", crystal: "#b8f2ff", monolith: "#a2b8cc", fountain: "#66c0de",
+};
+PALETTES.dream = {
+  ...PALETTES.abyss,
+  ground: "#2d2a4a", grassA: "#272443", grassB: "#39355c", flower: "#f2e0a0",
+  path: "#67638f", pathAlt: "#56527c", pathEdge: "#3a375c",
+  stone: "#8a87b2", stoneAlt: "#736f9c", stoneEdge: "#4d4a70",
+  wall: "#5f5b88", wallAlt: "#413d62", wallHi: "#817daf",
+  roof: "#4f4a7a", roofAlt: "#39345c", roofHi: "#7069a8", roofDark: "#24203f",
+  facade: "#8a84b0", facadeDark: "#5d5880", window: "#ffe6a0", door: "#211d38",
+  tree: "#2f4a6a", treeHi: "#4a7090", treeDark: "#1d3048", trunk: "#3a3558",
+  water: "#1f2f62", waterAlt: "#3f5ca8", foam: "#d8e4ff",
+  rock: "#5a5888", rockAlt: "#403e68", snow: "rgba(0,0,0,0)",
+  fence: "#5d5a88", field: "#454c7a", fieldAlt: "#383f66",
+  caveFloor: "#302c52", caveFloorAlt: "#272346", caveWall: "#1d1a3a", caveWallAlt: "#11102a",
+  caveMouth: "#080716", sand: "#9a96be", bridge: "#8a84b2",
+  lampGlow: "#ffe6a0", crystal: "#d8e8ff", monolith: "#a8a8d8", fountain: "#6a8ce0",
+  carpetBase: "#3f3670", carpetEdge: "#e0c070", carpetHi: "#6458a0",
+};
 PALETTES.interior_wood = {
   ...PALETTES.town,
   ground: "#5b3e29", woodFloor: "#5d3f2a", woodFloorDark: "#46301f", woodFloorHi: "#7b5738",
@@ -281,6 +346,15 @@ PALETTES.interior_forge = {
   wallBase: "#4b443f", wallDark: "#2b2724", wallPanel: "#5e5349", wallTrim: "#7a5c3c",
   carpetBase: "#6b3a2f", carpetEdge: "#c99a54", carpetHi: "#8f4d3c", floorBase: "#4e4a54",
   stone: "#5a5561", stoneAlt: "#48444f", stoneEdge: "#322f37", window: "#ffb15a", lampGlow: "#ffb15a",
+};
+PALETTES.interior_fey = {
+  ...PALETTES.interior_temple,
+  ground: "#3f4866", woodFloor: "#4f5a7a", woodFloorDark: "#383f5c", woodFloorHi: "#6f7a9c",
+  wallBase: "#5d6688", wallDark: "#3a4160", wallPanel: "#4f5878", wallTrim: "#b8a878",
+  carpetBase: "#3f4f8a", carpetEdge: "#e6d490", carpetHi: "#5d70b0", floorBase: "#4a5676",
+  stone: "#7f8eb0", stoneAlt: "#6a7898", stoneEdge: "#4c5876",
+  water: "#4a8fb0", waterAlt: "#7cc4de", foam: "#e6f8ff",
+  window: "#d8f0ff", lampGlow: "#c8e8ff", crystal: "#b8f2ff",
 };
 
 function hash2(x, y, salt = 0) {
@@ -387,6 +461,15 @@ const HUMAN_LOOKS = {
   sentry_halden: { hair: "helm", head: "helm", weapon: "spear", shield: true, plume: "#e0a04a" },
   clerk_fenwick: { hair: "short", head: "hair", apron: true },
   stoker_gus: { hair: "cap", head: "cap", apron: true },
+  warden_sylvara: { hair: "braid", head: "hair", cape: true, weapon: "staff" },
+  merchant_aelith: { hair: "bun", head: "hair", pack: true, cape: true },
+  feywright_nim: { hair: "short", head: "hair", apron: true, weapon: "hammer" },
+  springkeeper_niamh: { hair: "veil", head: "veil", staff: true },
+  wayfinder_rowan: { hair: "hood", head: "hood", cape: true, crook: true },
+  forager_briony: { hair: "braid", head: "hair", apron: true, pack: true },
+  grovekeeper_maelis: { hair: "braid", head: "hair", staff: true, cape: true },
+  lorekeeper_thistle: { hair: "hat", head: "hat", staff: true },
+  herald_lark: { hair: "hood", head: "hood", cape: true, weapon: "spear" },
 };
 
 function drawHumanoid(ctx, cx, baseY, appearance, opts = {}) {
@@ -1493,6 +1576,214 @@ function drawTitan(ctx, cx, baseY, appearance, opts = {}) {
   ctx.restore();
 }
 
+function drawFae(ctx, cx, baseY, appearance, opts = {}) {
+  const c = appearance.colors;
+  const s = (opts.scale || 1) * 0.98;
+  const dir = opts.dir || 1;
+  const t = opts.time || 0;
+  const flutter = Math.sin(t / 190 + cx * 0.3) * 3 * s;
+  const bob = Math.sin(t / 520 + cx) * 1.4 * s + (opts.bob || 0);
+  ctx.save();
+  ctx.translate(0, bob);
+  drawShadow(ctx, cx, baseY, 12 * s, 3.2 * s);
+  // four translucent wings behind the body
+  for (const side of [-1, 1]) {
+    ctx.fillStyle = rgba(c.accent, 0.28);
+    ctx.strokeStyle = rgba(c.detail, 0.55);
+    ctx.lineWidth = 1.2 * s;
+    ctx.beginPath();
+    ctx.moveTo(cx + side * 3 * s, baseY - 22 * s);
+    ctx.bezierCurveTo(cx + side * 16 * s, baseY - 36 * s - flutter, cx + side * 24 * s, baseY - 29 * s, cx + side * 15 * s, baseY - 20 * s);
+    ctx.bezierCurveTo(cx + side * 13 * s, baseY - 16 * s, cx + side * 7 * s, baseY - 16 * s, cx + side * 3 * s, baseY - 22 * s);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(cx + side * 3 * s, baseY - 19 * s);
+    ctx.bezierCurveTo(cx + side * 12 * s, baseY - 15 * s, cx + side * 16 * s, baseY - 8 * s, cx + side * 10 * s, baseY - 6 * s);
+    ctx.bezierCurveTo(cx + side * 7 * s, baseY - 5 * s, cx + side * 4 * s, baseY - 10 * s, cx + side * 3 * s, baseY - 19 * s);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+  // flowing gown / lower body
+  ctx.fillStyle = c.secondary;
+  ctx.beginPath();
+  ctx.moveTo(cx - 6 * s, baseY - 20 * s);
+  ctx.lineTo(cx + 6 * s, baseY - 20 * s);
+  ctx.lineTo(cx + 13 * s, baseY - 1 * s);
+  ctx.lineTo(cx + 5 * s, baseY - 5 * s);
+  ctx.lineTo(cx, baseY - 1 * s);
+  ctx.lineTo(cx - 5 * s, baseY - 5 * s);
+  ctx.lineTo(cx - 13 * s, baseY - 1 * s);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = shade(c.secondary, -18);
+  ctx.beginPath();
+  ctx.moveTo(cx - 5 * s, baseY - 5 * s);
+  ctx.lineTo(cx, baseY - 1 * s);
+  ctx.lineTo(cx + 5 * s, baseY - 5 * s);
+  ctx.lineTo(cx + 3 * s, baseY - 16 * s);
+  ctx.lineTo(cx - 3 * s, baseY - 16 * s);
+  ctx.closePath();
+  ctx.fill();
+  // torso
+  ctx.fillStyle = c.primary;
+  ctx.beginPath();
+  ctx.moveTo(cx - 6 * s, baseY - 23 * s);
+  ctx.lineTo(cx + 6 * s, baseY - 23 * s);
+  ctx.lineTo(cx + 7 * s, baseY - 13 * s);
+  ctx.lineTo(cx - 7 * s, baseY - 13 * s);
+  ctx.closePath();
+  ctx.fill();
+  // sash / belt
+  ctx.fillStyle = c.accent;
+  ctx.fillRect(cx - 6 * s, baseY - 17 * s, 12 * s, 2 * s);
+  ctx.fillStyle = rgba(c.detail, 0.85);
+  ctx.beginPath();
+  ctx.arc(cx, baseY - 16 * s, 1.7 * s, 0, Math.PI * 2);
+  ctx.fill();
+  // arms
+  ctx.strokeStyle = c.primary;
+  ctx.lineWidth = 2.4 * s;
+  ctx.lineCap = "round";
+  ctx.beginPath();
+  ctx.moveTo(cx - 6 * s, baseY - 22 * s);
+  ctx.lineTo(cx - 12 * s, baseY - 16 * s);
+  ctx.moveTo(cx + 6 * s, baseY - 22 * s);
+  ctx.lineTo(cx + 12 * s, baseY - 16 * s);
+  ctx.stroke();
+  // head
+  ctx.fillStyle = c.detail;
+  ctx.beginPath();
+  ctx.ellipse(cx, baseY - 28 * s, 4.6 * s, 5 * s, 0, 0, Math.PI * 2);
+  ctx.fill();
+  // hair / silver mane
+  ctx.fillStyle = shade(c.primary, 12);
+  ctx.beginPath();
+  ctx.arc(cx, baseY - 30 * s, 5.4 * s, Math.PI, Math.PI * 2);
+  ctx.fill();
+  ctx.fillRect(cx - 6 * s, baseY - 30 * s, 2 * s, 8 * s);
+  ctx.fillRect(cx + 4 * s, baseY - 30 * s, 2 * s, 8 * s);
+  // crown / antlers
+  ctx.fillStyle = c.accent;
+  ctx.beginPath();
+  ctx.moveTo(cx - 5 * s, baseY - 32 * s);
+  ctx.lineTo(cx - 8 * s, baseY - 42 * s);
+  ctx.lineTo(cx - 2 * s, baseY - 35 * s);
+  ctx.lineTo(cx, baseY - 44 * s);
+  ctx.lineTo(cx + 2 * s, baseY - 35 * s);
+  ctx.lineTo(cx + 8 * s, baseY - 42 * s);
+  ctx.lineTo(cx + 5 * s, baseY - 32 * s);
+  ctx.closePath();
+  ctx.fill();
+  // glowing eyes
+  ctx.fillStyle = rgba("#fff6c8", 0.95);
+  ctx.fillRect(cx - 2.8 * s + dir * 0.6 * s, baseY - 29 * s, 1.8 * s, 1.5 * s);
+  ctx.fillRect(cx + 1.2 * s + dir * 0.6 * s, baseY - 29 * s, 1.8 * s, 1.5 * s);
+  // starlight orb in hand
+  ctx.fillStyle = c.accent;
+  ctx.beginPath();
+  ctx.arc(cx + dir * 13 * s, baseY - 15 * s, 2.4 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawTreant(ctx, cx, baseY, appearance, opts = {}) {
+  const c = appearance.colors;
+  const s = (opts.scale || 1) * 0.96;
+  const t = opts.time || 0;
+  const sway = Math.sin(t / 900 + cx * 0.4) * 1.3 * s;
+  ctx.save();
+  ctx.translate(0, opts.bob || 0);
+  drawShadow(ctx, cx, baseY, 16 * s, 4.2 * s);
+  // root legs
+  ctx.fillStyle = c.secondary;
+  for (const [dx, w, h] of [[-11, 6, 8], [-4, 5, 5], [4, 5, 5], [9, 6, 8]]) {
+    ctx.beginPath();
+    ctx.moveTo(cx + dx * s, baseY);
+    ctx.lineTo(cx + (dx - w / 2) * s, baseY - h * s);
+    ctx.lineTo(cx + (dx + w / 2) * s, baseY - h * s);
+    ctx.closePath();
+    ctx.fill();
+  }
+  // mossy trunk body
+  ctx.fillStyle = c.primary;
+  ctx.beginPath();
+  ctx.moveTo(cx - 12 * s, baseY - 6 * s);
+  ctx.lineTo(cx - 10 * s, baseY - 29 * s);
+  ctx.quadraticCurveTo(cx - 18 * s, baseY - 33 * s, cx - 15 * s, baseY - 40 * s);
+  ctx.quadraticCurveTo(cx, baseY - 43 * s, cx + 15 * s, baseY - 40 * s);
+  ctx.quadraticCurveTo(cx + 18 * s, baseY - 33 * s, cx + 10 * s, baseY - 29 * s);
+  ctx.lineTo(cx + 12 * s, baseY - 6 * s);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = shade(c.primary, 16);
+  ctx.beginPath();
+  ctx.moveTo(cx - 9 * s, baseY - 27 * s);
+  ctx.lineTo(cx - 10 * s, baseY - 10 * s);
+  ctx.lineTo(cx - 4 * s, baseY - 8 * s);
+  ctx.lineTo(cx - 3 * s, baseY - 27 * s);
+  ctx.closePath();
+  ctx.fill();
+  // bark grooves
+  ctx.strokeStyle = shade(c.secondary, -12);
+  ctx.lineWidth = 1.2 * s;
+  ctx.beginPath();
+  ctx.moveTo(cx - 4 * s, baseY - 24 * s);
+  ctx.lineTo(cx - 2 * s, baseY - 11 * s);
+  ctx.moveTo(cx + 5 * s, baseY - 23 * s);
+  ctx.lineTo(cx + 4 * s, baseY - 10 * s);
+  ctx.stroke();
+  // branch arms
+  for (const side of [-1, 1]) {
+    ctx.strokeStyle = c.secondary;
+    ctx.lineWidth = 4.2 * s;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(cx + side * 10 * s, baseY - 25 * s);
+    ctx.lineTo(cx + side * 20 * s + sway, baseY - 29 * s);
+    ctx.lineTo(cx + side * 24 * s + sway, baseY - 21 * s);
+    ctx.stroke();
+    ctx.lineWidth = 2.2 * s;
+    ctx.beginPath();
+    ctx.moveTo(cx + side * 20 * s + sway, baseY - 29 * s);
+    ctx.lineTo(cx + side * 22 * s + sway, baseY - 36 * s);
+    ctx.moveTo(cx + side * 21 * s + sway, baseY - 28 * s);
+    ctx.lineTo(cx + side * 27 * s + sway, baseY - 31 * s);
+    ctx.stroke();
+  }
+  // canopy / leaves
+  ctx.fillStyle = c.accent;
+  for (const [dx, dy, r] of [[-12, -39, 8], [0, -43, 10], [12, -39, 8], [-7, -46, 6], [8, -46, 6]]) {
+    ctx.beginPath();
+    ctx.arc(cx + dx * s + sway * 0.4, baseY + dy * s, r * s, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.fillStyle = shade(c.accent, 20);
+  for (const [dx, dy, r] of [[-14, -42, 4], [2, -47, 5], [13, -42, 4]]) {
+    ctx.beginPath();
+    ctx.arc(cx + dx * s + sway * 0.4, baseY + dy * s, r * s, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  // glowing eyes in trunk face
+  ctx.fillStyle = c.detail;
+  ctx.beginPath();
+  ctx.arc(cx - 4.5 * s, baseY - 22 * s, 1.7 * s, 0, Math.PI * 2);
+  ctx.arc(cx + 4.5 * s, baseY - 22 * s, 1.7 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#1a241a";
+  ctx.fillRect(cx - 4.8 * s, baseY - 22.6 * s, 1.2 * s, 1.4 * s);
+  ctx.fillRect(cx + 4.2 * s, baseY - 22.6 * s, 1.2 * s, 1.4 * s);
+  // hanging glowmoss
+  ctx.fillStyle = rgba(c.detail, 0.5);
+  ctx.beginPath();
+  ctx.arc(cx - 8 * s, baseY - 33 * s, 1.6 * s, 0, Math.PI * 2);
+  ctx.arc(cx + 9 * s, baseY - 31 * s, 1.4 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
 function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
   switch (shape) {
     case "humanoid": drawHumanoid(ctx, cx, baseY, appearance, opts); break;
@@ -1512,6 +1803,8 @@ function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
     case "crab": drawCrab(ctx, cx, baseY, appearance, opts); break;
     case "serpent": drawSerpent(ctx, cx, baseY, appearance, opts); break;
     case "titan": drawTitan(ctx, cx, baseY, appearance, opts); break;
+    case "treant": drawTreant(ctx, cx, baseY, appearance, opts); break;
+    case "fae": drawFae(ctx, cx, baseY, appearance, opts); break;
     default: drawRat(ctx, cx, baseY, appearance, opts); break;
   }
 }
@@ -4040,6 +4333,11 @@ export function createRenderer({ canvas, registry }) {
     factory: { alpha: 0.34, radius: 225, color: "7, 5, 5" },
     boiler: { alpha: 0.48, radius: 205, color: "4, 6, 9" },
     engine: { alpha: 0.58, radius: 195, color: "4, 4, 10" },
+    feywood: { alpha: 0.24, radius: 250, color: "8, 10, 18" },
+    gloam: { alpha: 0.44, radius: 205, color: "4, 4, 10" },
+    moonmere: { alpha: 0.28, radius: 235, color: "5, 8, 16" },
+    dream: { alpha: 0.50, radius: 205, color: "4, 3, 12" },
+    interior_fey: { alpha: 0.34, radius: 245, color: "5, 6, 14" },
     interior_wood: { alpha: 0.42, radius: 235, color: "5, 3, 8" },
     interior_temple: { alpha: 0.34, radius: 245, color: "6, 4, 10" },
     interior_forge: { alpha: 0.56, radius: 220, color: "6, 3, 6" },
@@ -4376,9 +4674,13 @@ export function createRenderer({ canvas, registry }) {
     vg.addColorStop(0, "rgba(0,0,0,0)");
     const vignette = area.theme === "cave" || area.theme === "abyss" ? 0.55
       : area.theme === "engine" ? 0.58
+      : area.theme === "dream" ? 0.52
       : area.theme === "boiler" ? 0.48
+      : area.theme === "gloam" ? 0.44
       : area.theme === "factory" ? 0.40
-      : area.theme === "causeway" ? 0.42 : 0.34;
+      : area.theme === "causeway" ? 0.42
+      : area.theme === "feywood" ? 0.24
+      : area.theme === "interior_fey" ? 0.30 : 0.34;
     vg.addColorStop(1, `rgba(0,0,0,${vignette})`);
     ctx.fillStyle = vg;
     ctx.fillRect(0, 0, width, height);
@@ -4423,6 +4725,17 @@ export function createRenderer({ canvas, registry }) {
         y = ((hash2(i, 45, 10) * height + t * 0.02 * (0.4 + seed)) % height);
         color = theme === "abyss" ? (i % 3 === 0 ? "#8ff2ee" : "#7a9ad8") : "#d7e8f0";
         w = 2; h = 2; alpha = 0.18 + 0.22 * Math.sin(t / 1000 + i);
+      } else if (theme === "feywood" || theme === "gloam" || theme === "moonmere" || theme === "dream" || theme === "interior_fey") {
+        const slow = 0.010 + seed * 0.008;
+        x = ((seed * width + Math.sin(t / 2600 + i * 1.7) * 42 + t * slow) % width + width) % width;
+        y = ((hash2(i, 51, 13) * height + Math.cos(t / 3100 + i * 1.3) * 22) % height + height) % height;
+        const isMote = i % 3 !== 0;
+        color = theme === "moonmere" ? (isMote ? "#cfe8ff" : "#fff2b0")
+          : theme === "dream" ? (isMote ? "#d8c8ff" : "#ffe6a0")
+          : theme === "gloam" ? (isMote ? "#b8f2e0" : "#d8b8ff")
+          : isMote ? "#f2f8b0" : "#d8e8ff";
+        w = isMote ? 2 : 3; h = 2;
+        alpha = 0.18 + 0.3 * Math.abs(Math.sin(t / 1100 + i * 1.6));
       } else if (theme === "foundry" || theme === "quarry" || theme === "factory" || theme === "boiler" || theme === "engine") {
         const isEmber = theme === "factory" || theme === "engine" || (theme === "quarry" && i % 3 === 0);
         if (isEmber) {

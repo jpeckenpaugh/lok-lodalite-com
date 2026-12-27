@@ -367,7 +367,7 @@ export function runSouthernCampaign(registry, vocation, { seed = 4242 } = {}) {
       }
     }
     sellJunk("cinderworks_forge", OLD_SOUTH_GEAR);
-    buyUp("cinderworks_forge", "superior_health_potion", 6);
+    buyUp("cinderworks_forge", "superior_health_potion", 10);
     if (vocation === "magician" || vocation === "paladin") buyUp("cinderworks_forge", "superior_mana_potion", 5);
     if (vocation === "archer") buyUp("cinderworks_forge", "arrows", 190);
     return true;
@@ -472,6 +472,185 @@ export function runSouthernCampaign(registry, vocation, { seed = 4242 } = {}) {
   if (!res.ok) return fail("complete south_regent", { res });
 
   const allTurnedIn = ["south_quarry", "south_foundry", "south_boiler", "south_regent"].every(
+    (id) => state.quests[id]?.status === "turned_in"
+  );
+  return {
+    ok: allTurnedIn && !state.dead,
+    vocation,
+    level: state.player.level,
+    xp: state.player.xp,
+    gold: state.player.gold,
+    hp: state.player.hp,
+    maxHp: getDerivedStats(registry, state.player).maxHp,
+    state,
+  };
+}
+
+const WESTERN_JUNK = [
+  ...SOUTHERN_JUNK, "moonstone", "gloam_silk", "fairy_dust", "briar_heart", "sovereign_star",
+];
+const OLD_WEST_GEAR = [
+  "cindersteel_blade", "steamstring_bow", "arc_coil_staff", "forgewarden_maul",
+  "slagplate_vest", "aegis_gear_shield", "ember_loop_charm", "tideglass_charm",
+  "moonfang_charm",
+];
+const WESTERN_GEAR = {
+  fighter: ["gloamsteel_blade", "moonweave_mantle"],
+  archer: ["moonstring_bow", "moonweave_mantle"],
+  magician: ["starlight_staff", "moonweave_mantle"],
+  paladin: ["briarwarden_maul", "moonglass_aegis", "moonweave_mantle"],
+};
+
+export function runWesternCampaign(registry, vocation, { seed = 4242 } = {}) {
+  const south = runSouthernCampaign(registry, vocation, { seed });
+  if (!south.ok) return { ok: false, where: `south: ${south.where}`, vocation, state: south.state };
+  const state = south.state;
+  const d = createDriver(registry, state);
+  const fail = (where, extra = {}) => ({ ok: false, where, vocation, ...extra, state });
+
+  const travel = (transitionId) => {
+    const res = d.goThroughTransition(transitionId);
+    if (!res.ok) return fail(`travel ${transitionId}`, { res });
+    return null;
+  };
+  // Foundry Yard -> Quarry -> Cinderworks -> Havenreach -> West Gate -> Silverglen.
+  for (const id of ["to_quarry", "to_cinderworks", "to_town", "west_gate"]) {
+    const err = travel(id);
+    if (err) return err;
+  }
+
+  const sellJunk = (shopId, extra = []) => {
+    for (const itemId of [...WESTERN_JUNK, ...extra]) {
+      const quantity = countItem(state.player, itemId);
+      if (quantity > 0) d.send({ type: "shop_sell", shopId, itemId, quantity });
+    }
+  };
+  const buyUp = (shopId, itemId, target) => {
+    while (countItem(state.player, itemId) < target) {
+      const item = registry.get("items", itemId);
+      if (!item || state.player.gold < item.value) break;
+      if (!d.send({ type: "shop_buy", shopId, itemId, quantity: 1 }).ok) break;
+    }
+  };
+  const restock = () => {
+    const talk = d.talkToNpc("feywright_nim");
+    if (!talk.ok) return false;
+    sellJunk("silverglen_forge", OLD_WEST_GEAR);
+    for (const itemId of WESTERN_GEAR[vocation]) {
+      if (Object.values(state.player.equipment).includes(itemId) || countItem(state.player, itemId) > 0) continue;
+      const item = registry.get("items", itemId);
+      if (!item) continue;
+      if (state.player.gold >= item.value) {
+        const bought = d.send({ type: "shop_buy", shopId: "silverglen_forge", itemId, quantity: 1 });
+        if (bought.ok) d.send({ type: "equip", itemId });
+      }
+    }
+    if (state.player.equipment.relic !== "gloam_amulet" && countItem(state.player, "gloam_amulet") === 0) {
+      const charm = registry.get("items", "gloam_amulet");
+      if (charm && state.player.gold >= charm.value) {
+        const bought = d.send({ type: "shop_buy", shopId: "silverglen_forge", itemId: "gloam_amulet", quantity: 1 });
+        if (bought.ok) {
+          d.send({ type: "equip", itemId: "gloam_amulet" });
+          sellJunk("silverglen_forge", ["ember_loop_charm", "tideglass_charm", "moonfang_charm"]);
+        }
+      }
+    }
+    sellJunk("silverglen_forge", OLD_WEST_GEAR);
+    buyUp("silverglen_forge", "moonlit_health_potion", 6);
+    if (vocation === "magician" || vocation === "paladin") buyUp("silverglen_forge", "moonlit_mana_potion", 5);
+    if (vocation === "archer") buyUp("silverglen_forge", "arrows", 230);
+    return true;
+  };
+
+  // --- Silverglen: take the Briar quest, gear up, enter Gloamwood ---
+  let talk = d.talkToNpc("warden_sylvara");
+  if (!talk.ok) return fail("talk to Warden Sylvara", { talk });
+  let res = d.send({ type: "accept_quest", questId: "west_briar" });
+  if (!res.ok) return fail("accept west_briar", { res });
+  if (!restock()) return fail("restock at Feywright Nim");
+
+  let err = travel("to_gloamwood");
+  if (err) return err;
+  talk = d.talkToNpc("wayfinder_rowan");
+  if (!talk.ok) return fail("talk to Wayfinder Rowan", { talk });
+  let kr = d.killCount("thornling", 4);
+  if (state.dead && !kr.ok) return fail("died to thornlings", { kr });
+  if (!kr.ok) return fail("kill thornlings", { kr });
+
+  err = travel("to_silverglen");
+  if (err) return err;
+  talk = d.talkToNpc("warden_sylvara");
+  if (!talk.ok) return fail("turn in west_briar", { talk });
+  res = d.send({ type: "complete_quest", questId: "west_briar" });
+  if (!res.ok) return fail("complete west_briar", { res });
+  if (!restock()) return fail("second restock at Feywright Nim");
+  talk = d.talkToNpc("warden_sylvara");
+  if (!talk.ok) return fail("talk to Sylvara for west_gloam", { talk });
+  res = d.send({ type: "accept_quest", questId: "west_gloam" });
+  if (!res.ok) return fail("accept west_gloam", { res });
+
+  // --- Gloamwood: gloam moths and briar wolves, then on to Moonmere ---
+  err = travel("to_gloamwood");
+  if (err) return err;
+  kr = d.killCount("gloam_moth", 4);
+  if (state.dead && !kr.ok) return fail("died to gloam moths", { kr });
+  if (!kr.ok) return fail("kill gloam moths", { kr });
+  kr = d.killCount("briar_wolf", 3);
+  if (state.dead && !kr.ok) return fail("died to briar wolves", { kr });
+  if (!kr.ok) return fail("kill briar wolves", { kr });
+  err = travel("to_moonmere");
+  if (err) return err;
+  talk = d.talkToNpc("grovekeeper_maelis");
+  if (!talk.ok) return fail("turn in west_gloam", { talk });
+  res = d.send({ type: "complete_quest", questId: "west_gloam" });
+  if (!res.ok) return fail("complete west_gloam", { res });
+  talk = d.talkToNpc("grovekeeper_maelis");
+  if (!talk.ok) return fail("talk to Maelis for west_moonmere", { talk });
+  res = d.send({ type: "accept_quest", questId: "west_moonmere" });
+  if (!res.ok) return fail("accept west_moonmere", { res });
+
+  // Restock in Silverglen before the Moonmere hunt.
+  for (const id of ["to_gloamwood", "to_silverglen"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+  if (!restock()) return fail("restock before Moonmere");
+  for (const id of ["to_gloamwood", "to_moonmere"]) {
+    err = travel(id);
+    if (err) return err;
+  }
+
+  // --- Moonmere: moon wisps, mire treants and moonwell essence ---
+  kr = d.killCount("moon_wisp", 3);
+  if (state.dead && !kr.ok) return fail("died to moon wisps", { kr });
+  if (!kr.ok) return fail("kill moon wisps", { kr });
+  kr = d.killCount("mire_treant", 3);
+  if (state.dead && !kr.ok) return fail("died to mire treants", { kr });
+  if (!kr.ok) return fail("kill mire treants", { kr });
+  if (countItem(state.player, "moonwell_essence") < 2) return fail("missing moonwell essence");
+  talk = d.talkToNpc("grovekeeper_maelis");
+  if (!talk.ok) return fail("turn in west_moonmere", { talk });
+  res = d.send({ type: "complete_quest", questId: "west_moonmere" });
+  if (!res.ok) return fail("complete west_moonmere", { res });
+  talk = d.talkToNpc("grovekeeper_maelis");
+  if (!talk.ok) return fail("talk to Maelis for west_sovereign", { talk });
+  res = d.send({ type: "accept_quest", questId: "west_sovereign" });
+  if (!res.ok) return fail("accept west_sovereign", { res });
+
+  // --- Dreamspire: the Gloam Sovereign ---
+  err = travel("to_dreamspire");
+  if (err) return err;
+  kr = d.killCount("gloam_sovereign", 1, { maxTicks: 70000 });
+  if (state.dead && !kr.ok) return fail("died to the Gloam Sovereign", { kr });
+  if (!kr.ok) return fail("kill the Gloam Sovereign", { kr });
+  err = travel("to_moonmere");
+  if (err) return err;
+  talk = d.talkToNpc("grovekeeper_maelis");
+  if (!talk.ok) return fail("turn in west_sovereign", { talk });
+  res = d.send({ type: "complete_quest", questId: "west_sovereign" });
+  if (!res.ok) return fail("complete west_sovereign", { res });
+
+  const allTurnedIn = ["west_briar", "west_gloam", "west_moonmere", "west_sovereign"].every(
     (id) => state.quests[id]?.status === "turned_in"
   );
   return {

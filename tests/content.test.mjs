@@ -14,8 +14,8 @@ test("shipped content pack validates cleanly", () => {
   assert.deepEqual(content.errors, []);
   const { sections, registry } = content;
   assert.equal(registry.all("vocations").length, 4);
-  assert.equal(registry.all("areas").length, 25);
-  assert.equal(registry.all("npcs").length, 46);
+  assert.equal(registry.all("areas").length, 30);
+  assert.equal(registry.all("npcs").length, 55);
   assert.ok(registry.get("areas", "silverbrook_farmhouse"));
   assert.equal(registry.get("creatures", "farm_sheep").tactic, undefined);
   assert.equal(registry.get("creatures", "wild_boar").tactic, "charge");
@@ -26,7 +26,7 @@ test("shipped content pack validates cleanly", () => {
   assert.ok(registry.get("areas", "havenreach_inn"));
   assert.ok(registry.get("areas", "havenreach_guild"));
   assert.ok(registry.get("areas", "havenreach_bank"));
-  assert.equal(registry.all("quests").length, 12);
+  assert.equal(registry.all("quests").length, 16);
   assert.ok(registry.get("areas", "havenreach"));
   assert.ok(registry.get("areas", "moonfang_ridge"));
   assert.ok(registry.get("creatures", "alpha_wolf"));
@@ -50,6 +50,18 @@ test("shipped content pack validates cleanly", () => {
   assert.ok(registry.get("areas", "boiler_deeps").props.some((pr) => pr.type === "boiler"));
   assert.ok(registry.get("areas", "titan_assembly").props.some((pr) => pr.type === "crane"));
   assert.equal(registry.get("quests", "south_regent").rewards.some((r) => r.itemId === "heart_of_the_forge"), true);
+  // Western fairy-woods pack.
+  for (const id of ["silverglen", "moonwell_grove", "gloamwood", "moonmere", "dreamspire"]) {
+    assert.ok(registry.get("areas", id), `missing western area ${id}`);
+  }
+  assert.equal(registry.get("areas", "silverglen").safe, true);
+  assert.equal(registry.get("creatures", "moonhare").disposition, "friendly");
+  assert.equal(registry.get("creatures", "gloam_sovereign").tactic, "boss");
+  assert.equal(registry.get("appearances", "gloam_sovereign").shape, "fae");
+  assert.equal(registry.get("appearances", "mire_treant").shape, "treant");
+  assert.ok(registry.get("shops", "silverglen_market").stock.includes("moonlit_health_potion"));
+  assert.ok(registry.get("shops", "silverglen_forge").stock.includes("gloamsteel_blade"));
+  assert.equal(registry.get("quests", "west_sovereign").rewards.some((r) => r.itemId === "crown_of_the_gloam"), true);
 });
 
 test("validator reports file, id and field for duplicate ids", () => {

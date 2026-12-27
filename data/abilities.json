@@ -590,5 +590,226 @@
     "effects": [
       "iron_regent_overdrive_damage"
     ]
+  },
+  {
+    "id": "thornling_bite",
+    "name": "Thorn Bite",
+    "description": "A thornling snaps out from the undergrowth.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "thornling_bite_damage"
+    ]
+  },
+  {
+    "id": "thornling_lash",
+    "name": "Briar Lash",
+    "description": "A whip of living thorn lashes across the path.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3200,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "thornling_lash_damage"
+    ]
+  },
+  {
+    "id": "gloam_moth_dust",
+    "name": "Gloam Dust",
+    "description": "The moth shakes a cloud of stinging shadow-pollen from its wings.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2100,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "gloam_moth_dust_damage"
+    ]
+  },
+  {
+    "id": "gloam_moth_gust",
+    "name": "Wing Gust",
+    "description": "A buffeting gust of pale winglight strikes close by.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4000,
+    "windupMs": 600,
+    "manaCost": 0,
+    "effects": [
+      "gloam_moth_gust_damage"
+    ]
+  },
+  {
+    "id": "briar_wolf_bite",
+    "name": "Briar Wolf Bite",
+    "description": "A thorn-backed wolf tears at its prey.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "briar_wolf_bite_damage"
+    ]
+  },
+  {
+    "id": "briar_wolf_pounce",
+    "name": "Thorn Pounce",
+    "description": "The wolf springs from the briars in a blur of silver and green.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3600,
+    "windupMs": 500,
+    "manaCost": 0,
+    "effects": [
+      "briar_wolf_pounce_damage"
+    ]
+  },
+  {
+    "id": "moon_wisp_bolt",
+    "name": "Moon Bolt",
+    "description": "A cool bolt of moonlight streaks from the wisp.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2100,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "moon_wisp_bolt_damage"
+    ]
+  },
+  {
+    "id": "moon_wisp_burst",
+    "name": "Starlight Burst",
+    "description": "The wisp flares in a ring of dazzling starlight.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4200,
+    "windupMs": 650,
+    "manaCost": 0,
+    "effects": [
+      "moon_wisp_burst_damage"
+    ]
+  },
+  {
+    "id": "mire_treant_slam",
+    "name": "Root Slam",
+    "description": "A gnarled root fist crashes into the ground.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1800,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "mire_treant_slam_damage"
+    ]
+  },
+  {
+    "id": "mire_treant_sweep",
+    "name": "Bramble Sweep",
+    "description": "The treant sweeps its thorned branches in a wide arc.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4300,
+    "windupMs": 650,
+    "manaCost": 0,
+    "effects": [
+      "mire_treant_sweep_damage"
+    ]
+  },
+  {
+    "id": "moonmere_serpent_bite",
+    "name": "Mistbite",
+    "description": "A pale lake serpent darts in for a snapping bite.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1400,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "moonmere_serpent_bite_damage"
+    ]
+  },
+  {
+    "id": "moonmere_serpent_breath",
+    "name": "Moonmist Breath",
+    "description": "The serpent exhales a freezing ribbon of moonmist.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3100,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "moonmere_serpent_breath_damage"
+    ]
+  },
+  {
+    "id": "briar_knight_blade",
+    "name": "Briar Blade",
+    "description": "A fey knight cuts with a blade of woven thorn.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1700,
+    "windupMs": 400,
+    "manaCost": 0,
+    "effects": [
+      "briar_knight_blade_damage"
+    ]
+  },
+  {
+    "id": "briar_knight_volley",
+    "name": "Thorn Volley",
+    "description": "The knight looses a fan of silver thorns.",
+    "target": "enemy",
+    "rangeTiles": 3,
+    "cooldownMs": 3000,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "briar_knight_volley_damage"
+    ]
+  },
+  {
+    "id": "gloam_sovereign_crush",
+    "name": "Sovereign's Crush",
+    "description": "The Gloam Sovereign brings down a lance of shadowed moonlight.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1700,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "gloam_sovereign_crush_damage"
+    ]
+  },
+  {
+    "id": "gloam_sovereign_bolt",
+    "name": "Sovereign's Bolt",
+    "description": "A searing star-bolt streaks across the court.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2300,
+    "windupMs": 500,
+    "manaCost": 0,
+    "effects": [
+      "gloam_sovereign_bolt_damage"
+    ]
+  },
+  {
+    "id": "gloam_sovereign_nova",
+    "name": "Gloam Nova",
+    "description": "The Sovereign blooms into a storm of dark starlight.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 5200,
+    "windupMs": 750,
+    "manaCost": 0,
+    "effects": [
+      "gloam_sovereign_nova_damage"
+    ]
   }
 ]

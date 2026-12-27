@@ -746,5 +746,203 @@
       "accent": "#e08a4a",
       "detail": "#c9a280"
     }
+  },
+  {
+    "id": "moonhare",
+    "name": "Moonhare",
+    "shape": "rabbit",
+    "colors": {
+      "primary": "#d8dcef",
+      "secondary": "#8a8fb8",
+      "accent": "#f2e6a8",
+      "detail": "#ffd8f0"
+    }
+  },
+  {
+    "id": "thornling",
+    "name": "Thornling",
+    "shape": "crawler",
+    "colors": {
+      "primary": "#4f7a52",
+      "secondary": "#2f4f38",
+      "accent": "#c9a45c",
+      "detail": "#e0f2a0"
+    }
+  },
+  {
+    "id": "gloam_moth",
+    "name": "Gloam Moth",
+    "shape": "bird",
+    "colors": {
+      "primary": "#7a6fa8",
+      "secondary": "#3f3566",
+      "accent": "#b8a8f0",
+      "detail": "#e6f0ff"
+    }
+  },
+  {
+    "id": "briar_wolf",
+    "name": "Briar Wolf",
+    "shape": "wolf",
+    "colors": {
+      "primary": "#56705a",
+      "secondary": "#2f4236",
+      "accent": "#b8c98a",
+      "detail": "#e6f2b8"
+    }
+  },
+  {
+    "id": "moon_wisp",
+    "name": "Moon Wisp",
+    "shape": "imp",
+    "colors": {
+      "primary": "#8f9fe0",
+      "secondary": "#4a5a9a",
+      "accent": "#d8e8ff",
+      "detail": "#fff8d0"
+    }
+  },
+  {
+    "id": "mire_treant",
+    "name": "Mire Treant",
+    "shape": "treant",
+    "colors": {
+      "primary": "#4f6a4a",
+      "secondary": "#2f4230",
+      "accent": "#a8c97a",
+      "detail": "#ffe8a8"
+    }
+  },
+  {
+    "id": "moonmere_serpent",
+    "name": "Moonmere Serpent",
+    "shape": "serpent",
+    "colors": {
+      "primary": "#6f8fb0",
+      "secondary": "#3f5a78",
+      "accent": "#d8e6a8",
+      "detail": "#f2f8ff"
+    }
+  },
+  {
+    "id": "briar_knight",
+    "name": "Briar Knight",
+    "shape": "fae",
+    "colors": {
+      "primary": "#4f6a58",
+      "secondary": "#2f4236",
+      "accent": "#d8c98a",
+      "detail": "#e8f2ff"
+    }
+  },
+  {
+    "id": "gloam_sovereign",
+    "name": "The Gloam Sovereign",
+    "shape": "fae",
+    "colors": {
+      "primary": "#6a5a9a",
+      "secondary": "#2f2850",
+      "accent": "#e0c070",
+      "detail": "#d8f0ff"
+    }
+  },
+  {
+    "id": "npc_fey_warden",
+    "name": "Fey Warden",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4f7f7a",
+      "secondary": "#2f4f4a",
+      "accent": "#e0c070",
+      "detail": "#e7cfb0"
+    }
+  },
+  {
+    "id": "npc_fey_merchant",
+    "name": "Fey Merchant",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7a5a8a",
+      "secondary": "#3f2f4f",
+      "accent": "#e0c070",
+      "detail": "#e7cfb0"
+    }
+  },
+  {
+    "id": "npc_feywright",
+    "name": "Feywright",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5a6f8a",
+      "secondary": "#2f3f55",
+      "accent": "#d8b86a",
+      "detail": "#d8c4a8"
+    }
+  },
+  {
+    "id": "npc_springkeeper",
+    "name": "Springkeeper",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#a8c0d8",
+      "secondary": "#5a7890",
+      "accent": "#e6e0a8",
+      "detail": "#e8d8c0"
+    }
+  },
+  {
+    "id": "npc_wayfinder",
+    "name": "Wayfinder",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4f6a4a",
+      "secondary": "#2f4230",
+      "accent": "#c9b06a",
+      "detail": "#d8c0a0"
+    }
+  },
+  {
+    "id": "npc_forager",
+    "name": "Forager",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6a7048",
+      "secondary": "#3f452a",
+      "accent": "#d8c070",
+      "detail": "#e0c4a0"
+    }
+  },
+  {
+    "id": "npc_grovekeeper",
+    "name": "Grovekeeper",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#4a6a70",
+      "secondary": "#2f484e",
+      "accent": "#d8e0a0",
+      "detail": "#d8d0b8"
+    }
+  },
+  {
+    "id": "npc_fey_scholar",
+    "name": "Fey Scholar",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6f5f8a",
+      "secondary": "#3f3458",
+      "accent": "#e0d0a0",
+      "detail": "#e8d8c0"
+    }
+  },
+  {
+    "id": "npc_fey_herald",
+    "name": "Fey Herald",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7a6a9a",
+      "secondary": "#3f3458",
+      "accent": "#f0d890",
+      "detail": "#e8e0d0"
+    }
   }
 ]

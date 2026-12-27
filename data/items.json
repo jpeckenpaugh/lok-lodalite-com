@@ -737,5 +737,200 @@
     "type": "treasure",
     "description": "A furnace core torn from the Iron Regent itself. It still ticks like a slow heart.",
     "value": 90
+  },
+  {
+    "id": "gloamsteel_blade",
+    "name": "Gloamsteel Blade",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A moon-quenched longsword whose edge seems to drink the lantern light. A fine weapon for a Fighter.",
+    "value": 440,
+    "vocations": [
+      "fighter"
+    ],
+    "weapon": {
+      "minDamage": 22,
+      "maxDamage": 28,
+      "rangeTiles": 1,
+      "cooldownMs": 720
+    }
+  },
+  {
+    "id": "moonstring_bow",
+    "name": "Moonstring Bow",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A pale silverwood bow strung with moon-spun thread. Quiet, swift and true.",
+    "value": 440,
+    "vocations": [
+      "archer"
+    ],
+    "weapon": {
+      "minDamage": 20,
+      "maxDamage": 26,
+      "rangeTiles": 6,
+      "cooldownMs": 860,
+      "ammoId": "arrows",
+      "ammoPerShot": 1
+    }
+  },
+  {
+    "id": "starlight_staff",
+    "name": "Starlight Staff",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A staff capped with a shard of captured starlight that deepens a Magician's mana.",
+    "value": 440,
+    "vocations": [
+      "magician"
+    ],
+    "stats": {
+      "maxMp": 22
+    },
+    "weapon": {
+      "minDamage": 17,
+      "maxDamage": 23,
+      "rangeTiles": 5,
+      "cooldownMs": 780
+    }
+  },
+  {
+    "id": "briarwarden_maul",
+    "name": "Briarwarden Maul",
+    "type": "weapon",
+    "slot": "main_hand",
+    "description": "A blooming thornwood maul banded in silver. It hums with old forest resolve.",
+    "value": 440,
+    "vocations": [
+      "paladin"
+    ],
+    "stats": {
+      "maxMp": 18
+    },
+    "weapon": {
+      "minDamage": 21,
+      "maxDamage": 28,
+      "rangeTiles": 1,
+      "cooldownMs": 840
+    }
+  },
+  {
+    "id": "moonweave_mantle",
+    "name": "Moonweave Mantle",
+    "type": "armor",
+    "slot": "armor",
+    "description": "Cloak and scale woven from moon-silver threads, cool to the touch and light as mist.",
+    "value": 300,
+    "stats": {
+      "defense": 7,
+      "maxHp": 28
+    }
+  },
+  {
+    "id": "moonglass_aegis",
+    "name": "Moonglass Aegis",
+    "type": "shield",
+    "slot": "off_hand",
+    "description": "A mirror-bright shield of moonglass that scatters hostile magic. Favored by Paladins.",
+    "value": 320,
+    "vocations": [
+      "paladin"
+    ],
+    "stats": {
+      "defense": 8,
+      "maxHp": 24
+    }
+  },
+  {
+    "id": "gloam_amulet",
+    "name": "Gloam Amulet",
+    "type": "relic",
+    "slot": "relic",
+    "description": "A twilight amethyst set in silver leaves. It keeps the wearer steady in the dark.",
+    "value": 250,
+    "stats": {
+      "defense": 3,
+      "maxHp": 24,
+      "maxMp": 16
+    }
+  },
+  {
+    "id": "crown_of_the_gloam",
+    "name": "Crown of the Gloam",
+    "type": "relic",
+    "slot": "relic",
+    "description": "The Gloam Sovereign's crown, now shorn of its thorn. It glows softly with gathered moonlight.",
+    "value": 480,
+    "stats": {
+      "defense": 4,
+      "maxHp": 36,
+      "maxMp": 20
+    }
+  },
+  {
+    "id": "moonlit_health_potion",
+    "name": "Moonlit Health Potion",
+    "type": "consumable",
+    "icon": "H",
+    "description": "A luminous silver tonic that restores 150 health.",
+    "value": 50,
+    "maxStack": 20,
+    "consumable": {
+      "healHp": 150
+    }
+  },
+  {
+    "id": "moonlit_mana_potion",
+    "name": "Moonlit Mana Potion",
+    "type": "consumable",
+    "icon": "M",
+    "description": "A sparkling blue draught that restores 100 mana.",
+    "value": 52,
+    "maxStack": 20,
+    "consumable": {
+      "restoreMp": 100
+    }
+  },
+  {
+    "id": "moonwell_essence",
+    "name": "Moonwell Essence",
+    "type": "material",
+    "description": "A luminous drop of moonwell water, humming with quiet power.",
+    "value": 28
+  },
+  {
+    "id": "gloam_silk",
+    "name": "Gloam Silk",
+    "type": "material",
+    "description": "A length of shadow-spun silk that seems to shift when you look away.",
+    "value": 24
+  },
+  {
+    "id": "fairy_dust",
+    "name": "Fairy Dust",
+    "type": "material",
+    "description": "A pinch of glittering pollen gathered from a moth's wings.",
+    "value": 26
+  },
+  {
+    "id": "briar_heart",
+    "name": "Briar Heart",
+    "type": "treasure",
+    "description": "A knot of living thornwood that still smells of sap and rain.",
+    "value": 22
+  },
+  {
+    "id": "moonstone",
+    "name": "Moonstone",
+    "type": "treasure",
+    "description": "A smooth pale stone that catches even candlelight.",
+    "value": 34
+  },
+  {
+    "id": "sovereign_star",
+    "name": "Sovereign Star",
+    "type": "treasure",
+    "description": "A fallen star from the Gloam Sovereign's crown, cold as deep winter and bright as dawn.",
+    "value": 120
   }
 ]

@@ -248,8 +248,8 @@ export function useConsumable(registry, character, itemId) {
   };
 }
 
-const HEALTH_POTION_IDS = ["health_potion", "greater_health_potion", "superior_health_potion"];
-const MANA_POTION_IDS = ["mana_potion", "greater_mana_potion", "superior_mana_potion"];
+const HEALTH_POTION_IDS = ["health_potion", "greater_health_potion", "superior_health_potion", "moonlit_health_potion"];
+const MANA_POTION_IDS = ["mana_potion", "greater_mana_potion", "superior_mana_potion", "moonlit_mana_potion"];
 
 export function potionIdsFor(kind) {
   return kind === "mana" ? MANA_POTION_IDS : HEALTH_POTION_IDS;
