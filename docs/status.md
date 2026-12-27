@@ -60,8 +60,8 @@ tiles and creature shapes):
 
 - Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
   `https://lok.lodalite.com/` passed browser smoke.
-- Eastern coast work is present in the working tree for local playtest at
-  `http://127.0.0.1:8080/` (not yet committed/pushed pending review).
+- Eastern coast expansion was committed as `527c641` and pushed to `origin/main`; GitHub
+  Pages rebuilt and the live site passed smoke and eastern browser checks.
 
 ## Combat depth & POC acceptance pass (sprint 3)
 
@@ -185,7 +185,7 @@ A focused craft pass addressed the feel first:
 | 3 · Living region | **Done** | Four vocations with working starter kits; skittish wildlife, neutral boars, friendly tortoise talk; temple heal; death → temple respawn; cave traversal; blocked East/South/West gate previews. |
 | 4 · Northern campaign | **Done** | Full headless route from creation through Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang Ridge, four-quest chain, Alpha Wolf, reward + eastern-coast hint, level 8 reached. |
 | 5 · Playability | **In progress** | Browser smoke/journey/eastern checks pass with no console/page errors; autosave/reload, dialogue, shop, sign and help modals visually checked. **Human playtest pending** using `docs/playtest-checklist.md`. |
-| 6 · Eastern coast | **Done (local, pending review)** | Full original eastern pack: 6 areas, 4-quest chain, 7 NPCs, 7 creatures, gear, shops, boss, themes/art/audio; all four vocations reach level 16; browser eastern check passes. |
+| 6 · Eastern coast | **Done and deployed** | Full original eastern pack: 6 areas, 4-quest chain, 7 NPCs, 7 creatures, gear, shops, boss, themes/art/audio; all four vocations reach level 16; browser eastern check passes. |
 
 ## Verification commands
 
@@ -212,8 +212,7 @@ A focused craft pass addressed the feel first:
 - No touch/mobile controls; broad device/performance sweeps deferred as planned.
 - Southern and Western regions remain blocked gate previews; the West fairy woods are future
   scope. The eastern coast is playable.
-- Sprint 3 POC is deployed at `2b0024e`; eastern coast changes remain uncommitted in the
-  working tree pending review/playtest.
+- Eastern coast expansion is deployed live at `527c641` (after sprint-3 POC at `2b0024e`).
 
 ## Independent audit (verification agent G)
 
