@@ -58,13 +58,11 @@ campaign for levels 25–32 and the level-32 cap:
 
 ### Deployment state
 
-- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`; GitHub Pages built and
-  `https://lok.lodalite.com/` passed browser smoke.
-- Eastern coast expansion was committed as `527c641` and pushed as `8c8b28c`; GitHub Pages
-  rebuilt and the live site passed smoke, northern journey and eastern browser checks.
-- Southern works were committed locally as `2ec854d` (not yet pushed/deployed). Western works
-  plus minor post-commit south/west tuning are present in the working tree for local
-  playtest at `http://127.0.0.1:8080/` (not yet committed/pushed).
+- Sprint 3 POC was committed as `2b0024e` and pushed to `origin/main`.
+- Eastern coast expansion was committed as `527c641` / `8c8b28c` and pushed.
+- Southern works were committed as `2ec854d` and western fairy woods as `4a3cb2a`;
+  all four regions are pushed to `origin/main` and served live at
+  `https://lok.lodalite.com/`.
 
 ## Southern machine-workshop campaign (sprint 5)
 
@@ -297,8 +295,8 @@ A focused craft pass addressed the feel first:
 | 4 · Northern campaign | **Done** | Full headless route from creation through Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang Ridge, four-quest chain, Alpha Wolf, reward + eastern-coast hint, level 8 reached. |
 | 5 · Playability | **In progress** | Browser smoke/journey/eastern checks pass with no console/page errors; autosave/reload, dialogue, shop, sign and help modals visually checked. **Human playtest pending** using `docs/playtest-checklist.md`. |
 | 6 · Eastern coast | **Done and deployed** | Full original eastern pack: 6 areas, 4-quest chain, 7 NPCs, 7 creatures, gear, shops, boss, themes/art/audio; all four vocations reach level 16; browser eastern check passes. |
-| 7 · Southern works | **Done (local, pending review)** | Full southern pack: 6 areas, 4-quest chain, 9 NPCs, 8 creatures, gear, shops, Iron Regent boss, 5 themes/tiles/props/art/audio; all four vocations reach level 24; browser southern check passes. |
-| 8 · Western fairy woods | **Done (local, pending review)** | Full western pack: 5 areas, 4-quest chain, 9 NPCs, 9 creatures, gear, shops, Gloam Sovereign boss, 5 themes/2 new shapes/art/audio; all four vocations reach level 32; browser western check passes. |
+| 7 · Southern works | **Done and live** | Full southern pack: 6 areas, 4-quest chain, 9 NPCs, 8 creatures, gear, shops, Iron Regent boss, 5 themes/tiles/props/art/audio; all four vocations reach level 24; browser southern check passes. |
+| 8 · Western fairy woods | **Done and live** | Full western pack: 5 areas, 4-quest chain, 9 NPCs, 9 creatures, gear, shops, Gloam Sovereign boss, 5 themes/2 new shapes/art/audio; all four vocations reach level 32; browser western check passes. |
 
 ## Verification commands
 
@@ -330,8 +328,8 @@ A focused craft pass addressed the feel first:
   regional tuning) not yet collected.
 - No touch/mobile controls; broad device/performance sweeps deferred as planned.
 - All four regions of the four-region POC are playable; no blocked region gates remain.
-- Live site is at `8c8b28c` (northern + eastern). Southern is committed locally at
-  `2ec854d`; western works and follow-up tuning remain in the working tree pending review.
+- All four regions are live at `4a3cb2a` (southern at `2ec854d`, eastern at `8c8b28c`,
+  northern POC at `2b0024e`).
 
 ## Independent audit (verification agent G)
 
