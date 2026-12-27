@@ -12,8 +12,9 @@ Coordinator contract for the single-player browser proof of concept in this repo
   - `npm run validate` → `node tools/validate-content.mjs`
   - `npm test` → `node --test tests/*.test.mjs`
   - `npm run check` → validate + tests
-- Browser smoke (optional, uses Playwright-core resolved from a sibling install or env):
-  `tests/browser-smoke.mjs` (not part of `npm test`).
+- Browser tests (optional, use Playwright-core resolved from a sibling install or env):
+  `tests/browser-smoke.mjs`, `tests/browser-journey.mjs`, `tests/browser-eastern.mjs`
+  (not part of `npm test`).
 
 ## Directory & ownership
 
@@ -59,7 +60,8 @@ Validation reports source file, field and ID for every error.
 
 - **tiles**: `{ id, name, walkable }` — semantic tiles drawn by presentation.
 - **appearances**: `{ id, name, shape, colors: { primary, secondary, accent, detail } }`.
-  Shapes: `humanoid | quadruped | wolf | small | bird | spirit | construct`.
+  Shapes (`APPEARANCE_SHAPES`): `humanoid | quadruped | wolf | small | bird | spirit |
+  construct | rat | rabbit | deer | boar | tortoise | crawler | imp | sheep | crab | serpent`.
 - **effects**: `{ id, kind, ... }` with reusable kinds:
   - `damage`: `{ min, max, perLevel? }`
   - `heal`: `{ amount, perLevel? }` (self)
@@ -107,6 +109,7 @@ Validation reports source file, field and ID for every error.
 - **quests**: `{ id, name, summary, giverNpcId, turnInNpcId, prerequisites: [questIds],
   objectives: [{ id, type, count, label, targetId?, areaId?, x?, y?, radius?, itemId?, consume? }],
   rewards: [{ type: "xp"|"gold"|"item", amount?, itemId?, quantity? }],
+  completionEffects?: [effectIds],
   offerText: [strings], progressText: [strings], completeText: [strings], turnedInText: [strings] }`.
   - Objective types: `kill` (`targetId` creature), `talk` (`targetId` npc, count 1),
     `fetch` (`itemId`, count, optional `consume: true`), `reach` (`areaId`, `x`, `y`, `radius`,
@@ -114,6 +117,10 @@ Validation reports source file, field and ID for every error.
   - Progress is counted only while the quest is `active`; `fetch` progress is derived from
     current backpack count. Turn-in consumes `fetch` objectives with `consume: true`.
   - Rewards are granted exactly once on turn-in; repeat turn-in is idempotent.
+  - Optional `completionEffects` reference reusable self/player effects (`heal`, `restore_mp`,
+    `grant_item`, `add_gold`, `set_flag`) and run once on turn-in. A content-only
+    `set_flag` effect can open a transition guarded by `requiresFlag` (see validator and
+    systems test).
 - **areas**: `{ id, name, region, safe, theme, levelRange: [min,max], dangerLabel,
   ambientText?, map: [strings], legend: { char: tileId }, spawn: { x, y },
   zones?: { zoneId: { x, y, w, h } },
@@ -129,11 +136,19 @@ Validation reports source file, field and ID for every error.
   used for interior furniture and outdoor benches/wells/barrels). The town of Havenreach is
   44×32 with eight buildings and six enterable interiors (`havenreach_temple`, `_trade`,
   `_forge`, `_inn`, `_guild`, `_bank`).
+  - `theme` must be one of `AREA_THEMES`: `town | farm | meadow | woods | cave | ridge |
+    coast | marsh | harbor | causeway | abyss | interior_wood | interior_temple |
+    interior_forge`. Each theme has a renderer palette/ambient setup and audio ambience.
+  - Bundled semantic tiles include all base terrain plus `dock` (walkable wooden pier /
+    boardwalk) and `coral` (non-walkable reef decoration), both procedurally drawn.
   - Map rows are rectangular; every char must exist in `legend`; legend tiles must resolve.
   - Spawn positions of entities/objects/transitions and target coordinates must be in bounds on
     walkable tiles; spawn zones must be in bounds and contain at least `count` walkable tiles.
   - Safe areas may not contain hostile spawns. Town transitions to unfinished gates are
-    `blocked: true` with `blockedText`, plus guards.
+    `blocked: true` with `blockedText`, plus guards. The East Gate is open to `saltwind_shore`;
+    the South and West gates remain sealed previews. The eastern coast consists of
+    `saltwind_shore`, `tidewash_marsh`, `coral_harbor`, `sunken_causeway`,
+    `tidebound_hollow` and the walk-in `coral_harbor_shrine`.
 - **progression**: `{ maxLevel, xpToNext: [thresholds per level], levelUpFullRestore: true,
   backpackSlots, moveIntervalTicks, deathRespawnArea }` (`xpToNext[level-1]` = XP needed to go
   from `level` to `level+1`; length `maxLevel - 1`).
@@ -206,8 +221,8 @@ Validation reports source file, field and ID for every error.
 
 - Layout: central Canvas viewport, left/bottom event log, right character panel: name/vocation/
   level, HP/MP/XP bars, gold, area + danger label + current objective, target info, action bar
-  (Attack Space, Ability 1, Health Potion 2, Mana Potion 3, Interact E), worn equipment,
-  backpack list, quest tracker. Keyboard + mouse clicks for HUD actions.
+  (Attack Space, Ability 1, Ability 2, Health Potion 3, Mana Potion 4, Interact E, Cycle Target
+  Tab), worn equipment, backpack list, quest tracker. Keyboard + mouse clicks for HUD actions.
 - Controls: arrows/WASD move; Space attack; `1` first ability; `2` second ability (level 3);
   `3` health potion; `4` mana potion; `E` interact/talk/open; `Tab` cycle target; `Esc` close
   modal/help; click creature to target, click inventory item to use/equip, click equipment to
@@ -216,8 +231,10 @@ Validation reports source file, field and ID for every error.
   (buy/sell), defeat overlay with “Wake at Temple”, help/controls, save indicator. No tutorial
   overlay; guard/landmark/signs teach the north road.
 - Renderer: original procedural pixel art only (no external images/fonts/network). Tile size
-  32 px, camera follows player, nearest-neighbor scaling, area themes vary palettes.
-  Creature health bars, target highlight, floating damage/heal numbers, NPC/object labels.
+  32 px, camera follows player, nearest-neighbor scaling, area themes vary palettes, ambient
+  particles and audio beds. Creature health bars, target highlight, floating damage/heal
+  numbers, NPC/object labels. Eastern additions include `crab` and `serpent` creature shapes,
+  `dock`/`coral` tiles, the `boat` prop, five coastal palettes and themed ambience.
 - Save: automatic after area change, combat rewards/level-up, loot, trades, quest events, and
   every 5 s during play; also on `beforeunload`. Title offers Continue when a save exists.
 - Build in Havenreach; prefer clarity and reliability over effects. Defer broad device testing.
@@ -232,6 +249,7 @@ Validation reports source file, field and ID for every error.
 | 3 · Living region | All vocations, neutral/friendly creatures, healing, death/respawn, cave loop | systems tests |
 | 4 · Northern campaign | Level 8 reachable via play, quest chain, Alpha Wolf boss, reward + eastern hint | full headless route test |
 | 5 · Playability | Browser journeys, tuning, readability, polish | browser smoke + human playtest notes |
+| 6 · Eastern coast | Levels 9–16 reachable via play through Saltwind Shore, Tidewash Marsh, Coral Harbor, Sunken Causeway and Tidebound Hollow; Tidebound Hierophant boss | full eastern campaign test for all vocations + browser eastern check |
 
 ## Dispatch notes
 

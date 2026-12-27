@@ -23,6 +23,7 @@ import {
   OBJECTIVE_TYPES,
   REWARD_TYPES,
   CREATURE_SIZES,
+  AREA_THEMES,
 } from "./schema.js";
 
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -540,6 +541,21 @@ export function validateContent(sections) {
         }
       });
     }
+    if (q.completionEffects !== undefined) {
+      if (!Array.isArray(q.completionEffects)) {
+        add("quests", q.id, "completionEffects", "must be an array of effect ids");
+      } else {
+        q.completionEffects.forEach((effId, i) => {
+          const field = `completionEffects[${i}]`;
+          if (ref("quests", effId, "effects", field, q.id)) {
+            const eff = indexes.get("effects")?.get(effId);
+            if (eff && !["heal", "restore_mp", "grant_item", "add_gold", "set_flag"].includes(eff.kind)) {
+              add("quests", q.id, field, "quest completion effects must be self/player effects");
+            }
+          }
+        });
+      }
+    }
     if (!Array.isArray(q.rewards)) {
       add("quests", q.id, "rewards", "must be an array");
     } else {
@@ -586,6 +602,9 @@ export function validateContent(sections) {
     if (!isStr(area.region)) add("areas", id, "region", "must be a non-empty string");
     if (typeof area.safe !== "boolean") add("areas", id, "safe", "must be boolean");
     if (!isStr(area.theme)) add("areas", id, "theme", "must be a non-empty string");
+    else if (!AREA_THEMES.includes(area.theme)) {
+      add("areas", id, "theme", `must be one of ${AREA_THEMES.join(", ")}`);
+    }
     if (!isStr(area.dangerLabel)) add("areas", id, "dangerLabel", "must be a non-empty string");
     if (
       !Array.isArray(area.levelRange) ||

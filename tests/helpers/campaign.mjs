@@ -99,3 +99,200 @@ export function runNorthernCampaign(registry, vocation, { seed = 4242 } = {}) {
     state,
   };
 }
+
+const EASTERN_JUNK = [
+  "rat_tail", "boar_tusk", "wolf_pelt", "wolf_fang", "bat_wing", "cave_moss", "imp_stone",
+  "moonfang_pelt", "glowcap", "crab_claw", "tide_pearl", "kelp_fiber", "wisp_essence",
+  "eel_fang", "barnacle_plate", "leviathan_pearl", "moonfang_charm",
+];
+const OLD_GEAR = [
+  "iron_shortsword", "yew_shortbow", "ash_staff", "bronze_mace", "leather_cuirass",
+  "leather_jerkin", "homespun_robe", "chain_shirt", "round_shield",
+];
+const EASTERN_GEAR = {
+  fighter: ["tideforged_blade", "brineweave_vest"],
+  archer: ["tidecaller_bow", "brineweave_vest"],
+  magician: ["stormglass_staff", "brineweave_vest"],
+  paladin: ["reefbreaker_maul", "guardian_shell_shield", "brineweave_vest"],
+};
+
+export function runEasternCampaign(registry, vocation, { seed = 4242 } = {}) {
+  const north = runNorthernCampaign(registry, vocation, { seed });
+  if (!north.ok) return { ok: false, where: `north: ${north.where}`, vocation, state: north.state };
+  const state = north.state;
+  const d = createDriver(registry, state);
+  const fail = (where, extra = {}) => ({ ok: false, where, vocation, ...extra, state });
+
+  const travel = (transitionId) => {
+    const res = d.goThroughTransition(transitionId);
+    if (!res.ok) return fail(`travel ${transitionId}`, { res });
+    return null;
+  };
+
+  // Return from Moonfang Ridge to Havenreach and take the newly opened East Gate.
+  for (const id of ["to_caves", "to_woods", "to_meadows", "to_farms", "to_town", "east_gate"]) {
+    const err = travel(id);
+    if (err) return err;
+  }
+  if (state.areaId !== "saltwind_shore") return fail("east gate did not reach Saltwind Shore");
+
+  // --- Saltwind Shore: Harborwarden Lysa, Maris' supplies, saltfang crabs ---
+  let talk = d.talkToNpc("harborwarden_lysa");
+  if (!talk.ok) return fail("talk to Harborwarden Lysa", { talk });
+  let res = d.send({ type: "accept_quest", questId: "east_strand" });
+  if (!res.ok) return fail("accept east_strand", { res });
+
+  const sellJunk = (shopId, extra = []) => {
+    for (const itemId of [...EASTERN_JUNK, ...extra]) {
+      const quantity = countItem(state.player, itemId);
+      if (quantity > 0) d.send({ type: "shop_sell", shopId, itemId, quantity });
+    }
+  };
+  const buyUp = (shopId, itemId, target) => {
+    while (countItem(state.player, itemId) < target) {
+      const item = registry.get("items", itemId);
+      if (!item || state.player.gold < item.value) break;
+      if (!d.send({ type: "shop_buy", shopId, itemId, quantity: 1 }).ok) break;
+    }
+  };
+
+  talk = d.talkToNpc("merchant_maris");
+  if (!talk.ok) return fail("talk to Merchant Maris", { talk });
+  sellJunk("saltwind_market");
+  buyUp("saltwind_market", "greater_health_potion", 2);
+  if (vocation === "archer") buyUp("saltwind_market", "arrows", 50);
+  if (vocation === "magician" || vocation === "paladin") buyUp("saltwind_market", "greater_mana_potion", 2);
+
+  let kr = d.killCount("saltfang_crab", 4);
+  if (state.dead && !kr.ok) return fail("died to saltfang crabs", { kr });
+  if (!kr.ok) return fail("kill saltfang crabs", { kr });
+
+  d.talkToNpc("merchant_maris");
+  sellJunk("saltwind_market");
+
+  for (const id of ["to_marsh", "to_harbor"]) {
+    const err = travel(id);
+    if (err) return err;
+  }
+
+  // --- Coral Harbor: turn in on the shore, meet Nerissa, gear up at Calder's ---
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("talk to Tide-Speaker Nerissa", { talk });
+  res = d.send({ type: "complete_quest", questId: "east_strand" });
+  if (!res.ok) return fail("complete east_strand", { res });
+
+  talk = d.talkToNpc("reef_smith_calder");
+  if (!talk.ok) return fail("talk to Reef Smith Calder", { talk });
+  sellJunk("coral_harbor_smith");
+  for (const itemId of EASTERN_GEAR[vocation]) {
+    const item = registry.get("items", itemId);
+    if (!item || state.player.gold < item.value) continue;
+    const bought = d.send({ type: "shop_buy", shopId: "coral_harbor_smith", itemId, quantity: 1 });
+    if (bought.ok) d.send({ type: "equip", itemId });
+  }
+  sellJunk("coral_harbor_smith", OLD_GEAR);
+  buyUp("coral_harbor_smith", "greater_health_potion", 3);
+  if (vocation === "archer") buyUp("coral_harbor_smith", "arrows", 70);
+  if (vocation === "magician" || vocation === "paladin") buyUp("coral_harbor_smith", "greater_mana_potion", 3);
+
+  // --- Tidewash Marsh: lurkers and brine wisps ---
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("talk to Nerissa for east_marsh", { talk });
+  res = d.send({ type: "accept_quest", questId: "east_marsh" });
+  if (!res.ok) return fail("accept east_marsh", { res });
+
+  let err = travel("to_marsh");
+  if (err) return err;
+  kr = d.killCount("tidewash_lurker", 4);
+  if (state.dead && !kr.ok) return fail("died to tidewash lurkers", { kr });
+  if (!kr.ok) return fail("kill tidewash lurkers", { kr });
+  kr = d.killCount("brine_wisp", 3);
+  if (state.dead && !kr.ok) return fail("died to brine wisps", { kr });
+  if (!kr.ok) return fail("kill brine wisps", { kr });
+
+  err = travel("to_harbor");
+  if (err) return err;
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("turn in east_marsh", { talk });
+  res = d.send({ type: "complete_quest", questId: "east_marsh" });
+  if (!res.ok) return fail("complete east_marsh", { res });
+
+  // Restock and pick up the tideglass charm before the causeway.
+  talk = d.talkToNpc("reef_smith_calder");
+  if (!talk.ok) return fail("talk to Calder before causeway", { talk });
+  sellJunk("coral_harbor_smith");
+  const charm = registry.get("items", "tideglass_charm");
+  if (charm && state.player.gold >= charm.value && state.player.equipment.relic !== "tideglass_charm") {
+    if (d.send({ type: "shop_buy", shopId: "coral_harbor_smith", itemId: "tideglass_charm", quantity: 1 }).ok) {
+      d.send({ type: "equip", itemId: "tideglass_charm" });
+      sellJunk("coral_harbor_smith");
+    }
+  }
+  buyUp("coral_harbor_smith", "greater_health_potion", 4);
+  if (vocation === "archer") buyUp("coral_harbor_smith", "arrows", 80);
+  if (vocation === "magician" || vocation === "paladin") buyUp("coral_harbor_smith", "greater_mana_potion", 4);
+
+  // --- Sunken Causeway: break four sunken sentinels and bring back two sigils ---
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("talk to Nerissa for east_causeway", { talk });
+  res = d.send({ type: "accept_quest", questId: "east_causeway" });
+  if (!res.ok) return fail("accept east_causeway", { res });
+
+  err = travel("to_causeway");
+  if (err) return err;
+  kr = d.killCount("sunken_sentinel", 4);
+  if (state.dead && !kr.ok) return fail("died to sunken sentinels", { kr });
+  if (!kr.ok) return fail("kill sunken sentinels", { kr });
+  if (countItem(state.player, "sunken_sigil") < 2) return fail("missing sunken sigils");
+
+  err = travel("to_harbor");
+  if (err) return err;
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("turn in east_causeway", { talk });
+  res = d.send({ type: "complete_quest", questId: "east_causeway" });
+  if (!res.ok) return fail("complete east_causeway", { res });
+
+  // --- Tidebound Hollow: face the Tidebound Hierophant ---
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("talk to Nerissa for east_hierophant", { talk });
+  res = d.send({ type: "accept_quest", questId: "east_hierophant" });
+  if (!res.ok) return fail("accept east_hierophant", { res });
+
+  talk = d.talkToNpc("reef_smith_calder");
+  if (!talk.ok) return fail("talk to Calder before Hollow", { talk });
+  sellJunk("coral_harbor_smith", ["sunken_sigil"]);
+  buyUp("coral_harbor_smith", "greater_health_potion", 5);
+  if (vocation === "archer") buyUp("coral_harbor_smith", "arrows", 90);
+  if (vocation === "magician" || vocation === "paladin") buyUp("coral_harbor_smith", "greater_mana_potion", 5);
+
+  for (const id of ["to_causeway", "to_hollow"]) {
+    const err2 = travel(id);
+    if (err2) return err2;
+  }
+  kr = d.killCount("tidebound_hierophant", 1, { maxTicks: 50000 });
+  if (state.dead && !kr.ok) return fail("died to the Tidebound Hierophant", { kr });
+  if (!kr.ok) return fail("kill the Tidebound Hierophant", { kr });
+
+  for (const id of ["to_causeway", "to_harbor"]) {
+    const err3 = travel(id);
+    if (err3) return err3;
+  }
+  talk = d.talkToNpc("tide_speaker_nerissa");
+  if (!talk.ok) return fail("turn in east_hierophant", { talk });
+  res = d.send({ type: "complete_quest", questId: "east_hierophant" });
+  if (!res.ok) return fail("complete east_hierophant", { res });
+
+  const allTurnedIn = ["east_strand", "east_marsh", "east_causeway", "east_hierophant"].every(
+    (id) => state.quests[id]?.status === "turned_in"
+  );
+  return {
+    ok: allTurnedIn && !state.dead,
+    vocation,
+    level: state.player.level,
+    xp: state.player.xp,
+    gold: state.player.gold,
+    hp: state.player.hp,
+    maxHp: getDerivedStats(registry, state.player).maxHp,
+    state,
+  };
+}

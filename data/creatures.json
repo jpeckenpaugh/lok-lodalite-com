@@ -224,5 +224,158 @@
       "The sheep bleats softly and nudges your hand for grain.",
       "Its wool smells of sun-warmed grass and the meadow beyond the fence."
     ]
+  },
+  {
+    "id": "saltfang_crab",
+    "name": "Saltfang Crab",
+    "appearance": "saltfang_crab",
+    "family": "beast",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "charge",
+    "level": 9,
+    "maxHp": 70,
+    "defense": 3,
+    "xp": 70,
+    "abilities": [
+      "crab_pincer",
+      "crab_surge"
+    ],
+    "lootTable": "crab_loot",
+    "aggroRadius": 3,
+    "leashRadius": 8,
+    "moveCooldownTicks": 3,
+    "size": "normal"
+  },
+  {
+    "id": "tidewash_lurker",
+    "name": "Tidewash Lurker",
+    "appearance": "tidewash_lurker",
+    "family": "beast",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "ambush",
+    "level": 10,
+    "maxHp": 86,
+    "defense": 2,
+    "xp": 95,
+    "abilities": [
+      "lurker_bite",
+      "lurker_spit"
+    ],
+    "lootTable": "lurker_loot",
+    "aggroRadius": 2,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal"
+  },
+  {
+    "id": "brine_wisp",
+    "name": "Brine Wisp",
+    "appearance": "brine_wisp",
+    "family": "spirit",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "ranged",
+    "level": 11,
+    "maxHp": 78,
+    "defense": 1,
+    "xp": 110,
+    "abilities": [
+      "brine_bolt"
+    ],
+    "lootTable": "wisp_loot",
+    "aggroRadius": 4,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal"
+  },
+  {
+    "id": "reef_eel",
+    "name": "Reef Eel",
+    "appearance": "reef_eel",
+    "family": "beast",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "dart",
+    "level": 12,
+    "maxHp": 110,
+    "defense": 2,
+    "xp": 130,
+    "abilities": [
+      "eel_bite",
+      "eel_shock"
+    ],
+    "lootTable": "eel_loot",
+    "aggroRadius": 3,
+    "leashRadius": 8,
+    "moveCooldownTicks": 2,
+    "size": "normal"
+  },
+  {
+    "id": "sunken_sentinel",
+    "name": "Sunken Sentinel",
+    "appearance": "sunken_sentinel",
+    "family": "construct",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "charge",
+    "level": 13,
+    "maxHp": 150,
+    "defense": 5,
+    "xp": 190,
+    "abilities": [
+      "sentinel_slam",
+      "sentinel_charge"
+    ],
+    "lootTable": "sentinel_loot",
+    "aggroRadius": 3,
+    "leashRadius": 7,
+    "moveCooldownTicks": 3,
+    "size": "normal"
+  },
+  {
+    "id": "tidebound_hierophant",
+    "name": "Tidebound Hierophant",
+    "appearance": "tidebound_hierophant",
+    "family": "spirit",
+    "disposition": "hostile",
+    "behavior": "territorial",
+    "tactic": "boss",
+    "level": 16,
+    "maxHp": 640,
+    "defense": 5,
+    "xp": 1250,
+    "abilities": [
+      "hierophant_crush",
+      "hierophant_bolt",
+      "hierophant_wave"
+    ],
+    "lootTable": "hierophant_loot",
+    "aggroRadius": 5,
+    "leashRadius": 14,
+    "moveCooldownTicks": 2,
+    "size": "large"
+  },
+  {
+    "id": "tide_otter",
+    "name": "Tide Otter",
+    "appearance": "tide_otter",
+    "family": "animal",
+    "disposition": "friendly",
+    "behavior": "wanderer",
+    "level": 2,
+    "maxHp": 14,
+    "defense": 0,
+    "xp": 0,
+    "abilities": [],
+    "aggroRadius": 0,
+    "leashRadius": 5,
+    "moveCooldownTicks": 3,
+    "size": "small",
+    "talkLines": [
+      "The tide otter rolls onto its back and chitters happily, showing a smooth sea-glass pebble.",
+      "\"North past the docks, the marsh paths flood at high tide. Watch for bubbles in the still pools.\""
+    ]
   }
 ]

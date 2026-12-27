@@ -416,5 +416,159 @@
       "accent": "#c9a45c",
       "detail": "#e0b88c"
     }
+  },
+  {
+    "id": "saltfang_crab",
+    "name": "Saltfang Crab",
+    "shape": "crab",
+    "colors": {
+      "primary": "#c9573f",
+      "secondary": "#8f3a2e",
+      "accent": "#f2c36b",
+      "detail": "#2a1a16"
+    }
+  },
+  {
+    "id": "tidewash_lurker",
+    "name": "Tidewash Lurker",
+    "shape": "serpent",
+    "colors": {
+      "primary": "#4f7a5a",
+      "secondary": "#2d4b3c",
+      "accent": "#c9d68f",
+      "detail": "#f2c14e"
+    }
+  },
+  {
+    "id": "brine_wisp",
+    "name": "Brine Wisp",
+    "shape": "spirit",
+    "colors": {
+      "primary": "#7fc7db",
+      "secondary": "#3c6f8f",
+      "accent": "#e6fbff",
+      "detail": "#ffffff"
+    }
+  },
+  {
+    "id": "reef_eel",
+    "name": "Reef Eel",
+    "shape": "serpent",
+    "colors": {
+      "primary": "#3f78a8",
+      "secondary": "#22405f",
+      "accent": "#e8d36b",
+      "detail": "#f2e66b"
+    }
+  },
+  {
+    "id": "sunken_sentinel",
+    "name": "Sunken Sentinel",
+    "shape": "construct",
+    "colors": {
+      "primary": "#8a8d84",
+      "secondary": "#4a5148",
+      "accent": "#6fd6c9",
+      "detail": "#e8d36b"
+    }
+  },
+  {
+    "id": "tidebound_hierophant",
+    "name": "Tidebound Hierophant",
+    "shape": "serpent",
+    "colors": {
+      "primary": "#2f5f7a",
+      "secondary": "#173244",
+      "accent": "#e0b45c",
+      "detail": "#8ff2ee"
+    }
+  },
+  {
+    "id": "tide_otter",
+    "name": "Tide Otter",
+    "shape": "small",
+    "colors": {
+      "primary": "#8a6b4f",
+      "secondary": "#4f3828",
+      "accent": "#d9c4a0",
+      "detail": "#f4e8d4"
+    }
+  },
+  {
+    "id": "npc_tidewarden",
+    "name": "Tidewarden",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#3f6f7a",
+      "secondary": "#223e47",
+      "accent": "#e0b45c",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_sea_merchant",
+    "name": "Sea Merchant",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#2f7a78",
+      "secondary": "#1f4a4a",
+      "accent": "#f2c36b",
+      "detail": "#e7c39c"
+    }
+  },
+  {
+    "id": "npc_tide_speaker",
+    "name": "Tide-Speaker",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#58a6a0",
+      "secondary": "#2a5f6f",
+      "accent": "#f2e6c8",
+      "detail": "#bfe0dc"
+    }
+  },
+  {
+    "id": "npc_tide_priest",
+    "name": "Tide Priest",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#d8e6df",
+      "secondary": "#5f8fa0",
+      "accent": "#e6d8a0",
+      "detail": "#cfe0dc"
+    }
+  },
+  {
+    "id": "npc_reef_smith",
+    "name": "Reef Smith",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#5f6b70",
+      "secondary": "#2f363a",
+      "accent": "#e06a4a",
+      "detail": "#c9a68a"
+    }
+  },
+  {
+    "id": "npc_boatman",
+    "name": "Boatman",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#6b5a46",
+      "secondary": "#3f332a",
+      "accent": "#c9a45c",
+      "detail": "#d9b08c"
+    }
+  },
+  {
+    "id": "npc_shell_singer",
+    "name": "Shell-Singer",
+    "shape": "humanoid",
+    "colors": {
+      "primary": "#7f5fa8",
+      "secondary": "#3a2f5f",
+      "accent": "#8ff2ee",
+      "detail": "#cfd8e8"
+    }
   }
 ]

@@ -39,6 +39,8 @@ export const APPEARANCE_SHAPES = [
   "crawler",
   "imp",
   "sheep",
+  "crab",
+  "serpent",
 ];
 
 export const ITEM_TYPES = [
@@ -111,8 +113,25 @@ export const PROP_TYPES = [
   "stump",
   "mushroom",
   "bedroll",
+  "boat",
 ];
 export const CREATURE_TACTICS = ["swarm", "charge", "pack", "dart", "ambush", "ranged", "boss"];
+export const AREA_THEMES = [
+  "town",
+  "farm",
+  "meadow",
+  "woods",
+  "cave",
+  "ridge",
+  "coast",
+  "marsh",
+  "harbor",
+  "causeway",
+  "abyss",
+  "interior_wood",
+  "interior_temple",
+  "interior_forge",
+];
 export const NPC_MOTIONS = ["idle", "working", "seated", "pacing", "praying", "reading", "playing"];
 export const OBJECTIVE_TYPES = ["kill", "talk", "fetch", "reach", "interact"];
 export const REWARD_TYPES = ["xp", "gold", "item"];

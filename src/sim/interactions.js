@@ -120,7 +120,10 @@ export function buildNpcInteraction(state, registry, npc, talkEvents = []) {
     actions.push({ id: "open_shop", shopId: shop.id, label: `Browse ${shop.name}` });
   }
   if (npc.role === "temple") {
-    actions.push({ id: "heal", npcId: npc.id, label: "Rest at the Dawn altar (full heal)" });
+    const label = npc.id === "tide_sister_mira"
+      ? "Rest at the Tide shrine (full heal)"
+      : "Rest at the Dawn altar (full heal)";
+    actions.push({ id: "heal", npcId: npc.id, label });
   }
   // De-duplicate actions by id + questId/shopId.
   const seen = new Set();

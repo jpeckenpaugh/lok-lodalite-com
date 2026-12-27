@@ -208,6 +208,11 @@ export function createAudio() {
       woods: { noiseFreq: 480, noiseType: "bandpass", noiseVol: 0.03, drone: [82, 123], droneVol: 0.014 },
       cave: { noiseFreq: 140, noiseType: "lowpass", noiseVol: 0.045, drone: [55, 82.5], droneVol: 0.02 },
       ridge: { noiseFreq: 900, noiseType: "bandpass", noiseVol: 0.032, drone: [65, 98], droneVol: 0.016 },
+      coast: { noiseFreq: 560, noiseType: "bandpass", noiseVol: 0.028, drone: [98, 147], droneVol: 0.01 },
+      marsh: { noiseFreq: 380, noiseType: "lowpass", noiseVol: 0.022, drone: [73.5, 110], droneVol: 0.012 },
+      harbor: { noiseFreq: 320, noiseType: "lowpass", noiseVol: 0.018, drone: [110, 165], droneVol: 0.011 },
+      causeway: { noiseFreq: 640, noiseType: "bandpass", noiseVol: 0.034, drone: [61.5, 92.5], droneVol: 0.017 },
+      abyss: { noiseFreq: 120, noiseType: "lowpass", noiseVol: 0.052, drone: [41, 61.5], droneVol: 0.024 },
     };
     const p = presets[theme] || presets.town;
     const gain = ctx.createGain();

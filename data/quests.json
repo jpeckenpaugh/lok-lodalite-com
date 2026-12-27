@@ -23,12 +23,22 @@
       }
     ],
     "rewards": [
-      { "type": "xp", "amount": 70 },
-      { "type": "gold", "amount": 15 },
-      { "type": "item", "itemId": "health_potion", "quantity": 1 }
+      {
+        "type": "xp",
+        "amount": 70
+      },
+      {
+        "type": "gold",
+        "amount": 15
+      },
+      {
+        "type": "item",
+        "itemId": "health_potion",
+        "quantity": 1
+      }
     ],
     "offerText": [
-      "The farms beyond the north gate have a rat problem — big ones, bold enough to steal grain from the storehouse.",
+      "The farms beyond the north gate have a rat problem \u2014 big ones, bold enough to steal grain from the storehouse.",
       "Head north, find Shepherd Ilse, and clear four of the vermin. Then come back and report to me."
     ],
     "progressText": [
@@ -50,7 +60,9 @@
     "summary": "Ranger Tamsin asks you to thin the grey wolf pack prowling the Whispering Woods and find the cave mouth.",
     "giverNpcId": "ranger_tamsin",
     "turnInNpcId": "ranger_tamsin",
-    "prerequisites": ["q1_north_road"],
+    "prerequisites": [
+      "q1_north_road"
+    ],
     "objectives": [
       {
         "id": "drive_wolves",
@@ -61,13 +73,27 @@
       }
     ],
     "rewards": [
-      { "type": "xp", "amount": 120 },
-      { "type": "gold", "amount": 20 },
-      { "type": "item", "itemId": "health_potion", "quantity": 1 },
-      { "type": "item", "itemId": "arrows", "quantity": 10 }
+      {
+        "type": "xp",
+        "amount": 120
+      },
+      {
+        "type": "gold",
+        "amount": 20
+      },
+      {
+        "type": "item",
+        "itemId": "health_potion",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "arrows",
+        "quantity": 10
+      }
     ],
     "offerText": [
-      "Listen — the wolves have started ranging right up to the trail. Four of them prowling at once is no accident.",
+      "Listen \u2014 the wolves have started ranging right up to the trail. Four of them prowling at once is no accident.",
       "Thin them out. When the pack scatters, follow the stone markers east to the cave mouth in the rock face."
     ],
     "progressText": [
@@ -75,7 +101,7 @@
       "When the woods are safer, look for the cave mouth at the northeast edge of the map."
     ],
     "completeText": [
-      "The trail sounds different already. Keep your eyes open in the dark — the way to Blackroot Caves is marked on the old signs."
+      "The trail sounds different already. Keep your eyes open in the dark \u2014 the way to Blackroot Caves is marked on the old signs."
     ],
     "turnedInText": [
       "The cave mouth is northeast of here. Blackroot Caves run deep; find the stranded miner if you can. He went in chasing a glow and never came back out."
@@ -87,7 +113,9 @@
     "summary": "A stranded miner in Blackroot Caves needs the crawlers cleared from the north tunnel and two glowcaps recovered.",
     "giverNpcId": "miner_bram",
     "turnInNpcId": "miner_bram",
-    "prerequisites": ["q2_whispering_wolves"],
+    "prerequisites": [
+      "q2_whispering_wolves"
+    ],
     "objectives": [
       {
         "id": "clear_crawlers",
@@ -106,13 +134,23 @@
       }
     ],
     "rewards": [
-      { "type": "xp", "amount": 190 },
-      { "type": "gold", "amount": 30 },
-      { "type": "item", "itemId": "health_potion", "quantity": 1 }
+      {
+        "type": "xp",
+        "amount": 190
+      },
+      {
+        "type": "gold",
+        "amount": 30
+      },
+      {
+        "type": "item",
+        "itemId": "health_potion",
+        "quantity": 1
+      }
     ],
     "offerText": [
       "Those crawlers took my lantern and I'm not going near their nests without it.",
-      "Clear four crawlers and bring me two glowcaps — they grow thick on the crawler nests. Maybe then I can see straight."
+      "Clear four crawlers and bring me two glowcaps \u2014 they grow thick on the crawler nests. Maybe then I can see straight."
     ],
     "progressText": [
       "Crawlers skitter along the dark passages. Watch your step and keep to the lantern light.",
@@ -120,10 +158,10 @@
     ],
     "completeText": [
       "My lantern! And not a scratch on it. You've got a steadier nerve than most.",
-      "The north tunnel opens onto Moonfang Ridge. Warden Corwin keeps a fire up there — tell her Bram sent you."
+      "The north tunnel opens onto Moonfang Ridge. Warden Corwin keeps a fire up there \u2014 tell her Bram sent you."
     ],
     "turnedInText": [
-      "I'll find my way back to Havenreach now. North through the tunnel is Moonfang Ridge — be careful, the alpha wolf rules that ridge."
+      "I'll find my way back to Havenreach now. North through the tunnel is Moonfang Ridge \u2014 be careful, the alpha wolf rules that ridge."
     ]
   },
   {
@@ -132,7 +170,9 @@
     "summary": "Warden Corwin asks you to end the Alpha Wolf's reign on Moonfang Ridge.",
     "giverNpcId": "warden_corwin",
     "turnInNpcId": "warden_corwin",
-    "prerequisites": ["q3_blackroot_miner"],
+    "prerequisites": [
+      "q3_blackroot_miner"
+    ],
     "objectives": [
       {
         "id": "slay_alpha",
@@ -143,9 +183,19 @@
       }
     ],
     "rewards": [
-      { "type": "xp", "amount": 320 },
-      { "type": "gold", "amount": 60 },
-      { "type": "item", "itemId": "moonfang_charm", "quantity": 1 }
+      {
+        "type": "xp",
+        "amount": 320
+      },
+      {
+        "type": "gold",
+        "amount": 60
+      },
+      {
+        "type": "item",
+        "itemId": "moonfang_charm",
+        "quantity": 1
+      }
     ],
     "offerText": [
       "The alpha wolf has hunted this ridge since before the town walls were raised. Every night its howl pulls the pack closer to the farms.",
@@ -155,11 +205,236 @@
       "The alpha circles the old standing stones on the northern high ground. Let it come to you, then strike when it lunges."
     ],
     "completeText": [
-      "It's done. The ridge is quiet for the first time in years — you have my thanks, and the town's.",
-      "Strange thing, though. With the northern road safe, traders are already asking about the eastern coast. They say the tide gates will open before long, and the sea-folk have been seen near the old harbor."
+      "It's done. The ridge is quiet for the first time in years \u2014 you have my thanks, and the town's.",
+      "Strange thing, though. With the northern road safe, the watch has opened the East Gate to the eastern coast. The sea-folk of Saltwind Shore and Coral Harbor will be glad of a steady blade."
     ],
     "turnedInText": [
-      "Wear that charm well. When the eastern tide gates open, you'll want to be first on the road — I hear the coast is full of wonders."
+      "Wear that charm well. The East Gate is open \u2014 follow the cobbles east out of Havenreach to Saltwind Shore, and hear what the sea-folk need."
+    ]
+  },
+  {
+    "id": "east_strand",
+    "name": "Salt on the Wind",
+    "summary": "Harborwarden Lysa asks you to clear saltfang crabs from the shore and find Tide-Speaker Nerissa in Coral Harbor.",
+    "giverNpcId": "harborwarden_lysa",
+    "turnInNpcId": "tide_speaker_nerissa",
+    "prerequisites": [
+      "q4_moonfang_alpha"
+    ],
+    "objectives": [
+      {
+        "id": "clear_crabs",
+        "type": "kill",
+        "targetId": "saltfang_crab",
+        "count": 4,
+        "label": "Clear saltfang crabs from Saltwind Shore"
+      },
+      {
+        "id": "meet_nerissa",
+        "type": "talk",
+        "targetId": "tide_speaker_nerissa",
+        "count": 1,
+        "label": "Find Tide-Speaker Nerissa in Coral Harbor"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 420
+      },
+      {
+        "type": "gold",
+        "amount": 45
+      },
+      {
+        "type": "item",
+        "itemId": "greater_health_potion",
+        "quantity": 2
+      }
+    ],
+    "offerText": [
+      "Saltfang crabs have been tearing up our drying racks along the shore. Four of them should teach the rest to keep to the rocks.",
+      "When the beach is quieter, follow the marsh track north-east to Coral Harbor and find Tide-Speaker Nerissa. She's been expecting word from the mainland."
+    ],
+    "progressText": [
+      "The saltfang crabs nest along the western and eastern sands. Watch their claws \u2014 they snap hard when cornered.",
+      "Then take the north trail through Tidewash Marsh to Coral Harbor."
+    ],
+    "completeText": [
+      "So the mainland finally sent someone with steady hands. The crabs have been a nuisance all season.",
+      "Welcome to Coral Harbor, traveler. There is older trouble in the marsh and beneath the causeway \u2014 but first, rest and prepare."
+    ],
+    "turnedInText": [
+      "The shore is quieter already. Coral Harbor owes you a warm meal and a dry bunk."
+    ]
+  },
+  {
+    "id": "east_marsh",
+    "name": "Brine and Bubbles",
+    "summary": "Tide-Speaker Nerissa asks you to thin the lurkers and brine wisps haunting Tidewash Marsh.",
+    "giverNpcId": "tide_speaker_nerissa",
+    "turnInNpcId": "tide_speaker_nerissa",
+    "prerequisites": [
+      "east_strand"
+    ],
+    "objectives": [
+      {
+        "id": "clear_lurkers",
+        "type": "kill",
+        "targetId": "tidewash_lurker",
+        "count": 4,
+        "label": "Clear tidewash lurkers from the marsh"
+      },
+      {
+        "id": "clear_wisps",
+        "type": "kill",
+        "targetId": "brine_wisp",
+        "count": 3,
+        "label": "Scatter brine wisps from the channels"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 600
+      },
+      {
+        "type": "gold",
+        "amount": 65
+      },
+      {
+        "type": "item",
+        "itemId": "greater_health_potion",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "arrows",
+        "quantity": 20
+      }
+    ],
+    "offerText": [
+      "The marsh trails grow perilous after dusk. Lurkers snap from the still pools and brine wisps drift over the eastern channels.",
+      "Clear four lurkers and scatter three wisps. The ferryman Odell keeps a camp by the trail if you need a landmark."
+    ],
+    "progressText": [
+      "Tidewash lurkers lie low in the pools off the boardwalk. Brine wisps float over the eastern pools and cast from range."
+    ],
+    "completeText": [
+      "The marsh breathes easier. With the wisps gone, the old causeway is safe enough to cross \u2014 and that is where our trouble truly begins."
+    ],
+    "turnedInText": [
+      "The boardwalk is safer for the fishers already."
+    ]
+  },
+  {
+    "id": "east_causeway",
+    "name": "The Drowned Causeway",
+    "summary": "Tide-Speaker Nerissa asks you to break the sunken sentinels on the old causeway and recover two sunken sigils.",
+    "giverNpcId": "tide_speaker_nerissa",
+    "turnInNpcId": "tide_speaker_nerissa",
+    "prerequisites": [
+      "east_marsh"
+    ],
+    "objectives": [
+      {
+        "id": "break_sentinels",
+        "type": "kill",
+        "targetId": "sunken_sentinel",
+        "count": 4,
+        "label": "Break the sunken sentinels guarding the causeway"
+      },
+      {
+        "id": "gather_sigils",
+        "type": "fetch",
+        "itemId": "sunken_sigil",
+        "count": 2,
+        "consume": true,
+        "label": "Recover sunken sigils from the sentinels"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 850
+      },
+      {
+        "type": "gold",
+        "amount": 90
+      },
+      {
+        "type": "item",
+        "itemId": "greater_mana_potion",
+        "quantity": 1
+      },
+      {
+        "type": "item",
+        "itemId": "greater_health_potion",
+        "quantity": 1
+      }
+    ],
+    "offerText": [
+      "East of the harbor, the old stone causeway has risen from the water. Sunken sentinels patrol its broken spans and carry the sigils that once sealed the Hollow.",
+      "Break four sentinels and bring me two of their sigils. They will open the way across the ridge to the tidebound shrine."
+    ],
+    "progressText": [
+      "The sentinels guard the stone platforms along the causeway. Each should still carry a tidal sigil in its chest.",
+      "Take the eastern road out of Coral Harbor and cross the causeway. Reef eels prowl the flooded channels."
+    ],
+    "completeText": [
+      "Two sigils, still humming with old tide-magic. The way to the Hollow is open.",
+      "Beyond the causeway lies the Tidebound Hollow. Something has awakened in the old shrine \u2014 a Hierophant of the drowned court."
+    ],
+    "turnedInText": [
+      "The causeway's sentinels will not rise again soon."
+    ]
+  },
+  {
+    "id": "east_hierophant",
+    "name": "The Tidebound Hierophant",
+    "summary": "Tide-Speaker Nerissa asks you to face the Tidebound Hierophant in the Hollow and end its storm.",
+    "giverNpcId": "tide_speaker_nerissa",
+    "turnInNpcId": "tide_speaker_nerissa",
+    "prerequisites": [
+      "east_causeway"
+    ],
+    "objectives": [
+      {
+        "id": "slay_hierophant",
+        "type": "kill",
+        "targetId": "tidebound_hierophant",
+        "count": 1,
+        "label": "Defeat the Tidebound Hierophant in the Hollow"
+      }
+    ],
+    "rewards": [
+      {
+        "type": "xp",
+        "amount": 1200
+      },
+      {
+        "type": "gold",
+        "amount": 160
+      },
+      {
+        "type": "item",
+        "itemId": "heart_of_the_tide",
+        "quantity": 1
+      }
+    ],
+    "offerText": [
+      "The sunken sigils confirm what the shell-singers feared: the Tidebound Hierophant has woken in the shrine beyond the causeway.",
+      "It will not stop at the Hollow. End it, and the eastern coast will finally be safe for the harbor folk."
+    ],
+    "progressText": [
+      "Follow the causeway north to the Tidebound Hollow and enter the ring of standing coral. The Hierophant is strongest when it howls \u2014 keep moving."
+    ],
+    "completeText": [
+      "The sea is quiet. You have done what the harbor could not \u2014 the Tidebound Hierophant is fallen.",
+      "Take this Heart of the Tide. When the western fairy woods open, the coast's singers will have a new verse to carry there."
+    ],
+    "turnedInText": [
+      "The tide bells are ringing across Coral Harbor in thanks. The eastern coast belongs to the living again."
     ]
   }
 ]

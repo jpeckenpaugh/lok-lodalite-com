@@ -129,8 +129,8 @@
         "y": 15,
         "lines": [
           "HAVENREACH \u2014 MARKET SQUARE. North gate: Silverbrook Farms and the northern road.",
-          "North lane, west to east: Temple of the Dawn (healing), Havenreach Guildhall, Tobin's Trading Post (supplies), Bank of Havenreach.",
-          "South side: The Silver Stag inn west of the square, Hagar's Forge east of it. East, South and West gates are sealed by order of the watch."
+          "East gate: open to Saltwind Shore and Coral Harbor via the tide road. South and West gates remain sealed.",
+          "North lane: Temple of the Dawn, Guildhall, Tobin's Trading Post, Bank of Havenreach. South side: The Silver Stag, Hagar's Forge."
         ]
       },
       {
@@ -158,12 +158,12 @@
       {
         "id": "east_gate_sign",
         "type": "sign",
-        "name": "East Gate Notice",
+        "name": "East Gate Banner",
         "x": 41,
         "y": 17,
         "lines": [
-          "EAST GATE \u2014 Closed by order of the watch while the coastal levees are inspected.",
-          "The eastern coast and its tide markets await a later expedition."
+          "EAST GATE \u2014 Open to Saltwind Shore. Follow the cobbles east through the gate to the coast.",
+          "Tidewash Marsh and Coral Harbor lie beyond. The watch warns travelers to mind the crabs and the high tide."
         ]
       },
       {
@@ -214,13 +214,11 @@
         "id": "east_gate",
         "x": 43,
         "y": 16,
-        "label": "East Gate \u2014 Sealed",
-        "blocked": true,
-        "blockedText": "The East Gate is sealed while the coastal levees are inspected. The eastern coast awaits a later expedition.",
+        "label": "East Gate \u2014 Saltwind Shore",
         "target": {
-          "area": "havenreach",
-          "x": 41,
-          "y": 16
+          "area": "saltwind_shore",
+          "x": 3,
+          "y": 12
         }
       },
       {
@@ -3153,6 +3151,1408 @@
           "area": "moonfang_ridge",
           "x": 31,
           "y": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "saltwind_shore",
+    "name": "Saltwind Shore",
+    "region": "east",
+    "safe": false,
+    "theme": "coast",
+    "levelRange": [
+      9,
+      10
+    ],
+    "dangerLabel": "Moderate \u2014 saltfang crabs",
+    "ambientText": "Salt wind rolls in off a bright green sea. A weathered watch-house overlooks the pier and drying racks.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTTT",
+      "T.......T.........T=........T........T",
+      "T.TTT....T.........=.........T.....TTT",
+      "T.TT......T........=T.........T....TTT",
+      "TT................L=LT.........T.....T",
+      "T.T....WWWWWWW.....=..T..............T",
+      "T..T...WWWWWWW.....=...T..WWWWWW.T...T",
+      "T...T..WWWWWWW.....=....T.WWWWWW..T..T",
+      "T.TTTT.WWWWWWW.T..L=L.....WWWWWW...TTT",
+      "T......WWWWWWW..T..=......WWWWWW....TT",
+      "T......T.....LSSSSSSSSSSSL.T.........T",
+      "T.......T.....SSSSSSSSSSS...T........T",
+      "==============SSSSSSSSSSS....T.....T.T",
+      "T.........T...SSSSSSSSSSS.....T.....TT",
+      "TT...x.....T.LSBBxSSSSSxSL...........T",
+      "T...........T.......d.T..........x...T",
+      "T............T......dx.T.............T",
+      "T.TT..........T.....d...x.........T.TT",
+      "T..............T....dxx..T.........T.T",
+      "ssssssssssssssssssssdsssssssssssssssss",
+      "ssssssssssssssssssssdssssssssssxssssss",
+      "ssssssssssssssssssssdsssssssssssssxsss",
+      "ssssssssssssssssssssdsssssssssssssssss",
+      "~~~~~~~~~~~~~~~~~~~~d~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "s": "sand",
+      "~": "water",
+      "d": "dock",
+      "T": "tree",
+      "R": "rock",
+      "c": "coral",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 3,
+      "y": 12
+    },
+    "zones": {
+      "crab_west": {
+        "x": 2,
+        "y": 14,
+        "w": 7,
+        "h": 5
+      },
+      "crab_east": {
+        "x": 26,
+        "y": 14,
+        "w": 8,
+        "h": 5
+      },
+      "otter_shore": {
+        "x": 25,
+        "y": 20,
+        "w": 5,
+        "h": 2
+      }
+    },
+    "spawns": [
+      {
+        "id": "west_crabs",
+        "zone": "crab_west",
+        "creature": "saltfang_crab",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "east_crabs",
+        "zone": "crab_east",
+        "creature": "saltfang_crab",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "otter",
+        "zone": "otter_shore",
+        "creature": "tide_otter",
+        "count": 1,
+        "respawnTicks": 900
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "harborwarden_lysa",
+        "x": 10,
+        "y": 10
+      },
+      {
+        "npcId": "merchant_maris",
+        "x": 14,
+        "y": 13
+      }
+    ],
+    "objects": [
+      {
+        "id": "saltwind_sign",
+        "type": "sign",
+        "name": "Saltwind Shore Marker",
+        "x": 4,
+        "y": 13,
+        "lines": [
+          "SALTWIND SHORE \u2014 West: Havenreach. North: Tidewash Marsh and Coral Harbor.",
+          "Harborwarden Lysa keeps the watch by the old watch-house. Maris trades supplies by the market plaza. Docks south."
+        ]
+      },
+      {
+        "id": "saltwind_chest",
+        "type": "chest",
+        "name": "Dockhand's Chest",
+        "x": 33,
+        "y": 12,
+        "lootTable": "saltwind_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "shore_boat_0",
+        "type": "boat",
+        "x": 31,
+        "y": 20
+      },
+      {
+        "id": "shore_crate_1",
+        "type": "crate",
+        "x": 21,
+        "y": 18
+      },
+      {
+        "id": "shore_barrel_2",
+        "type": "barrel",
+        "x": 22,
+        "y": 18
+      },
+      {
+        "id": "shore_crate_3",
+        "type": "crate",
+        "x": 21,
+        "y": 16
+      },
+      {
+        "id": "shore_cart_4",
+        "type": "cart",
+        "x": 5,
+        "y": 14
+      },
+      {
+        "id": "shore_bench_5",
+        "type": "bench",
+        "x": 17,
+        "y": 14
+      },
+      {
+        "id": "shore_planter_6",
+        "type": "planter",
+        "x": 23,
+        "y": 14
+      },
+      {
+        "id": "shore_barrel_7",
+        "type": "barrel",
+        "x": 24,
+        "y": 17
+      },
+      {
+        "id": "shore_mushroom_8",
+        "type": "mushroom",
+        "x": 33,
+        "y": 15
+      },
+      {
+        "id": "shore_log_9",
+        "type": "log",
+        "x": 34,
+        "y": 21
+      }
+    ],
+    "buildings": [
+      {
+        "id": "watch_house",
+        "name": "Saltwind Watch",
+        "style": "guild",
+        "x": 7,
+        "y": 5,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 10,
+          "y": 9
+        },
+        "roof": "#3f7f86"
+      },
+      {
+        "id": "drying_house",
+        "name": "Drying House",
+        "style": "house",
+        "x": 26,
+        "y": 6,
+        "w": 6,
+        "h": 4,
+        "door": {
+          "x": 28,
+          "y": 9
+        },
+        "roof": "#c96a5a"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_town",
+        "x": 0,
+        "y": 12,
+        "label": "West \u2014 Havenreach",
+        "target": {
+          "area": "havenreach",
+          "x": 41,
+          "y": 16
+        }
+      },
+      {
+        "id": "to_marsh",
+        "x": 19,
+        "y": 0,
+        "label": "North \u2014 Tidewash Marsh",
+        "target": {
+          "area": "tidewash_marsh",
+          "x": 19,
+          "y": 24
+        }
+      }
+    ]
+  },
+  {
+    "id": "tidewash_marsh",
+    "name": "Tidewash Marsh",
+    "region": "east",
+    "safe": false,
+    "theme": "marsh",
+    "levelRange": [
+      10,
+      12
+    ],
+    "dangerLabel": "High \u2014 lurkers and brine wisps",
+    "ambientText": "Reeds whisper over shallow pools. Wooden boardwalks creak above the tide, and pale lights drift down the channels.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT=TTTTTTT",
+      "T..T...T...T...T...T...T...T..=T...T.T",
+      "T...........T...T...T...T...T.=.T.TTTT",
+      "TT,,,,,,.T...T...T...T...T...T=..TT..T",
+      "T.T,,,,,..T...T.T.T...T...T.~~d~~.T..T",
+      "T.,,,,,,...TTT.T...T.......T~dd~~..T.T",
+      "T.,,,,,,....T...T.......T...~d~~~...TT",
+      "TT...T...T...T...T..........dd~~~T...T",
+      "T.T...T...T...T...T.........=.T...TT.T",
+      "T.TT...T...T..xT...T.......T=........T",
+      "T...~~~~~~~~T...T.....T.....=...,,,,.T",
+      "TT..~~~~~~~~.T...T.........==T..,,,,.T",
+      "T.T.~~~~~~~~..T~~~~~.......=..T.,,,,.T",
+      "T...~~~~~~~~...~~~~~...T.===....,,,,.T",
+      "T...~~~~~~~~...~~~~~T...T=..T...,x,T.T",
+      "TT.............~~~~~.T.==d~~~~~~.....T",
+      "T.T....xx.........T.x.T=.~~~~~~~.TT..T",
+      "T.T................T.===.~~~~~~~...T.T",
+      "T..T........,,,,,...T=...~~~~~~~....TT",
+      "TT..........,,,,,..===..x............T",
+      "T.T.........,,,,,.T=...x.x......x....T",
+      "T..T.x.T....,,,,,..=....x..........T.T",
+      "T...T...T..........=....T...T...T...TT",
+      "TTT.TT...T...T..x..=.T...T...T...T...T",
+      "T.T...T...T...T....=..T...T...T...T..T",
+      "TTTTTTTTTTTTTTTTTTT=TTTTTTTTTTTTTTTTTT"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "s": "sand",
+      "~": "water",
+      "d": "dock",
+      "T": "tree",
+      "R": "rock",
+      "c": "coral",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 19,
+      "y": 24
+    },
+    "zones": {
+      "lurker_pools": {
+        "x": 3,
+        "y": 13,
+        "w": 13,
+        "h": 8
+      },
+      "wisp_channels": {
+        "x": 20,
+        "y": 5,
+        "w": 7,
+        "h": 8
+      },
+      "marsh_crabs": {
+        "x": 27,
+        "y": 17,
+        "w": 8,
+        "h": 5
+      }
+    },
+    "spawns": [
+      {
+        "id": "marsh_lurkers",
+        "zone": "lurker_pools",
+        "creature": "tidewash_lurker",
+        "count": 4,
+        "respawnTicks": 380
+      },
+      {
+        "id": "marsh_wisps",
+        "zone": "wisp_channels",
+        "creature": "brine_wisp",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "marsh_crabs",
+        "zone": "marsh_crabs",
+        "creature": "saltfang_crab",
+        "count": 2,
+        "respawnTicks": 420
+      }
+    ],
+    "npcs": [
+      {
+        "npcId": "ferryman_odell",
+        "x": 25,
+        "y": 21
+      }
+    ],
+    "objects": [
+      {
+        "id": "marsh_sign",
+        "type": "sign",
+        "name": "Marsh Trail Sign",
+        "x": 20,
+        "y": 23,
+        "lines": [
+          "TIDEWASH MARSH \u2014 South: Saltwind Shore. North-east: Coral Harbor.",
+          "Stay on the boardwalk where the tide pools gather. Lurkers lie still in the reeds; brine wisps drift over the channels."
+        ]
+      },
+      {
+        "id": "marsh_chest",
+        "type": "chest",
+        "name": "Ferryman's Cache",
+        "x": 34,
+        "y": 21,
+        "lootTable": "marsh_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "marsh_tent_0",
+        "type": "tent",
+        "x": 23,
+        "y": 20
+      },
+      {
+        "id": "marsh_campfire_1",
+        "type": "campfire",
+        "x": 24,
+        "y": 21
+      },
+      {
+        "id": "marsh_log_2",
+        "type": "log",
+        "x": 25,
+        "y": 20
+      },
+      {
+        "id": "marsh_crate_3",
+        "type": "crate",
+        "x": 24,
+        "y": 19
+      },
+      {
+        "id": "marsh_stump_4",
+        "type": "stump",
+        "x": 20,
+        "y": 16
+      },
+      {
+        "id": "marsh_mushroom_5",
+        "type": "mushroom",
+        "x": 7,
+        "y": 16
+      },
+      {
+        "id": "marsh_mushroom_6",
+        "type": "mushroom",
+        "x": 8,
+        "y": 16
+      },
+      {
+        "id": "marsh_mushroom_7",
+        "type": "mushroom",
+        "x": 14,
+        "y": 9
+      },
+      {
+        "id": "marsh_log_8",
+        "type": "log",
+        "x": 33,
+        "y": 14
+      },
+      {
+        "id": "marsh_stump_9",
+        "type": "stump",
+        "x": 5,
+        "y": 21
+      },
+      {
+        "id": "marsh_mushroom_10",
+        "type": "mushroom",
+        "x": 32,
+        "y": 20
+      },
+      {
+        "id": "marsh_bench_11",
+        "type": "bench",
+        "x": 16,
+        "y": 23
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_shore",
+        "x": 19,
+        "y": 25,
+        "label": "South \u2014 Saltwind Shore",
+        "target": {
+          "area": "saltwind_shore",
+          "x": 19,
+          "y": 1
+        }
+      },
+      {
+        "id": "to_harbor",
+        "x": 30,
+        "y": 0,
+        "label": "North-east \u2014 Coral Harbor",
+        "target": {
+          "area": "coral_harbor",
+          "x": 20,
+          "y": 24
+        }
+      }
+    ]
+  },
+  {
+    "id": "coral_harbor",
+    "name": "Coral Harbor",
+    "region": "east",
+    "safe": true,
+    "theme": "harbor",
+    "levelRange": [
+      12,
+      14
+    ],
+    "dangerLabel": "Safe \u2014 harbor wardens keep the peace",
+    "ambientText": "Tide bells chime over the harbor. Sea-folk trade along coral piers while boats knock gently against the docks.",
+    "map": [
+      "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+      "T.T.........T.........T.........T......T",
+      "T.TT.........T.........T.....T...T..TT.T",
+      "T.T.T......T.WWWWWWW....T.....T...T....T",
+      "T...WWWWWWW.TWWWWWWW...WWWWWW..........T",
+      "T...WWWWWWW..WWWWWWW...WWWWWW........T.T",
+      "T...WWWWWWW..WWWWWWW...WWWWWW........T.T",
+      "T...WWWWWWW..WWWDWWW...WWWWWW..WWWWWW.TT",
+      "T...WWWWWWW.....=......WWWWWW..WWWWWWT.T",
+      "T.TT...=.......x=x..T...x=x....WWWWWW..T",
+      "TT.....=...T....=....T...=...x.WWWWWW..T",
+      "T.T....=....T...=.....T..=.....WWWWWW..T",
+      "T..T...==L=======xxL.x...=........=....T",
+      "T......=......LSSSSSSSSSSSSL......=....T",
+      "T.............SSBBSSSSSSSBBS==L====L====",
+      "T.............SSSSSSSSSSSSSSsscssscssssT",
+      "T.TT..........SSSSSSSSSSSSSS~~~~~~~~~c.T",
+      "T.............SSSSSSSOOSSSSS~~~~~~~~~~TT",
+      "T...........x.SSSSSSSOOSSSSS~~~~~~~~~~.T",
+      "T.........T...SSSSSSSSSSSSSS~c~~~~~~~~.T",
+      "TT.........T..SSSSSSSSSSSSSS~~~~~~~~~~.T",
+      "T.Tx........c.SSSSSSSSSSxxSS~~~~~~~~~~TT",
+      "T..c.c........LSSSSSSSSxxSSLc~~~~~~~~c.T",
+      "TsssssssssssssssssssdsssssssssssssscsssT",
+      "~~~~~~~~~~~~~~~~~~~~d~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~d~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~d~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "s": "sand",
+      "~": "water",
+      "d": "dock",
+      "T": "tree",
+      "R": "rock",
+      "c": "coral",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 20,
+      "y": 24
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "tide_speaker_nerissa",
+        "x": 20,
+        "y": 16
+      },
+      {
+        "npcId": "reef_smith_calder",
+        "x": 25,
+        "y": 9
+      },
+      {
+        "npcId": "shell_singer_lyric",
+        "x": 25,
+        "y": 18
+      }
+    ],
+    "objects": [
+      {
+        "id": "harbor_notice",
+        "type": "sign",
+        "name": "Coral Harbor Board",
+        "x": 20,
+        "y": 21,
+        "lines": [
+          "CORAL HARBOR \u2014 South pier: Tidewash Marsh. East tide road: Sunken Causeway.",
+          "Shrine of the Tides north of the square: Tide-Sister Mira heals the weary. Calder's Reef Forge south-east of the shrine lanes. Tide-Speaker Nerissa keeps the harbor watch."
+        ]
+      },
+      {
+        "id": "harbor_chest",
+        "type": "chest",
+        "name": "Tide-Singer's Cache",
+        "x": 33,
+        "y": 15,
+        "lootTable": "harbor_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "harbor_boat_0",
+        "type": "boat",
+        "x": 24,
+        "y": 22
+      },
+      {
+        "id": "harbor_crate_1",
+        "type": "crate",
+        "x": 24,
+        "y": 21
+      },
+      {
+        "id": "harbor_barrel_2",
+        "type": "barrel",
+        "x": 25,
+        "y": 21
+      },
+      {
+        "id": "harbor_crate_3",
+        "type": "crate",
+        "x": 21,
+        "y": 12
+      },
+      {
+        "id": "harbor_anvil_4",
+        "type": "anvil",
+        "x": 24,
+        "y": 9
+      },
+      {
+        "id": "harbor_forge_5",
+        "type": "forge",
+        "x": 26,
+        "y": 9
+      },
+      {
+        "id": "harbor_barrel_6",
+        "type": "barrel",
+        "x": 29,
+        "y": 10
+      },
+      {
+        "id": "harbor_planter_7",
+        "type": "planter",
+        "x": 17,
+        "y": 12
+      },
+      {
+        "id": "harbor_planter_8",
+        "type": "planter",
+        "x": 18,
+        "y": 12
+      },
+      {
+        "id": "harbor_bench_9",
+        "type": "bench",
+        "x": 23,
+        "y": 22
+      },
+      {
+        "id": "harbor_well_10",
+        "type": "well",
+        "x": 12,
+        "y": 18
+      },
+      {
+        "id": "harbor_cart_11",
+        "type": "cart",
+        "x": 3,
+        "y": 21
+      },
+      {
+        "id": "harbor_banner_12",
+        "type": "banner",
+        "x": 15,
+        "y": 9
+      },
+      {
+        "id": "harbor_banner_13",
+        "type": "banner",
+        "x": 17,
+        "y": 9
+      }
+    ],
+    "buildings": [
+      {
+        "id": "tides_rest",
+        "name": "The Tide's Rest",
+        "style": "inn",
+        "x": 4,
+        "y": 4,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 7,
+          "y": 8
+        },
+        "roof": "#c96a5a"
+      },
+      {
+        "id": "tide_shrine",
+        "name": "Shrine of the Tides",
+        "style": "temple",
+        "x": 13,
+        "y": 3,
+        "w": 7,
+        "h": 5,
+        "door": {
+          "x": 16,
+          "y": 7
+        },
+        "roof": "#3f7f9a"
+      },
+      {
+        "id": "reef_forge",
+        "name": "Reef Forge",
+        "style": "forge",
+        "x": 23,
+        "y": 4,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 25,
+          "y": 8
+        },
+        "roof": "#4a5a68"
+      },
+      {
+        "id": "harbor_market",
+        "name": "Harbor Market",
+        "style": "trade",
+        "x": 31,
+        "y": 7,
+        "w": 6,
+        "h": 5,
+        "door": {
+          "x": 34,
+          "y": 11
+        },
+        "roof": "#3f8f8a"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_marsh",
+        "x": 20,
+        "y": 26,
+        "label": "South \u2014 Tidewash Marsh",
+        "target": {
+          "area": "tidewash_marsh",
+          "x": 30,
+          "y": 1
+        }
+      },
+      {
+        "id": "to_causeway",
+        "x": 39,
+        "y": 14,
+        "label": "East \u2014 Sunken Causeway",
+        "target": {
+          "area": "sunken_causeway",
+          "x": 3,
+          "y": 14
+        }
+      },
+      {
+        "id": "door_shrine",
+        "x": 16,
+        "y": 7,
+        "label": "Enter the Shrine of the Tides",
+        "target": {
+          "area": "coral_harbor_shrine",
+          "x": 15,
+          "y": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "sunken_causeway",
+    "name": "Sunken Causeway",
+    "region": "east",
+    "safe": false,
+    "theme": "causeway",
+    "levelRange": [
+      14,
+      15
+    ],
+    "dangerLabel": "High \u2014 drowned sentinels and reef eels",
+    "ambientText": "Broken stone spans cross a restless tide. Barnacled guardians stand where the old seals once kept watch.",
+    "map": [
+      "~~~~~~~~~~~~~~~~~~~=~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~c~~",
+      "~~c~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~~",
+      "~~~SxSSSSSS~~c~~~~SSS~c~~~~SSxSSSSS~~~",
+      "~~~SSSSSSSS~~~~~~~SSS~~~~~~SSSSSSSS~c~",
+      "~~~SSSSSSSSY~~c~c~SSS~~~~cYSSSSSSSS~~~",
+      "~~~xSSSSSSS~~~~~~~SSS~~~~~~SSSSSSSS~~~",
+      "~~~~~~d~~~~~~~~~~~xSx~~~~~~~~~d~~~~~~~",
+      "~SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS~",
+      "=SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS~",
+      "~SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS~",
+      "~~~~~~~d~~~c~~~~~~~~~~~~~~~~~d~~~~~~~~",
+      "~~~~~~~d~~~~~~~~~~~~~~~~~~~~~d~~~~~~~~",
+      "~~~~SSSSSxS~~~~~~~~~~~~~~~SSSSSSSS~~~~",
+      "~~~~SSSSSSS~~~~~~~~~~~~~~~SSSSSSSS~~~~",
+      "~~~~SSSSSSY~~~~~~~~~~~~~~~SSSSSSYS~~c~",
+      "~~~~SxSSSSS~~~~c~~~~~~~~~~SSSSSSSS~~~~",
+      "~~c~~~~~~~~~~~~~~~~~~~~c~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~c~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~c~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "s": "sand",
+      "~": "water",
+      "d": "dock",
+      "T": "tree",
+      "R": "rock",
+      "c": "coral",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 3,
+      "y": 14
+    },
+    "zones": {
+      "sentinel_west": {
+        "x": 3,
+        "y": 8,
+        "w": 8,
+        "h": 4
+      },
+      "sentinel_east": {
+        "x": 27,
+        "y": 8,
+        "w": 8,
+        "h": 4
+      },
+      "eel_platform": {
+        "x": 4,
+        "y": 18,
+        "w": 7,
+        "h": 4
+      },
+      "wisp_platform": {
+        "x": 26,
+        "y": 18,
+        "w": 8,
+        "h": 4
+      }
+    },
+    "spawns": [
+      {
+        "id": "sentinels_west",
+        "zone": "sentinel_west",
+        "creature": "sunken_sentinel",
+        "count": 2,
+        "respawnTicks": 420
+      },
+      {
+        "id": "sentinels_east",
+        "zone": "sentinel_east",
+        "creature": "sunken_sentinel",
+        "count": 2,
+        "respawnTicks": 420
+      },
+      {
+        "id": "reef_eels",
+        "zone": "eel_platform",
+        "creature": "reef_eel",
+        "count": 3,
+        "respawnTicks": 380
+      },
+      {
+        "id": "causeway_wisps",
+        "zone": "wisp_platform",
+        "creature": "brine_wisp",
+        "count": 2,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [],
+    "objects": [
+      {
+        "id": "causeway_sign",
+        "type": "sign",
+        "name": "Causeway Marker",
+        "x": 5,
+        "y": 13,
+        "lines": [
+          "SUNKEN CAUSEWAY \u2014 West: Coral Harbor. North: Tidebound Hollow.",
+          "The old stone spans rise from the tide. Sentinels patrol the side platforms; reef eels and brine wisps haunt the flooded courts."
+        ]
+      },
+      {
+        "id": "causeway_chest",
+        "type": "chest",
+        "name": "Drowned Offering Box",
+        "x": 24,
+        "y": 15,
+        "lootTable": "causeway_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "causeway_statue_0",
+        "type": "statue",
+        "x": 18,
+        "y": 12
+      },
+      {
+        "id": "causeway_statue_1",
+        "type": "statue",
+        "x": 20,
+        "y": 12
+      },
+      {
+        "id": "causeway_banner_2",
+        "type": "banner",
+        "x": 4,
+        "y": 8
+      },
+      {
+        "id": "causeway_banner_3",
+        "type": "banner",
+        "x": 29,
+        "y": 8
+      },
+      {
+        "id": "causeway_crate_4",
+        "type": "crate",
+        "x": 5,
+        "y": 21
+      },
+      {
+        "id": "causeway_barrel_5",
+        "type": "barrel",
+        "x": 9,
+        "y": 18
+      },
+      {
+        "id": "causeway_statue_6",
+        "type": "statue",
+        "x": 3,
+        "y": 11
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_harbor",
+        "x": 0,
+        "y": 14,
+        "label": "West \u2014 Coral Harbor",
+        "target": {
+          "area": "coral_harbor",
+          "x": 37,
+          "y": 14
+        }
+      },
+      {
+        "id": "to_hollow",
+        "x": 19,
+        "y": 0,
+        "label": "North \u2014 Tidebound Hollow",
+        "target": {
+          "area": "tidebound_hollow",
+          "x": 18,
+          "y": 22
+        }
+      }
+    ]
+  },
+  {
+    "id": "tidebound_hollow",
+    "name": "Tidebound Hollow",
+    "region": "east",
+    "safe": false,
+    "theme": "abyss",
+    "levelRange": [
+      15,
+      16
+    ],
+    "dangerLabel": "Extreme \u2014 the Tidebound Hierophant",
+    "ambientText": "Black water circles a ring of standing coral. Old tide-runes glow beneath the stones, and something vast coils in the deep.",
+    "map": [
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~YY~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~cSHSSSSSSSSSSHSc~~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~YSSSSSSSSSSSSSSSSY~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~~SSSSSSSSSSSSSSSS~~~~~~~~~~",
+      "~~~~~~~~~~cSHSxSSSSSSSxHSc~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~YSY~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~SSS~~~~~~~~~~~~~~~~",
+      "~~SSSSSS~~~~~~~~~SSS~~~~~~~~SSSSS~~~",
+      "~~SSSSSS~~~~~~~~~SSS~~~~~~~~SSSSS~~~",
+      "~~SSSSSSdddddddddSSSddddddddSSSSS~~~",
+      "~~SSSSSS~~~~~~~~~SSS~~~~~~~~SSSSS~~~",
+      "~~SSSSSS~~~~~~~~SxSSSS~~~~~~SSSSS~~~",
+      "~~~~~~~~~~~~~~~~SSSxxS~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~xSSSSS~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~=~~~~~~~~~~~~~~~~~",
+      "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    ],
+    "legend": {
+      ".": "grass",
+      ",": "meadow",
+      "=": "path",
+      "S": "stone_floor",
+      "s": "sand",
+      "~": "water",
+      "d": "dock",
+      "T": "tree",
+      "R": "rock",
+      "c": "coral",
+      "W": "roof",
+      "D": "doorway",
+      "O": "fountain",
+      "L": "lamp",
+      "B": "stall",
+      "x": "prop_slot",
+      "H": "monolith",
+      "Y": "crystal"
+    },
+    "spawn": {
+      "x": 18,
+      "y": 22
+    },
+    "zones": {
+      "hierophant_altar": {
+        "x": 11,
+        "y": 5,
+        "w": 14,
+        "h": 7
+      },
+      "hollow_eels": {
+        "x": 2,
+        "y": 17,
+        "w": 6,
+        "h": 5
+      },
+      "hollow_wisps": {
+        "x": 28,
+        "y": 17,
+        "w": 5,
+        "h": 5
+      }
+    },
+    "spawns": [
+      {
+        "id": "hierophant",
+        "zone": "hierophant_altar",
+        "creature": "tidebound_hierophant",
+        "count": 1,
+        "unique": true
+      },
+      {
+        "id": "hollow_eels",
+        "zone": "hollow_eels",
+        "creature": "reef_eel",
+        "count": 2,
+        "respawnTicks": 380
+      },
+      {
+        "id": "hollow_wisps",
+        "zone": "hollow_wisps",
+        "creature": "brine_wisp",
+        "count": 2,
+        "respawnTicks": 380
+      }
+    ],
+    "npcs": [],
+    "objects": [
+      {
+        "id": "hollow_sign",
+        "type": "sign",
+        "name": "Hollow Warning Stone",
+        "x": 20,
+        "y": 21,
+        "lines": [
+          "TIDEBOUND HOLLOW \u2014 South: Sunken Causeway.",
+          "The Hierophant's storm sleeps beneath the standing coral. When it howls, do not stand still."
+        ]
+      },
+      {
+        "id": "hollow_chest",
+        "type": "chest",
+        "name": "Offering of the Deep",
+        "x": 30,
+        "y": 19,
+        "lootTable": "hollow_chest_loot"
+      }
+    ],
+    "props": [
+      {
+        "id": "hollow_banner_0",
+        "type": "banner",
+        "x": 14,
+        "y": 12
+      },
+      {
+        "id": "hollow_banner_1",
+        "type": "banner",
+        "x": 22,
+        "y": 12
+      },
+      {
+        "id": "hollow_statue_2",
+        "type": "statue",
+        "x": 17,
+        "y": 21
+      },
+      {
+        "id": "hollow_crate_3",
+        "type": "crate",
+        "x": 20,
+        "y": 22
+      },
+      {
+        "id": "hollow_barrel_4",
+        "type": "barrel",
+        "x": 16,
+        "y": 23
+      },
+      {
+        "id": "hollow_campfire_5",
+        "type": "campfire",
+        "x": 19,
+        "y": 22
+      }
+    ],
+    "transitions": [
+      {
+        "id": "to_causeway",
+        "x": 18,
+        "y": 24,
+        "label": "South \u2014 Sunken Causeway",
+        "target": {
+          "area": "sunken_causeway",
+          "x": 19,
+          "y": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "coral_harbor_shrine",
+    "name": "Shrine of the Tides",
+    "region": "east",
+    "safe": true,
+    "theme": "interior_temple",
+    "levelRange": [
+      12,
+      14
+    ],
+    "dangerLabel": "Safe \u2014 interior",
+    "ambientText": "Salt-stained stone and drifting blue candlelight. The tide bell hangs silent above the altar.",
+    "map": [
+      "##############################",
+      "#SSSSSSSSSxSSSSSSSSxSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSSSSSSSSSSSSSSS#",
+      "#SSSSSSSSxSSSSSSSSSSxSSSSSSSS#",
+      "#SSSSSSSxSSSxSSxSSxSSSxSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSxxxxSSCSxxxxSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSxxxxSSCSxxxxSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSxSSSSSSCSSSSSSxSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "#SSSSSSSSSSSSSSCSSSSSSSSSSSSS#",
+      "###############D##############"
+    ],
+    "legend": {
+      "#": "interior_wall",
+      "S": "stone_floor",
+      "C": "carpet",
+      "x": "prop_slot",
+      "D": "doorway"
+    },
+    "spawn": {
+      "x": 15,
+      "y": 14
+    },
+    "zones": {},
+    "spawns": [],
+    "npcs": [
+      {
+        "npcId": "tide_sister_mira",
+        "x": 15,
+        "y": 5
+      }
+    ],
+    "objects": [],
+    "props": [
+      {
+        "id": "shrine_altar_0",
+        "type": "altar",
+        "x": 15,
+        "y": 4
+      },
+      {
+        "id": "shrine_candle_stand_1",
+        "type": "candle_stand",
+        "x": 12,
+        "y": 4
+      },
+      {
+        "id": "shrine_candle_stand_2",
+        "type": "candle_stand",
+        "x": 18,
+        "y": 4
+      },
+      {
+        "id": "shrine_statue_3",
+        "type": "statue",
+        "x": 9,
+        "y": 3
+      },
+      {
+        "id": "shrine_statue_4",
+        "type": "statue",
+        "x": 20,
+        "y": 3
+      },
+      {
+        "id": "shrine_banner_5",
+        "type": "banner",
+        "x": 10,
+        "y": 1
+      },
+      {
+        "id": "shrine_banner_6",
+        "type": "banner",
+        "x": 19,
+        "y": 1
+      },
+      {
+        "id": "shrine_pew_7",
+        "type": "pew",
+        "x": 9,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_8",
+        "type": "pew",
+        "x": 10,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_9",
+        "type": "pew",
+        "x": 11,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_10",
+        "type": "pew",
+        "x": 12,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_11",
+        "type": "pew",
+        "x": 17,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_12",
+        "type": "pew",
+        "x": 18,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_13",
+        "type": "pew",
+        "x": 19,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_14",
+        "type": "pew",
+        "x": 20,
+        "y": 8
+      },
+      {
+        "id": "shrine_pew_15",
+        "type": "pew",
+        "x": 9,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_16",
+        "type": "pew",
+        "x": 10,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_17",
+        "type": "pew",
+        "x": 11,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_18",
+        "type": "pew",
+        "x": 12,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_19",
+        "type": "pew",
+        "x": 17,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_20",
+        "type": "pew",
+        "x": 18,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_21",
+        "type": "pew",
+        "x": 19,
+        "y": 10
+      },
+      {
+        "id": "shrine_pew_22",
+        "type": "pew",
+        "x": 20,
+        "y": 10
+      },
+      {
+        "id": "shrine_plant_23",
+        "type": "plant",
+        "x": 22,
+        "y": 13
+      },
+      {
+        "id": "shrine_plant_24",
+        "type": "plant",
+        "x": 8,
+        "y": 13
+      },
+      {
+        "id": "shrine_candle_stand_25",
+        "type": "candle_stand",
+        "x": 22,
+        "y": 4
+      },
+      {
+        "id": "shrine_candle_stand_26",
+        "type": "candle_stand",
+        "x": 8,
+        "y": 4
+      }
+    ],
+    "transitions": [
+      {
+        "id": "exit_shrine",
+        "x": 15,
+        "y": 17,
+        "label": "Exit to Coral Harbor",
+        "target": {
+          "area": "coral_harbor",
+          "x": 16,
+          "y": 8
         }
       }
     ]

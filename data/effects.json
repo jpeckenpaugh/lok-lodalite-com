@@ -113,5 +113,77 @@
     "min": 10,
     "max": 14,
     "perLevel": 3
+  },
+  {
+    "id": "crab_pincer_damage",
+    "kind": "damage",
+    "min": 6,
+    "max": 10
+  },
+  {
+    "id": "crab_surge_damage",
+    "kind": "damage",
+    "min": 8,
+    "max": 12
+  },
+  {
+    "id": "lurker_bite_damage",
+    "kind": "damage",
+    "min": 9,
+    "max": 13
+  },
+  {
+    "id": "lurker_spit_damage",
+    "kind": "damage",
+    "min": 7,
+    "max": 10
+  },
+  {
+    "id": "brine_bolt_damage",
+    "kind": "damage",
+    "min": 10,
+    "max": 14
+  },
+  {
+    "id": "eel_bite_damage",
+    "kind": "damage",
+    "min": 11,
+    "max": 15
+  },
+  {
+    "id": "eel_shock_damage",
+    "kind": "damage",
+    "min": 9,
+    "max": 13
+  },
+  {
+    "id": "sentinel_slam_damage",
+    "kind": "damage",
+    "min": 12,
+    "max": 17
+  },
+  {
+    "id": "sentinel_charge_damage",
+    "kind": "damage",
+    "min": 14,
+    "max": 20
+  },
+  {
+    "id": "hierophant_bolt_damage",
+    "kind": "damage",
+    "min": 14,
+    "max": 19
+  },
+  {
+    "id": "hierophant_wave_damage",
+    "kind": "damage",
+    "min": 18,
+    "max": 25
+  },
+  {
+    "id": "hierophant_crush_damage",
+    "kind": "damage",
+    "min": 20,
+    "max": 28
   }
 ]

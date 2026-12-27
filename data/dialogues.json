@@ -37,8 +37,8 @@
   {
     "id": "dialogue_guard_borin",
     "lines": [
-      "East gate is sealed while the coastal levees are checked.",
-      "When it opens, the tide-folk and salt markets of the eastern shore will be a day's walk that way."
+      "East gate's open now. The tide road leads down to Saltwind Shore and the sea-folk's harbor.",
+      "Follow the cobbles east, then the lantern posts north past the marsh. Mind the crabs \u2014 they're bolder than they look."
     ]
   },
   {
@@ -132,7 +132,7 @@
     "id": "dialogue_clerk_sylvie",
     "lines": [
       "Tobin keeps us busy sorting potions, arrows and traveler's odds and ends. He buys pelts, tusks and tails too \u2014 fair rates, no haggling.",
-      "The northern traders still murmur about the eastern coast. Tobin says when the tide gates open, Havenreach's market will double in a season."
+      "The eastern coast is open now that the East Gate stands unbarred. Tobin says sea-trade from Coral Harbor will double Havenreach's market in a season."
     ]
   },
   {
@@ -152,8 +152,8 @@
   {
     "id": "dialogue_traveler_garrick",
     "lines": [
-      "I carried letters up from the coast before the tide gates closed. You can smell salt on the east wind some mornings.",
-      "The watch keeps the other gates sealed for now. When they open, I'd wager the first road east will be paved in sea-trade and old songs."
+      "I carried letters up from Saltwind Shore before the East Gate opened. You can smell salt on the east wind some mornings.",
+      "Now the East Gate stands open and sea-folk trade at Coral Harbor. The south and west gates stay sealed, though \u2014 no telling when those roads will clear."
     ]
   },
   {
@@ -174,7 +174,7 @@
     "id": "dialogue_banker_quill",
     "lines": [
       "Coin is safest where the ledgers are kept. We hold merchant accounts here, though a traveling adventurer need only keep their purse close.",
-      "When the eastern tide gates open, this bank will need a second vault. Sea-trade caravans are already asking about the north road's safety."
+      "With the East Gate open, this bank will need a second vault. Sea-trade caravans from Coral Harbor are already asking about the north road's safety."
     ]
   },
   {
@@ -214,6 +214,58 @@
       "Warden Corwin's fire is the only warm thing on this ridge. The rest is wind, stone, and the old monoliths.",
       "The Alpha Wolf hunts the standing stones north of camp. Watch its shoulders \u2014 when it coils low, it's about to lunge. Don't stand still.",
       "When it drops low and howls, it fights harder. Put your back to open ground and keep a potion in reach."
+    ]
+  },
+  {
+    "id": "dialogue_harborwarden_lysa",
+    "lines": [
+      "Welcome to Saltwind Shore. The East Gate stays open now that the north road is quiet, and the sea-folk of Coral Harbor have sent word.",
+      "Saltfang crabs have been raiding our drying racks along the beach. Clear four of them, then follow the marsh trail north-east to Coral Harbor and find Tide-Speaker Nerissa.",
+      "Maris keeps the market stall by the plaza \u2014 potions, arrows, and fair coin for crab claws and pearls."
+    ]
+  },
+  {
+    "id": "dialogue_merchant_maris",
+    "lines": [
+      "Tidegoods for tide roads: greater potions, arrows, and fair prices. What do you need?",
+      "The deeper you go, the better the salvage \u2014 and the sharper the claws. Sell me what you haul back."
+    ]
+  },
+  {
+    "id": "dialogue_tide_speaker_nerissa",
+    "lines": [
+      "The sea remembers every traveler who listens. I am Nerissa, Tide-Speaker of Coral Harbor.",
+      "The tidewash marsh is stirring, the old causeway has begun to rise, and something ancient sings under the Hollow. We will need a steady blade.",
+      "Rest at the Shrine of the Tides \u2014 Tide-Sister Mira tends the wounded there. Calder's forge can fit you with tideforged gear."
+    ]
+  },
+  {
+    "id": "dialogue_tide_sister_mira",
+    "lines": [
+      "The tides bring every wound back to shore eventually. Rest here; the shrine asks no coin of the weary.",
+      "May the deep water keep you calm and the dawn keep you warm, traveler."
+    ]
+  },
+  {
+    "id": "dialogue_reef_smith_calder",
+    "lines": [
+      "Tideforged blades hold an edge through salt and storm. Take a look \u2014 if your purse is light, bring me pearls and barnacle plates.",
+      "Paladin or not, a good shield is worth its weight in coral. Ask and I'll show you what's on the rack."
+    ]
+  },
+  {
+    "id": "dialogue_ferryman_odell",
+    "lines": [
+      "The old boardwalks are safe if you mind the missing planks. The lurkers keep to the still pools and only strike when you're near.",
+      "Brine wisps drift over the eastern channels and throw sea-light from range. Close the distance fast or bring a shield-bearer.",
+      "Coral Harbor lies north past the channels. Follow the lantern posts and you can't miss the tide bells."
+    ]
+  },
+  {
+    "id": "dialogue_shell_singer_lyric",
+    "lines": [
+      "I sing the harbor's oldest songs \u2014 of drowned bells, of the Tidebound Hierophant beneath the hollow, and of the fairies who dance in the western woods.",
+      "When you've laid the Hierophant's storm to rest, come back and I'll write a verse with your name in it."
     ]
   }
 ]

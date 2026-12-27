@@ -123,7 +123,7 @@ export function applyDamage(state, registry, opts) {
   return 0;
 }
 
-function applySelfEffects(state, registry, player, sourceId, sourceName, abilityName, effects, eventsSink) {
+export function applyPlayerEffects(state, registry, player, sourceId, sourceName, abilityName, effects, eventsSink) {
   let anyApplied = false;
   for (const effectId of effects) {
     const effect = registry.get("effects", effectId);
@@ -213,7 +213,7 @@ export function applyPlayerAbilityEffects(state, registry, ability, targetEntity
         targetEntity,
       });
     } else {
-      applySelfEffects(state, registry, player, sourceId, sourceName, ability.name, [effectId], null);
+      applyPlayerEffects(state, registry, player, sourceId, sourceName, ability.name, [effectId], null);
     }
   }
 }

@@ -135,9 +135,6 @@ export function createHud({ root, registry, onAction }) {
   function nextHint(state) {
     const active = getActiveQuests(state, registry);
     if (active.length > 0) return "";
-    if (state.quests?.q4_moonfang_alpha?.status === "turned_in") {
-      return "The northern road is safe. The eastern coast waits beyond the tide gates.";
-    }
     for (const quest of registry.all("quests")) {
       if (getQuestStatus(state, registry, quest.id) !== "available") continue;
       const npc = registry.get("npcs", quest.giverNpcId);
@@ -149,6 +146,12 @@ export function createHud({ root, registry, onAction }) {
         }
       }
       return `Speak with ${npc?.name || "the quest giver"} in ${areaName} to take on “${quest.name}”.`;
+    }
+    if (state.quests?.east_hierophant?.status === "turned_in") {
+      return "The eastern coast is at peace. The western fairy woods remain sealed for now.";
+    }
+    if (state.quests?.q4_moonfang_alpha?.status === "turned_in") {
+      return "The northern road is safe. The East Gate is open to Saltwind Shore and the eastern coast.";
     }
     return "Explore Havenreach and look for a way north.";
   }

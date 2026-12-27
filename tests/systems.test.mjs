@@ -31,6 +31,7 @@ import {
 import { createDriver } from "./helpers/driver.mjs";
 import { createAreaRuntime } from "../src/world/areas.js";
 import { interactWithObject } from "../src/sim/interactions.js";
+import { buildRegistry } from "../src/content/schema.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const registry = loadRegistryFromDisk(root);
@@ -522,21 +523,54 @@ test("restoring a dead save wakes at the temple; missing content is reported", (
   assert.equal(corrupt.ok, false);
 });
 
-test("blocked gates report a message and do not teleport", () => {
+test("east gate opens to Saltwind Shore; south and west gates stay blocked", () => {
   const state = createGame(registry, { seed: 14, vocation: "fighter" });
   const d = createDriver(registry, state);
-  // Walk to east gate (34,12) on the road; guard is at 32,12 but path exists around.
-  const res = d.goThroughTransition("east_gate");
-  assert.equal(res.ok, false);
+  const east = d.goThroughTransition("east_gate");
+  assert.equal(east.ok, true);
+  assert.equal(state.areaId, "saltwind_shore");
+  const back = d.goThroughTransition("to_town");
+  assert.equal(back.ok, true);
   assert.equal(state.areaId, "havenreach");
-  assert.ok(d.events.some((e) => e.type === "transition_blocked" && /East Gate/.test(e.text)));
-  // West/south also blocked.
+  // West/south remain sealed previews.
   d.goThroughTransition("south_gate");
   d.goThroughTransition("west_gate");
   assert.equal(state.areaId, "havenreach");
-  assert.ok(d.events.filter((e) => e.type === "transition_blocked").length >= 3);
+  const blocked = d.events.filter((e) => e.type === "transition_blocked");
+  assert.ok(blocked.length >= 2);
+  assert.ok(blocked.every((e) => !/East Gate/.test(e.text)));
 });
 
+test("quest completionEffects can set a flag that opens a flagged transition", () => {
+  const sections = JSON.parse(JSON.stringify(registry.sections));
+  sections.effects.push({ id: "test_open_east_gate", kind: "set_flag", flag: "east_gate_open", value: true });
+  sections.quests.find((q) => q.id === "q1_north_road").completionEffects = ["test_open_east_gate"];
+  const town = sections.areas.find((a) => a.id === "havenreach");
+  const eastGate = town.transitions.find((t) => t.id === "east_gate");
+  eastGate.requiresFlag = "east_gate_open";
+  const reg = buildRegistry(sections);
+  const state = createGame(reg, { seed: 77, vocation: "fighter" });
+  const d = createDriver(reg, state);
+
+  // Flag-gated transition blocks travel before the quest is turned in.
+  const blocked = d.goThroughTransition("east_gate");
+  assert.equal(blocked.ok, false);
+  assert.equal(state.areaId, "havenreach");
+  assert.ok(d.events.some((e) => e.type === "transition_blocked" && e.transitionId === "east_gate"));
+
+  const talk = d.talkToNpc("captain_orla");
+  assert.equal(talk.ok, true);
+  d.send({ type: "accept_quest", questId: "q1_north_road" });
+  state.quests.q1_north_road.progress.talk_ilse = 1;
+  state.quests.q1_north_road.progress.clear_rats = 4;
+  const res = d.send({ type: "complete_quest", questId: "q1_north_road" });
+  assert.equal(res.ok, true);
+  assert.equal(state.flags.east_gate_open, true);
+
+  const open = d.goThroughTransition("east_gate");
+  assert.equal(open.ok, true);
+  assert.equal(state.areaId, "saltwind_shore");
+});
 test("friendly creature can be greeted and cannot be targeted; smith upgrades work end-to-end", () => {
   // Friendly creature fixture (Old Tortoise) adjacent to the player.
   const state = createGame(registry, { seed: 21, vocation: "fighter" });

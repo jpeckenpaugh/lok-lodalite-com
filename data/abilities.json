@@ -239,5 +239,161 @@
     "effects": [
       "dawn_smite_damage"
     ]
+  },
+  {
+    "id": "crab_pincer",
+    "name": "Pincer Snap",
+    "description": "A saltfang crab clamps down with its pincers.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1500,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "crab_pincer_damage"
+    ]
+  },
+  {
+    "id": "crab_surge",
+    "name": "Tidal Surge",
+    "description": "The crab scuttles forward in a rush of claws.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3600,
+    "windupMs": 550,
+    "manaCost": 0,
+    "effects": [
+      "crab_surge_damage"
+    ]
+  },
+  {
+    "id": "lurker_bite",
+    "name": "Marsh Lurker Bite",
+    "description": "A toothy lunge from the shallows.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1500,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "lurker_bite_damage"
+    ]
+  },
+  {
+    "id": "lurker_spit",
+    "name": "Brine Spit",
+    "description": "The lurker spits stinging brine from range.",
+    "target": "enemy",
+    "rangeTiles": 3,
+    "cooldownMs": 2600,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "lurker_spit_damage"
+    ]
+  },
+  {
+    "id": "brine_bolt",
+    "name": "Brine Bolt",
+    "description": "A stinging bolt of sea-light.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2300,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "brine_bolt_damage"
+    ]
+  },
+  {
+    "id": "eel_bite",
+    "name": "Reef Eel Bite",
+    "description": "A darting bite from a reef eel.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1500,
+    "windupMs": 300,
+    "manaCost": 0,
+    "effects": [
+      "eel_bite_damage"
+    ]
+  },
+  {
+    "id": "eel_shock",
+    "name": "Static Shock",
+    "description": "A snapping arc of static from the eel's fins.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 3200,
+    "windupMs": 500,
+    "manaCost": 0,
+    "effects": [
+      "eel_shock_damage"
+    ]
+  },
+  {
+    "id": "sentinel_slam",
+    "name": "Drowned Slam",
+    "description": "A stone fist crashes down on the target.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1800,
+    "windupMs": 400,
+    "manaCost": 0,
+    "effects": [
+      "sentinel_slam_damage"
+    ]
+  },
+  {
+    "id": "sentinel_charge",
+    "name": "Ruined Charge",
+    "description": "The sentinel lurches forward in a grinding charge.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 4000,
+    "windupMs": 650,
+    "manaCost": 0,
+    "effects": [
+      "sentinel_charge_damage"
+    ]
+  },
+  {
+    "id": "hierophant_crush",
+    "name": "Abyssal Crush",
+    "description": "A crushing blow from the Tidebound Hierophant.",
+    "target": "enemy",
+    "rangeTiles": 1,
+    "cooldownMs": 1600,
+    "windupMs": 400,
+    "manaCost": 0,
+    "effects": [
+      "hierophant_crush_damage"
+    ]
+  },
+  {
+    "id": "hierophant_bolt",
+    "name": "Deep Brine Bolt",
+    "description": "A heavy bolt of abyssal brine.",
+    "target": "enemy",
+    "rangeTiles": 4,
+    "cooldownMs": 2200,
+    "windupMs": 450,
+    "manaCost": 0,
+    "effects": [
+      "hierophant_bolt_damage"
+    ]
+  },
+  {
+    "id": "hierophant_wave",
+    "name": "Tidebound Wave",
+    "description": "A rolling wall of black water sweeps outward.",
+    "target": "enemy",
+    "rangeTiles": 2,
+    "cooldownMs": 5000,
+    "windupMs": 700,
+    "manaCost": 0,
+    "effects": [
+      "hierophant_wave_damage"
+    ]
   }
 ]

@@ -99,6 +99,83 @@ const PALETTES = {
   },
 };
 
+PALETTES.coast = {
+  ...PALETTES.meadow,
+  ground: "#5d8a5a", grassA: "#527e52", grassB: "#6e9c68", flower: "#f2e4a2",
+  path: "#c9b183", pathAlt: "#b39a6c", pathEdge: "#8c7650",
+  stone: "#a9a79c", stoneAlt: "#908e84", stoneEdge: "#6c6a62",
+  wall: "#7f7a6e", wallAlt: "#5f5a50", wallHi: "#9c978a",
+  roof: "#3f7f86", roofAlt: "#2f646d", roofHi: "#5fa3a8", roofDark: "#21464d",
+  facade: "#b5ab92", facadeDark: "#7c725e", window: "#ffd98a", door: "#3d2a1c",
+  tree: "#2e6039", treeHi: "#4a844d", treeDark: "#1c4028", trunk: "#61462f",
+  water: "#2f86a8", waterAlt: "#5cb4cf", foam: "#d2f1f5",
+  rock: "#8a877f", rockAlt: "#69665e", snow: "rgba(0,0,0,0)",
+  fence: "#8d6b45", field: "#a8a85a", fieldAlt: "#8c8d49",
+  caveFloor: "#3f3b44", caveFloorAlt: "#35313a", caveWall: "#25222b", caveWallAlt: "#19171e",
+  caveMouth: "#111017", sand: "#dfd0a0", bridge: "#a07c50",
+  lampGlow: "#ffe0a0", crystal: "#8ff2ee", monolith: "#9aa8b4", fountain: "#4fa4c2",
+};
+PALETTES.marsh = {
+  ...PALETTES.woods,
+  ground: "#45634a", grassA: "#3c5842", grassB: "#527257", flower: "#d8e6a2",
+  path: "#8f7c58", pathAlt: "#7a6848", pathEdge: "#5c4d36",
+  stone: "#7e8378", stoneAlt: "#676c63", stoneEdge: "#4a4f48",
+  tree: "#224c38", treeHi: "#37735a", treeDark: "#143124", trunk: "#4d3a28",
+  water: "#2e5d63", waterAlt: "#4b8387", foam: "#b7d8d2",
+  rock: "#6c746c", rockAlt: "#505750", snow: "rgba(0,0,0,0)",
+  fence: "#705b3e", field: "#63764a", fieldAlt: "#52633d",
+  caveFloor: "#3a3d3a", caveFloorAlt: "#303330", caveWall: "#202421", caveWallAlt: "#131614",
+  caveMouth: "#0a0c0c", sand: "#a99a76", bridge: "#836b47",
+  lampGlow: "#ffd88a", crystal: "#8febe2", monolith: "#83988e", fountain: "#3d8890",
+};
+PALETTES.harbor = {
+  ...PALETTES.town,
+  ground: "#4d7a64", grassA: "#446e59", grassB: "#5c8a72", flower: "#f2df9c",
+  path: "#c2b08a", pathAlt: "#aa9873", pathEdge: "#827255",
+  stone: "#a9a696", stoneAlt: "#918e7f", stoneEdge: "#6c695d",
+  wall: "#7d7a6e", wallAlt: "#5e5b52", wallHi: "#999689",
+  roof: "#3f7f86", roofAlt: "#2f636a", roofHi: "#5da6aa", roofDark: "#20464b",
+  facade: "#b8ad93", facadeDark: "#7e735f", window: "#ffe08a", door: "#3d2a1c",
+  tree: "#2f6546", treeHi: "#4a8961", treeDark: "#1c4230", trunk: "#5e452f",
+  water: "#2f86a8", waterAlt: "#5cb4cf", foam: "#d2f1f5",
+  rock: "#8a887f", rockAlt: "#68665e", snow: "rgba(0,0,0,0)",
+  fence: "#8d6b45", field: "#9aa05c", fieldAlt: "#818748",
+  caveFloor: "#3f3b44", caveFloorAlt: "#35313a", caveWall: "#25222b", caveWallAlt: "#19171e",
+  caveMouth: "#111017", sand: "#e2d3a4", bridge: "#a07c50",
+  lampGlow: "#ffe0a0", crystal: "#8ff2ee", monolith: "#9aa8b4", fountain: "#4fa4c2",
+};
+PALETTES.causeway = {
+  ...PALETTES.ridge,
+  ground: "#3d7388", grassA: "#35667a", grassB: "#4c859b", flower: "#b8ecf0",
+  path: "#9aa7a8", pathAlt: "#849294", pathEdge: "#626f73",
+  stone: "#a7acab", stoneAlt: "#8d9392", stoneEdge: "#657075",
+  wall: "#7b8489", wallAlt: "#5d666b", wallHi: "#99a2a6",
+  roof: "#55727c", roofAlt: "#3f5a63", roofHi: "#77929b", roofDark: "#293f47",
+  facade: "#9ca3a2", facadeDark: "#6f7675", window: "#ffe0a0", door: "#2c3338",
+  tree: "#3d5f62", treeHi: "#587d7f", treeDark: "#264246", trunk: "#4d4b45",
+  water: "#1f5f7c", waterAlt: "#3e8ca8", foam: "#b9e3ee",
+  rock: "#7a8a92", rockAlt: "#596972", snow: "rgba(0,0,0,0)",
+  fence: "#787c72", field: "#5d807f", fieldAlt: "#4b6d6c",
+  caveFloor: "#3d4a52", caveFloorAlt: "#333f47", caveWall: "#25323a", caveWallAlt: "#18232a",
+  caveMouth: "#0d1418", sand: "#b8b6a2", bridge: "#8d8f86",
+  lampGlow: "#ffe3aa", crystal: "#9ff2ee", monolith: "#a7bcc2", fountain: "#4f9db5",
+};
+PALETTES.abyss = {
+  ...PALETTES.cave,
+  ground: "#1d3c4f", grassA: "#193548", grassB: "#284c61", flower: "#7ff2e0",
+  path: "#3d5b6c", pathAlt: "#334e5d", pathEdge: "#223a47",
+  stone: "#4c6674", stoneAlt: "#3e5663", stoneEdge: "#2a3f4b",
+  wall: "#2d4a5a", wallAlt: "#203745", wallHi: "#446173",
+  roof: "#2a4b60", roofAlt: "#1c3648", roofHi: "#426a82", roofDark: "#132633",
+  facade: "#4d6678", facadeDark: "#34495a", window: "#8ff2ee", door: "#11202a",
+  tree: "#1f4f56", treeHi: "#32777a", treeDark: "#133538", trunk: "#274146",
+  water: "#143c58", waterAlt: "#2f7890", foam: "#a6e6ec",
+  rock: "#456b7a", rockAlt: "#30515f", snow: "rgba(0,0,0,0)",
+  fence: "#4c6570", field: "#35606a", fieldAlt: "#2b525b",
+  caveFloor: "#2a4a5c", caveFloorAlt: "#223e4e", caveWall: "#1a3240", caveWallAlt: "#102430",
+  caveMouth: "#08151d", sand: "#7e9da2", bridge: "#587682",
+  lampGlow: "#8ff2ee", crystal: "#8ff2ee", monolith: "#86b8c5", fountain: "#3f93ad",
+};
 PALETTES.interior_wood = {
   ...PALETTES.town,
   ground: "#5b3e29", woodFloor: "#5d3f2a", woodFloorDark: "#46301f", woodFloorHi: "#7b5738",
@@ -209,6 +286,13 @@ const HUMAN_LOOKS = {
   peddler_lorcan: { hair: "hat", head: "hat", pack: true, cape: true },
   woodcutter_bren: { hair: "hood", head: "hood", crook: false, weapon: "pick" },
   ridge_scout_maddox: { hair: "hood", head: "hood", weapon: "bow", cape: true, plume: "#9fc6e2" },
+  harborwarden_lysa: { hair: "cap", head: "cap", weapon: "spear", cape: true },
+  merchant_maris: { hair: "bun", head: "hair", apron: true, pack: true },
+  tide_speaker_nerissa: { hair: "veil", head: "veil", staff: true, cape: true },
+  tide_sister_mira: { hair: "veil", head: "veil", staff: true },
+  reef_smith_calder: { hair: "bald", head: "bald", apron: true, weapon: "hammer" },
+  ferryman_odell: { hair: "hat", head: "hat", pack: true, cape: true },
+  shell_singer_lyric: { hair: "braid", head: "hair", staff: true, cape: true },
 };
 
 function drawHumanoid(ctx, cx, baseY, appearance, opts = {}) {
@@ -1045,6 +1129,170 @@ function drawSheep(ctx, cx, baseY, appearance, opts = {}) {
   ctx.restore();
 }
 
+function drawCrab(ctx, cx, baseY, appearance, opts = {}) {
+  const c = appearance.colors;
+  const s = (opts.scale || 1) * 0.92;
+  const dir = opts.dir || 1;
+  const t = opts.time || 0;
+  const scuttle = Math.sin(t / 150 + cx) * 1.2 * s;
+  ctx.save();
+  ctx.translate(0, opts.bob || 0);
+  // legs
+  ctx.strokeStyle = c.secondary;
+  ctx.lineWidth = 2 * s;
+  ctx.lineCap = "round";
+  for (let i = -1; i <= 1; i++) {
+    const lx = cx + i * 5.5 * s;
+    ctx.beginPath();
+    ctx.moveTo(lx, baseY - 7 * s);
+    ctx.lineTo(lx - 8 * s, baseY - 1 * s + i * 1.4 * s + scuttle);
+    ctx.moveTo(lx, baseY - 7 * s);
+    ctx.lineTo(lx + 8 * s, baseY - 1 * s - i * 1.4 * s - scuttle);
+    ctx.stroke();
+  }
+  // claws raised to either side
+  const wave = Math.sin(t / 230 + cx) * 2 * s;
+  for (const side of [-1, 1]) {
+    const bx = cx + side * 12 * s;
+    const by = baseY - 12 * s + wave * 0.4;
+    ctx.fillStyle = c.secondary;
+    ctx.beginPath();
+    ctx.ellipse(bx, by, 4.4 * s, 3.4 * s, side * 0.5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = c.primary;
+    ctx.beginPath();
+    ctx.moveTo(bx + side * 2 * s, by - 2 * s);
+    ctx.lineTo(bx + side * 8 * s, by - 6 * s + wave * 0.3);
+    ctx.lineTo(bx + side * 6 * s, by + 1 * s);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = c.accent;
+    ctx.beginPath();
+    ctx.moveTo(bx + side * 4 * s, by - 3.6 * s);
+    ctx.lineTo(bx + side * 7 * s, by - 5.4 * s + wave * 0.3);
+    ctx.lineTo(bx + side * 5.6 * s, by - 1.4 * s);
+    ctx.closePath();
+    ctx.fill();
+  }
+  // domed shell
+  drawShadow(ctx, cx, baseY, 14 * s, 3.4 * s);
+  ctx.fillStyle = c.secondary;
+  ctx.beginPath();
+  ctx.ellipse(cx, baseY - 8 * s, 12 * s, 8 * s, 0, Math.PI, 0);
+  ctx.lineTo(cx + 12 * s, baseY - 5 * s);
+  ctx.quadraticCurveTo(cx, baseY - 1 * s, cx - 12 * s, baseY - 5 * s);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = c.primary;
+  ctx.beginPath();
+  ctx.ellipse(cx, baseY - 8.4 * s, 10.4 * s, 6.6 * s, 0, Math.PI, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = c.accent;
+  for (const [dx, dy] of [[-4, -11], [1, -13], [5, -10], [-1, -8]]) {
+    ctx.beginPath();
+    ctx.arc(cx + dx * s, baseY + dy * s, 1.6 * s, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  // eye stalks
+  ctx.strokeStyle = c.detail;
+  ctx.lineWidth = 1.6 * s;
+  ctx.beginPath();
+  ctx.moveTo(cx - 4 * s, baseY - 14 * s);
+  ctx.lineTo(cx - 5 * s, baseY - 19 * s);
+  ctx.moveTo(cx + 4 * s, baseY - 14 * s);
+  ctx.lineTo(cx + 5 * s, baseY - 19 * s);
+  ctx.stroke();
+  ctx.fillStyle = c.detail;
+  ctx.beginPath();
+  ctx.arc(cx - 5 * s, baseY - 20 * s, 2.3 * s, 0, Math.PI * 2);
+  ctx.arc(cx + 5 * s, baseY - 20 * s, 2.3 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#15161a";
+  ctx.beginPath();
+  ctx.arc(cx - 5 * s + dir * 0.5 * s, baseY - 20 * s, 1 * s, 0, Math.PI * 2);
+  ctx.arc(cx + 5 * s + dir * 0.5 * s, baseY - 20 * s, 1 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawSerpent(ctx, cx, baseY, appearance, opts = {}) {
+  const c = appearance.colors;
+  const s = (opts.scale || 1) * 1.0;
+  const dir = opts.dir || 1;
+  const t = opts.time || 0;
+  const sway = Math.sin(t / 260 + cx * 0.4) * 2.2 * s;
+  ctx.save();
+  ctx.translate(0, opts.bob || 0);
+  drawShadow(ctx, cx, baseY, 14 * s, 3 * s);
+  // long sinuous body
+  ctx.strokeStyle = c.secondary;
+  ctx.lineWidth = 7 * s;
+  ctx.lineCap = "round";
+  ctx.beginPath();
+  ctx.moveTo(cx - dir * 14 * s, baseY - 4 * s);
+  ctx.bezierCurveTo(cx - dir * 7 * s, baseY - 1 * s, cx - dir * 2 * s, baseY - 12 * s + sway, cx + dir * 4 * s, baseY - 8 * s);
+  ctx.bezierCurveTo(cx + dir * 8 * s, baseY - 5 * s, cx + dir * 10 * s, baseY - 11 * s + sway, cx + dir * 12 * s, baseY - 15 * s);
+  ctx.stroke();
+  ctx.strokeStyle = c.primary;
+  ctx.lineWidth = 4.2 * s;
+  ctx.beginPath();
+  ctx.moveTo(cx - dir * 14 * s, baseY - 4 * s);
+  ctx.bezierCurveTo(cx - dir * 7 * s, baseY - 1 * s, cx - dir * 2 * s, baseY - 12 * s + sway, cx + dir * 4 * s, baseY - 8 * s);
+  ctx.bezierCurveTo(cx + dir * 8 * s, baseY - 5 * s, cx + dir * 10 * s, baseY - 11 * s + sway, cx + dir * 12 * s, baseY - 15 * s);
+  ctx.stroke();
+  // dorsal spines / fins
+  ctx.fillStyle = c.accent;
+  for (let i = 0; i < 4; i++) {
+    const px = cx - dir * (7 - i * 4) * s;
+    const py = baseY - (2.4 + Math.sin(i * 1.2 + t / 320) * 1.4) * s;
+    ctx.beginPath();
+    ctx.moveTo(px, py);
+    ctx.lineTo(px + dir * 2.2 * s, py - 5.4 * s);
+    ctx.lineTo(px + dir * 4.2 * s, py - 0.8 * s);
+    ctx.closePath();
+    ctx.fill();
+  }
+  // head
+  const hx = cx + dir * 11.5 * s;
+  const hy = baseY - 17 * s;
+  ctx.fillStyle = c.primary;
+  ctx.beginPath();
+  ctx.ellipse(hx, hy, 7.2 * s, 4.8 * s, dir * -0.22, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = c.secondary;
+  ctx.beginPath();
+  ctx.ellipse(hx - dir * 1.4 * s, hy + 1.8 * s, 5.4 * s, 2.4 * s, dir * -0.12, 0, Math.PI * 2);
+  ctx.fill();
+  // crest
+  ctx.fillStyle = c.accent;
+  ctx.beginPath();
+  ctx.moveTo(hx - dir * 3 * s, hy - 4 * s);
+  ctx.lineTo(hx - dir * 1 * s, hy - 10 * s);
+  ctx.lineTo(hx + dir * 2.6 * s, hy - 5.6 * s);
+  ctx.closePath();
+  ctx.fill();
+  // eye
+  ctx.fillStyle = c.detail;
+  ctx.beginPath();
+  ctx.arc(hx + dir * 2.6 * s, hy - 1.2 * s, 1.8 * s, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = "#11141a";
+  ctx.fillRect(hx + dir * 2.2 * s, hy - 1.8 * s, 1.2 * s, 1.4 * s);
+  // forked tongue
+  ctx.strokeStyle = c.accent;
+  ctx.lineWidth = 1.1 * s;
+  ctx.beginPath();
+  ctx.moveTo(hx + dir * 7 * s, hy + 0.4 * s);
+  ctx.lineTo(hx + dir * 12 * s, hy + 1.2 * s);
+  ctx.moveTo(hx + dir * 12 * s, hy + 1.2 * s);
+  ctx.lineTo(hx + dir * 13.6 * s, hy - 1 * s);
+  ctx.moveTo(hx + dir * 12 * s, hy + 1.2 * s);
+  ctx.lineTo(hx + dir * 13.8 * s, hy + 3.2 * s);
+  ctx.stroke();
+  ctx.restore();
+}
+
 function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
   switch (shape) {
     case "humanoid": drawHumanoid(ctx, cx, baseY, appearance, opts); break;
@@ -1061,6 +1309,8 @@ function drawCreatureAt(ctx, cx, baseY, shape, appearance, opts) {
     case "construct": case "spirit": drawConstruct(ctx, cx, baseY, appearance, opts); break;
     case "small": drawRat(ctx, cx, baseY, appearance, opts); break;
     case "quadruped": drawBoar(ctx, cx, baseY, appearance, opts); break;
+    case "crab": drawCrab(ctx, cx, baseY, appearance, opts); break;
+    case "serpent": drawSerpent(ctx, cx, baseY, appearance, opts); break;
     default: drawRat(ctx, cx, baseY, appearance, opts); break;
   }
 }
@@ -1704,13 +1954,14 @@ function drawTile(ctx, tileId, p, sx, sy, x, y, time, grid) {
     case "water": {
       ctx.fillStyle = p.water;
       ctx.fillRect(sx, sy, TILE, TILE);
-      // shore / foam on edges
-      if (n !== "water" || s !== "water" || wst !== "water" || e !== "water") {
+      // shore / foam on edges (coral is submerged, so treat it as water)
+      const wet = (t) => t === "water" || t === "coral";
+      if (!wet(n) || !wet(s) || !wet(wst) || !wet(e)) {
         ctx.fillStyle = p.foam;
-        if (n !== "water") ctx.fillRect(sx, sy, TILE, 3);
-        if (s !== "water") ctx.fillRect(sx, sy + TILE - 3, TILE, 3);
-        if (wst !== "water") ctx.fillRect(sx, sy, 3, TILE);
-        if (e !== "water") ctx.fillRect(sx + TILE - 3, sy, 3, TILE);
+        if (!wet(n)) ctx.fillRect(sx, sy, TILE, 3);
+        if (!wet(s)) ctx.fillRect(sx, sy + TILE - 3, TILE, 3);
+        if (!wet(wst)) ctx.fillRect(sx, sy, 3, TILE);
+        if (!wet(e)) ctx.fillRect(sx + TILE - 3, sy, 3, TILE);
       }
       ctx.strokeStyle = p.waterAlt;
       ctx.lineWidth = 2;
@@ -2043,6 +2294,95 @@ function drawTile(ctx, tileId, p, sx, sy, x, y, time, grid) {
       drawCrystal(sx + 11, sy + 27, 5, 15, -0.18);
       drawCrystal(sx + 21, sy + 27, 5.5, 19, 0.14);
       drawCrystal(sx + 16, sy + 27, 4.5, 12, 0.02);
+      break;
+    }
+    case "dock": {
+      // weathered wooden pier / boardwalk over the tide
+      ctx.fillStyle = p.water;
+      ctx.fillRect(sx, sy, TILE, TILE);
+      ctx.strokeStyle = p.waterAlt;
+      ctx.lineWidth = 1.6;
+      const ph = Math.sin((time || 0) / 700 + x * 0.8 + y * 0.4) * 2;
+      ctx.beginPath();
+      ctx.moveTo(sx + 2 + ph, sy + 6);
+      ctx.lineTo(sx + 9 + ph, sy + 4);
+      ctx.moveTo(sx + 23 - ph, sy + 27);
+      ctx.lineTo(sx + 30 - ph, sy + 25);
+      ctx.stroke();
+      const plankDark = shade(p.bridge, -34);
+      const plankMid = shade(p.bridge, -8);
+      const plankHi = shade(p.bridge, 20);
+      ctx.fillStyle = "rgba(0,0,0,0.26)";
+      ctx.fillRect(sx + 4, sy + 2, TILE - 8, TILE - 2);
+      for (let row = 0; row < 5; row++) {
+        const py = sy + 2 + row * 6;
+        ctx.fillStyle = row % 2 === 0 ? plankMid : shade(p.bridge, 2);
+        ctx.fillRect(sx + 4, py, TILE - 8, 5.2);
+        ctx.fillStyle = plankHi;
+        ctx.fillRect(sx + 4, py, TILE - 8, 1.1);
+        ctx.fillStyle = plankDark;
+        ctx.fillRect(sx + 4, py + 5.1, TILE - 8, 1.3);
+        if (hash2(x, y, 920 + row) > 0.55) {
+          ctx.fillStyle = "rgba(60, 38, 20, 0.35)";
+          ctx.fillRect(sx + 8 + ((hash2(x, y, 930 + row) * 15) | 0), py + 1.8, 1.2, 3);
+        }
+      }
+      // side posts and rope
+      ctx.fillStyle = plankDark;
+      ctx.fillRect(sx + 3, sy + 3, 4, TILE - 6);
+      ctx.fillRect(sx + TILE - 7, sy + 3, 4, TILE - 6);
+      ctx.fillStyle = shade(p.bridge, 12);
+      ctx.fillRect(sx + 3, sy + 4, 1.4, TILE - 8);
+      ctx.fillRect(sx + TILE - 7, sy + 4, 1.4, TILE - 8);
+      ctx.fillStyle = p.foam;
+      if (n !== "dock" && (n === "water" || n === "coral")) ctx.fillRect(sx + 4, sy, TILE - 8, 2);
+      if (s !== "dock" && (s === "water" || s === "coral")) ctx.fillRect(sx + 4, sy + TILE - 2, TILE - 8, 2);
+      break;
+    }
+    case "coral": {
+      // shallow-water reef: coral branches, kelp and bubbles
+      ctx.fillStyle = p.water;
+      ctx.fillRect(sx, sy, TILE, TILE);
+      ctx.fillStyle = shade(p.water, 12);
+      ctx.beginPath();
+      ctx.ellipse(sx + 16, sy + 20, 13, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+      const sway = Math.sin((time || 0) / 1500 + x * 0.8 + y) * 1.5;
+      const paintCoral = (bx, by, color, scale) => {
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2.4 * scale;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(bx, by);
+        ctx.lineTo(bx + sway * 0.4, by - 8 * scale);
+        ctx.moveTo(bx + sway * 0.4, by - 5 * scale);
+        ctx.lineTo(bx - 4 * scale, by - 10 * scale);
+        ctx.moveTo(bx + sway * 0.4, by - 5 * scale);
+        ctx.lineTo(bx + 4 * scale, by - 12 * scale);
+        ctx.moveTo(bx - 2 * scale, by - 8 * scale);
+        ctx.lineTo(bx - 5 * scale, by - 13 * scale);
+        ctx.stroke();
+        ctx.fillStyle = "rgba(255,255,255,0.18)";
+        ctx.beginPath();
+        ctx.arc(bx + 4 * scale, by - 12 * scale, 1.6 * scale, 0, Math.PI * 2);
+        ctx.fill();
+      };
+      paintCoral(sx + 9, sy + 27, "#e07a6a", 0.95);
+      paintCoral(sx + 22, sy + 28, "#e8b56a", 0.75);
+      paintCoral(sx + 17, sy + 20, "#9a7fd0", 0.62);
+      ctx.strokeStyle = "#4f9f7f";
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      ctx.moveTo(sx + 6, sy + 28);
+      ctx.quadraticCurveTo(sx + 3 + sway, sy + 20, sx + 7, sy + 14);
+      ctx.moveTo(sx + 26, sy + 27);
+      ctx.quadraticCurveTo(sx + 29 - sway, sy + 21, sx + 25, sy + 16);
+      ctx.stroke();
+      const bubble = ((time || 0) / 900 + x * 0.37 + y * 0.21) % 1;
+      ctx.fillStyle = `rgba(210, 245, 250, ${0.35 * (1 - bubble)})`;
+      ctx.beginPath();
+      ctx.arc(sx + 12 + ((x * 7) % 10), sy + 24 - bubble * 16, 1.8, 0, Math.PI * 2);
+      ctx.fill();
       break;
     }
     default: {
@@ -3151,6 +3491,49 @@ function drawProp(ctx, prop, sx, sy, time) {
       P(cx - 15, by - 6, 4, 6, "#4a3b58");
       break;
     }
+    case "boat": {
+      drawShadow(ctx, cx, by, 17, 4);
+      const bob = Math.sin(t / 900 + prop.x) * 0.6;
+      // hull
+      ctx.fillStyle = "#5d4028";
+      ctx.beginPath();
+      ctx.moveTo(cx - 18, by - 12 + bob);
+      ctx.quadraticCurveTo(cx - 12, by + 2 + bob, cx - 2, by + 2 + bob);
+      ctx.lineTo(cx + 16, by + 1 + bob);
+      ctx.quadraticCurveTo(cx + 12, by - 4 + bob, cx + 11, by - 12 + bob);
+      ctx.closePath();
+      ctx.fill();
+      // inner rim and seats
+      ctx.fillStyle = "#8a5f38";
+      ctx.beginPath();
+      ctx.moveTo(cx - 14, by - 11 + bob);
+      ctx.lineTo(cx + 9, by - 11 + bob);
+      ctx.lineTo(cx + 12, by - 8 + bob);
+      ctx.lineTo(cx - 15, by - 8 + bob);
+      ctx.closePath();
+      ctx.fill();
+      P(cx - 8, by - 8 + bob, 3, 7, "#5c3d24");
+      P(cx + 2, by - 8 + bob, 3, 7, "#5c3d24");
+      P(cx - 14, by - 13 + bob, 25, 2, "#b07a45");
+      // oar leaning over the side
+      ctx.strokeStyle = "#b08a57";
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.moveTo(cx - 4, by - 10 + bob);
+      ctx.lineTo(cx + 18, by - 25 + bob);
+      ctx.stroke();
+      ctx.fillStyle = "#d8b37a";
+      ctx.beginPath();
+      ctx.ellipse(cx + 18, by - 25 + bob, 4.4, 2.4, -0.45, 0, Math.PI * 2);
+      ctx.fill();
+      // coiled rope / net
+      ctx.strokeStyle = "#c9b58e";
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.arc(cx - 12, by - 10 + bob, 3, 0, Math.PI * 2);
+      ctx.stroke();
+      break;
+    }
     default:
       break;
   }
@@ -3175,6 +3558,11 @@ export function createRenderer({ canvas, registry }) {
     woods: { alpha: 0.34, radius: 200, color: "4, 8, 12" },
     cave: { alpha: 0.80, radius: 180, color: "2, 3, 8" },
     ridge: { alpha: 0.42, radius: 220, color: "6, 10, 22" },
+    coast: { alpha: 0.11, radius: 270, color: "8, 10, 16" },
+    marsh: { alpha: 0.28, radius: 220, color: "5, 9, 10" },
+    harbor: { alpha: 0.14, radius: 265, color: "7, 9, 14" },
+    causeway: { alpha: 0.40, radius: 215, color: "4, 8, 14" },
+    abyss: { alpha: 0.64, radius: 190, color: "2, 4, 12" },
     interior_wood: { alpha: 0.42, radius: 235, color: "5, 3, 8" },
     interior_temple: { alpha: 0.34, radius: 245, color: "6, 4, 10" },
     interior_forge: { alpha: 0.56, radius: 220, color: "6, 3, 6" },
@@ -3507,7 +3895,8 @@ export function createRenderer({ canvas, registry }) {
     // Soft vignette for mood.
     const vg = ctx.createRadialGradient(width / 2, height / 2, height * 0.28, width / 2, height / 2, width * 0.65);
     vg.addColorStop(0, "rgba(0,0,0,0)");
-    vg.addColorStop(1, `rgba(0,0,0,${area.theme === "cave" ? 0.55 : 0.34})`);
+    const vignette = area.theme === "cave" || area.theme === "abyss" ? 0.55 : area.theme === "causeway" ? 0.42 : 0.34;
+    vg.addColorStop(1, `rgba(0,0,0,${vignette})`);
     ctx.fillStyle = vg;
     ctx.fillRect(0, 0, width, height);
   }
@@ -3535,6 +3924,22 @@ export function createRenderer({ canvas, registry }) {
         y = (hash2(i, 37, 6) * height + Math.cos(t / 3100 + i) * 12) % height;
         color = i % 3 === 0 ? "#8fe8e0" : "#9a94a8";
         w = 2; h = 2; alpha = 0.25 + 0.4 * Math.abs(Math.sin(t / 1100 + i));
+      } else if (theme === "coast" || theme === "harbor") {
+        x = ((seed * width + t * 0.03 * (0.5 + seed)) % (width + 40)) - 20;
+        y = ((hash2(i, 41, 8) * height + Math.sin(t / 1500 + i * 1.3) * 18) % height);
+        color = theme === "harbor" && i % 3 === 0 ? "#ffe09a" : "#e8f6ff";
+        w = theme === "harbor" && i % 3 === 0 ? 2 : 3;
+        h = 2; alpha = 0.20 + 0.18 * Math.sin(t / 800 + i);
+      } else if (theme === "marsh") {
+        x = (seed * width + Math.sin(t / 1800 + i * 2.1) * 28) % width;
+        y = (hash2(i, 43, 9) * height + Math.cos(t / 2300 + i) * 14) % height;
+        color = i % 2 === 0 ? "#c8e88a" : "#8fd6c2";
+        w = 2; h = 2; alpha = 0.22 + 0.28 * Math.abs(Math.sin(t / 650 + i * 1.7));
+      } else if (theme === "causeway" || theme === "abyss") {
+        x = ((seed * width + t * 0.014 * (0.5 + seed)) % width);
+        y = ((hash2(i, 45, 10) * height + t * 0.02 * (0.4 + seed)) % height);
+        color = theme === "abyss" ? (i % 3 === 0 ? "#8ff2ee" : "#7a9ad8") : "#d7e8f0";
+        w = 2; h = 2; alpha = 0.18 + 0.22 * Math.sin(t / 1000 + i);
       } else {
         x = ((seed * width + t * 0.008 * (0.5 + seed)) % width);
         y = ((hash2(i, 39, 7) * height - t * 0.012 * (0.4 + seed)) % height + height) % height;

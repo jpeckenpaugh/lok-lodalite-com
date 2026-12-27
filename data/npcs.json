@@ -233,5 +233,63 @@
     "role": "flavor",
     "dialogueId": "dialogue_ridge_scout_maddox",
     "motion": "idle"
+  },
+  {
+    "id": "harborwarden_lysa",
+    "name": "Harborwarden Lysa",
+    "appearance": "npc_tidewarden",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_harborwarden_lysa",
+    "motion": "idle"
+  },
+  {
+    "id": "merchant_maris",
+    "name": "Merchant Maris",
+    "appearance": "npc_sea_merchant",
+    "role": "merchant",
+    "dialogueId": "dialogue_merchant_maris",
+    "shopId": "saltwind_market",
+    "motion": "idle"
+  },
+  {
+    "id": "tide_speaker_nerissa",
+    "name": "Tide-Speaker Nerissa",
+    "appearance": "npc_tide_speaker",
+    "role": "quest_giver",
+    "dialogueId": "dialogue_tide_speaker_nerissa",
+    "motion": "idle"
+  },
+  {
+    "id": "tide_sister_mira",
+    "name": "Tide-Sister Mira",
+    "appearance": "npc_tide_priest",
+    "role": "temple",
+    "dialogueId": "dialogue_tide_sister_mira",
+    "motion": "praying"
+  },
+  {
+    "id": "reef_smith_calder",
+    "name": "Reef Smith Calder",
+    "appearance": "npc_reef_smith",
+    "role": "smith",
+    "dialogueId": "dialogue_reef_smith_calder",
+    "shopId": "coral_harbor_smith",
+    "motion": "working"
+  },
+  {
+    "id": "ferryman_odell",
+    "name": "Ferryman Odell",
+    "appearance": "npc_boatman",
+    "role": "flavor",
+    "dialogueId": "dialogue_ferryman_odell",
+    "motion": "idle"
+  },
+  {
+    "id": "shell_singer_lyric",
+    "name": "Shell-Singer Lyric",
+    "appearance": "npc_shell_singer",
+    "role": "flavor",
+    "dialogueId": "dialogue_shell_singer_lyric",
+    "motion": "playing"
   }
 ]

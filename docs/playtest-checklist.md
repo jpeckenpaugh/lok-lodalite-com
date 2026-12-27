@@ -1,4 +1,4 @@
-# Human playtest checklist — northern POC
+# Human playtest checklist — Lokarta POC
 
 Run locally: `python3 -m http.server 8080` → `http://127.0.0.1:8080/`
 
@@ -19,8 +19,8 @@ Please record what you actually did and anything confusing, unfair, or broken.
    Did you understand targeting, loot, and the way back to town?
 5. Return to Captain Orla and turn in the quest. Sell rat tails to Tobin, buy a supply, and
    rest at Sister Elowen if hurt. Does the economy feel worth it?
-6. Walk past the temple/smith/inn/guards. Are East, South, and West gates clearly marked as
-   closed previews, with a guard or barrier explaining why?
+6. Walk past the temple/smith/inn/guards. Does the East Gate read as an open road to
+   Saltwind Shore, while South and West remain clearly marked sealed previews?
 
 ## Mid-run
 
@@ -43,8 +43,26 @@ Please record what you actually did and anything confusing, unfair, or broken.
   a glance? Does the canvas art/tileset suit each region? Any overlapping labels?
 - **Travel:** Does the north route feel discoverable? Are any paths blocked or confusing?
 - **Saving:** Any lost progress, duplicate rewards, or weird state after reload?
-- **End state:** Did you reach level 8? Did Warden Corwin's final dialogue tell you about
-  the eastern coast, and did the run feel complete?
+- **End state:** Did you reach level 8? Did Warden Corwin's final dialogue point you to the
+  opened East Gate, and did the northern run feel complete?
+
+## Eastern coast (levels 9–16)
+
+11. Leave Havenreach through the **East Gate** to Saltwind Shore. Talk to Harborwarden
+    Lysa, visit Merchant Maris for greater potions/arrows, greet the friendly tide otter,
+    and clear four saltfang crabs. Is the shore readable and pleasant to explore?
+12. Travel north through Tidewash Marsh (lurkers in the pools, brine wisps over the
+    channels, Ferryman Odell's camp) to Coral Harbor. Does the route feel discoverable and
+    survivable without excessive grinding?
+13. In Coral Harbor: turn in to Tide-Speaker Nerissa, rest at Tide-Sister Mira in the Shrine
+    of the Tides, and check Calder's Reef Forge for tideforged weapons, brineweave armor,
+    the shell shield and the tideglass charm. Is gear progression clear and affordable?
+14. Run the marsh quest (4 lurkers, 3 wisps), then cross the Sunken Causeway (reef eels,
+    sunken sentinels; recover two sigils), and enter Tidebound Hollow to face the Tidebound
+    Hierophant. Does the boss telegraph and enrage read clearly? Is the fight fair?
+15. Confirm you reach level 16, receive the Heart of the Tide, and can still return through
+    Coral Harbor to Havenreach. Check labels, tile art, lighting/ambience and any overlapping
+    names in the new areas.
 
 Report format: step, what happened, device/browser, smallest proposed fix (if any), and
 whether you'd retest. Screenshots welcome.

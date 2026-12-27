@@ -153,5 +153,15 @@
     "id": "cliff",
     "name": "Cliff Face",
     "walkable": false
+  },
+  {
+    "id": "dock",
+    "name": "Wooden Dock",
+    "walkable": true
+  },
+  {
+    "id": "coral",
+    "name": "Coral Reef",
+    "walkable": false
   }
 ]

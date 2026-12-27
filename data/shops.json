@@ -4,7 +4,11 @@
     "name": "Tobin's Trade Goods",
     "greeting": "Potions, arrows, and a fair price for anything you haul in from the wilds. What'll it be?",
     "buyRate": 0.5,
-    "stock": ["health_potion", "mana_potion", "arrows"]
+    "stock": [
+      "health_potion",
+      "mana_potion",
+      "arrows"
+    ]
   },
   {
     "id": "havenreach_smith",
@@ -18,6 +22,37 @@
       "blessed_warhammer",
       "reinforced_leathers",
       "tower_shield",
+      "arrows"
+    ]
+  },
+  {
+    "id": "saltwind_market",
+    "name": "Maris' Tidegoods",
+    "greeting": "Fresh from the tide roads: potions, arrows, and fair coin for anything you haul out of the shallows.",
+    "buyRate": 0.5,
+    "stock": [
+      "health_potion",
+      "mana_potion",
+      "arrows",
+      "greater_health_potion",
+      "greater_mana_potion"
+    ]
+  },
+  {
+    "id": "coral_harbor_smith",
+    "name": "Calder's Reef Forge",
+    "greeting": "Tideforged steel, shell-forged shields, and charms pulled from the deep. Browse what's cooled on the rack.",
+    "buyRate": 0.5,
+    "stock": [
+      "tideforged_blade",
+      "tidecaller_bow",
+      "stormglass_staff",
+      "reefbreaker_maul",
+      "brineweave_vest",
+      "guardian_shell_shield",
+      "tideglass_charm",
+      "greater_health_potion",
+      "greater_mana_potion",
       "arrows"
     ]
   }

@@ -14,8 +14,8 @@ test("shipped content pack validates cleanly", () => {
   assert.deepEqual(content.errors, []);
   const { sections, registry } = content;
   assert.equal(registry.all("vocations").length, 4);
-  assert.equal(registry.all("areas").length, 13);
-  assert.equal(registry.all("npcs").length, 30);
+  assert.equal(registry.all("areas").length, 19);
+  assert.equal(registry.all("npcs").length, 37);
   assert.ok(registry.get("areas", "silverbrook_farmhouse"));
   assert.equal(registry.get("creatures", "farm_sheep").tactic, undefined);
   assert.equal(registry.get("creatures", "wild_boar").tactic, "charge");
@@ -26,10 +26,19 @@ test("shipped content pack validates cleanly", () => {
   assert.ok(registry.get("areas", "havenreach_inn"));
   assert.ok(registry.get("areas", "havenreach_guild"));
   assert.ok(registry.get("areas", "havenreach_bank"));
-  assert.equal(registry.all("quests").length, 4);
+  assert.equal(registry.all("quests").length, 8);
   assert.ok(registry.get("areas", "havenreach"));
   assert.ok(registry.get("areas", "moonfang_ridge"));
   assert.ok(registry.get("creatures", "alpha_wolf"));
+  // Eastern coast pack.
+  for (const id of ["saltwind_shore", "tidewash_marsh", "coral_harbor", "sunken_causeway", "tidebound_hollow", "coral_harbor_shrine"]) {
+    assert.ok(registry.get("areas", id), `missing eastern area ${id}`);
+  }
+  assert.equal(registry.get("areas", "saltwind_shore").spawn.x, 3);
+  assert.equal(registry.get("creatures", "tide_otter").disposition, "friendly");
+  assert.equal(registry.get("creatures", "tidebound_hierophant").tactic, "boss");
+  assert.ok(registry.get("shops", "saltwind_market").stock.includes("greater_health_potion"));
+  assert.ok(registry.get("shops", "coral_harbor_smith").stock.includes("tideforged_blade"));
 });
 
 test("validator reports file, id and field for duplicate ids", () => {
@@ -140,6 +149,24 @@ test("validator catches quests whose NPCs, spawns or reach tiles are missing on 
   });
   errors = validateContent(s4);
   assert.ok(errors.some((e) => e.section === "quests" && e.id === "q1_north_road" && e.field?.includes("x/y") && e.message.includes("not walkable")));
+});
+
+test("validator enumerates area themes and validates quest completion effects", () => {
+  const badTheme = clone(content.sections);
+  badTheme.areas.find((a) => a.id === "saltwind_shore").theme = "not_a_theme";
+  let errors = validateContent(badTheme);
+  assert.ok(errors.some((e) => e.section === "areas" && e.id === "saltwind_shore" && e.field === "theme" && e.message.includes("one of")));
+
+  const badEffects = clone(content.sections);
+  const quest = badEffects.quests.find((q) => q.id === "east_strand");
+  quest.completionEffects = ["missing_effect"];
+  errors = validateContent(badEffects);
+  assert.ok(errors.some((e) => e.section === "quests" && e.id === "east_strand" && e.field === "completionEffects[0]"));
+
+  const damageEffect = clone(content.sections);
+  damageEffect.quests.find((q) => q.id === "east_strand").completionEffects = ["heavy_strike_damage"];
+  errors = validateContent(damageEffect);
+  assert.ok(errors.some((e) => e.section === "quests" && e.id === "east_strand" && e.field === "completionEffects[0]" && e.message.includes("self/player")));
 });
 
 test("browser loader accepts an injected fetch implementation", async () => {

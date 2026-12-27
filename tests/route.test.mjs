@@ -7,7 +7,7 @@ import { createGame, dispatchCommand, tickGame, drainEvents } from "../src/sim/g
 import { createDriver } from "./helpers/driver.mjs";
 import { countItem, getDerivedStats } from "../src/player/character.js";
 import { saveToStorage, loadGameFromStorage } from "../src/persistence/save.js";
-import { runNorthernCampaign } from "./helpers/campaign.mjs";
+import { runNorthernCampaign, runEasternCampaign } from "./helpers/campaign.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const registry = loadRegistryFromDisk(root);
@@ -320,6 +320,20 @@ test("all four vocations can complete the northern campaign and reach level 8", 
     assert.ok(result.level >= 8, `${vocation} expected level 8, got ${result.level}`);
     assert.equal(result.state.quests.q4_moonfang_alpha.status, "turned_in");
     assert.equal(result.state.flags["spawn:moonfang_ridge:alpha"], true);
+  }
+});
+
+test("all four vocations can complete the eastern campaign and reach level 16", () => {
+  for (const vocation of ["fighter", "archer", "magician", "paladin"]) {
+    const result = runEasternCampaign(registry, vocation);
+    assert.equal(result.ok, true, `${vocation} should complete the eastern campaign${result.where ? ` (failed at ${result.where})` : ""}`);
+    for (const questId of ["east_strand", "east_marsh", "east_causeway", "east_hierophant"]) {
+      assert.equal(result.state.quests[questId]?.status, "turned_in", `${vocation} should turn in ${questId}`);
+    }
+    assert.ok(result.level >= 16, `${vocation} expected level 16, got ${result.level}`);
+    assert.equal(countItem(result.state.player, "heart_of_the_tide"), 1);
+    assert.equal(result.state.flags["spawn:tidebound_hollow:hierophant"], true);
+    assert.equal(result.state.dead, false);
   }
 });
 

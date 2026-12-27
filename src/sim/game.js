@@ -27,6 +27,7 @@ import {
   useAbility,
   isAttackable,
   findEntity,
+  applyPlayerEffects,
 } from "./combat.js";
 import { tickCreatures } from "./ai.js";
 import { interact } from "./interactions.js";
@@ -384,6 +385,18 @@ export function dispatchCommand(state, registry, command) {
         return res;
       }
       pushEvents(state, res.events);
+      if (Array.isArray(quest.completionEffects) && quest.completionEffects.length > 0) {
+        applyPlayerEffects(
+          state,
+          registry,
+          state.player,
+          "quest",
+          quest.name,
+          "Quest complete",
+          quest.completionEffects,
+          res.events
+        );
+      }
       syncAfter(state, registry);
       return { ok: true };
     }

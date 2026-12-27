@@ -3,6 +3,9 @@
 *A single-player browser RPG proof of concept.* Choose a vocation in the walled town of
 Havenreach, leave by the north gate, fight real-time in the world, bring loot home, trade,
 and push through the northern campaign to level 8 and the Alpha Wolf of Moonfang Ridge.
+Then take the opened East Gate to the coastal campaign — Saltwind Shore, Tidewash Marsh,
+Coral Harbor, Sunken Causeway and Tidebound Hollow — and face the Tidebound Hierophant on
+the way to level 16.
 
 Live destination (GitHub Pages): `https://lok.lodalite.com/` (`CNAME`).
 Everything is **original** code, data, maps and procedural Canvas pixel art under the MIT
@@ -36,8 +39,16 @@ The dev server is needed because the game fetches its JSON content pack (`./data
   loot to Tobin in the Trading Post, heal at the Temple of the Dawn, then continue north
   across the Meadows' bridge past the monolith ring and peddler camp, through the Whispering
   Woods camp and mossy stone ring, across the Blackroot Caves stream bridge, and up to
-  Moonfang Ridge's frost ring where the Alpha Wolf enrages at half health. East, South and
-  West gates are guarded and visibly sealed previews.
+  Moonfang Ridge's frost ring where the Alpha Wolf enrages at half health. South and West
+  gates remain guarded, sealed previews; the East Gate opens to the eastern coast (the
+  quest chain there unlocks after the Alpha Wolf falls).
+- **Eastern coast (levels 9–16):** Cross the East Gate to **Saltwind Shore** (crab
+  hunting, Harborwarden Lysa, Merchant Maris), follow the boardwalks through **Tidewash
+  Marsh** (lurkers, brine wisps, Ferryman Odell) to **Coral Harbor** (Tide-Speaker Nerissa,
+  the walk-in Shrine of the Tides, Reef Smith Calder's tideforged gear and Shell-Singer
+  Lyric), cross the **Sunken Causeway** (reef eels, sunken sentinels), and enter the
+  **Tidebound Hollow** to defeat the enraged Tidebound Hierophant. Four new quests reward
+  XP, gold, greater potions, arrows and the Heart of the Tide relic.
 - **Saving:** Progress saves automatically to `localStorage` under
   `lok.lodalite.com.save.v1`; use **Title** to continue or start over. Reloading a defeated
   save wakes you at the temple.
@@ -55,7 +66,7 @@ through the bottom doorway to return to the street.
 ## Content & architecture
 
 - `data/` — the JSON content pack: tiles, appearances, effects, abilities, items, vocations,
-  loot tables, creatures, NPCs, shops, dialogues, quests, six areas, progression. All
+  loot tables, creatures, NPCs, shops, dialogues, quests, 19 areas, progression. All
   definitions have stable IDs and are validated together.
 - `src/content/` — schema constants, registry, validator, browser loader (no DOM in rules).
 - `src/world/` — area grids, collision, deterministic spawn placement, transitions, BFS pathing.
@@ -68,8 +79,8 @@ through the bottom doorway to return to the street.
 - `docs/implementation-contract.md` — interfaces, data schema, commands/events, ownership.
 - `docs/assets.md` — asset provenance (original procedural art; no third-party imports).
 - `tools/validate-content.mjs` — content validation CLI with file/field/ID diagnostics.
-- `tests/` — Node headless systems/route/content/campaign tests and optional browser smoke +
-  full browser journey scripts.
+- `tests/` — Node headless systems/route/content/campaign tests (39) and optional browser
+  smoke, full northern journey and eastern coast journey scripts.
 
 ## Checks
 
@@ -86,15 +97,21 @@ Optional browser tests (need a static server on port 8080 and Playwright-core; f
 python3 -m http.server 8080
 NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-smoke.mjs
 NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-journey.mjs
+NODE_PATH=../lodalite-com/tests/node_modules node tests/browser-eastern.mjs
 ```
 
 `browser-smoke.mjs` checks start/move/sign/help/continue and no console errors.
-`browser-journey.mjs` is the full UI journey: services, all quests, reload, death/respawn,
-real transitions, keyboard combat through the Alpha Wolf, finishing at level 8.
+`browser-journey.mjs` is the full northern UI journey: services, all quests, reload,
+death/respawn, real transitions, keyboard combat through the Alpha Wolf, finishing at level 8.
+`browser-eastern.mjs` covers the East Gate, Maris' shop, crab combat, Tidewash Marsh,
+Coral Harbor, the Tide shrine, Calder's forge and no console errors.
 
 ## Scope of this POC
 
-Playable northern region (Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang
-Ridge), four vocations, real-time combat, loot/economy, quest chain, boss, local saves,
-death/respawn. Deferred by design: full eastern/southern/western regions, multiplayer,
-housing, pets, procedural generation, and broad mobile/device sweeps.
+Playable northern campaign (Farms → Meadows → Whispering Woods → Blackroot Caves → Moonfang
+Ridge, levels 1–8) and eastern coastal campaign (Saltwind Shore → Tidewash Marsh → Coral
+Harbor → Sunken Causeway → Tidebound Hollow, levels 9–16), four vocations, real-time combat
+with tactics and telegraphed attacks, loot/economy, two quest chains, two bosses, local
+saves, death/respawn. Deferred by design: southern and western regions (the West fairy
+woods remain a sealed preview), multiplayer, housing, pets, procedural generation, and
+broad mobile/device sweeps.
