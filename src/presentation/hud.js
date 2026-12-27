@@ -137,6 +137,34 @@ export function createHud({ root, registry, onAction }) {
     toast: root.getElementById("toast"),
   };
   let toastTimer = null;
+  let loadoutBuilt = false;
+  let loadoutSlotEls = [];
+  let packBuilt = false;
+  let packGrid = null;
+  let packCount = null;
+  let packDetailEl = null;
+  let packSig = null;
+  let packDetailHtml = "";
+  let packActive = null;
+
+  const setText = (node, text) => {
+    if (node && node.textContent !== text) node.textContent = text;
+  };
+
+  const setTitle = (node, text) => {
+    if (node && node.title !== text) node.title = text;
+  };
+
+  const setDisabled = (node, disabled) => {
+    if (node && node.disabled !== disabled) node.disabled = disabled;
+  };
+
+  const setIcon = (node, className, svg, key) => {
+    if (!node || node.dataset.iconKey === key) return;
+    node.dataset.iconKey = key;
+    node.className = `slot-icon ${className}`;
+    node.innerHTML = svg;
+  };
 
   el.loadout.addEventListener("click", (event) => {
     const unequip = event.target.closest("button[data-unequip]");
@@ -155,16 +183,20 @@ export function createHud({ root, registry, onAction }) {
     onAction({ type: btn.dataset.itemCommand, itemId: btn.dataset.itemId });
   });
 
-  const showPackDetail = (itemId, hint = "") => {
-    const detail = el.backpack.querySelector(".pack-detail");
-    if (!detail) return;
+  const paintPackDetail = (itemId, hint = "") => {
+    if (!packDetailEl) return;
     const item = itemId ? registry.get("items", itemId) : null;
-    if (!item) {
-      detail.textContent = "Click an item to use or equip · hover for details";
-      return;
+    const html = item
+      ? `<strong>${esc(item.name)}</strong>${itemStatsText(item) ? ` <span class="pack-detail-stats">${esc(itemStatsText(item))}</span>` : ""}${hint ? ` <em>${esc(hint)}</em>` : ""}`
+      : "Click an item to use or equip · hover for details";
+    if (packDetailHtml !== html) {
+      packDetailHtml = html;
+      packDetailEl.innerHTML = html;
     }
-    const stats = itemStatsText(item);
-    detail.innerHTML = `<strong>${esc(item.name)}</strong>${stats ? ` <span class="pack-detail-stats">${esc(stats)}</span>` : ""}${hint ? ` <em>${esc(hint)}</em>` : ""}`;
+  };
+  const showPackDetail = (itemId, hint = "") => {
+    packActive = itemId ? { itemId, hint } : null;
+    paintPackDetail(itemId, hint);
   };
   const packBtn = (event) => event.target.closest && event.target.closest("button[data-item-id]");
   el.backpack.addEventListener("pointerover", (event) => {
@@ -175,8 +207,8 @@ export function createHud({ root, registry, onAction }) {
     const btn = packBtn(event);
     if (btn) showPackDetail(btn.dataset.itemId, btn.dataset.itemHint || "");
   });
-  el.backpack.addEventListener("pointerout", (event) => {
-    if (!el.backpack.contains(event.relatedTarget)) showPackDetail(null);
+  el.backpack.addEventListener("pointerleave", () => {
+    if (!el.backpack.contains(root.activeElement)) showPackDetail(null);
   });
   el.backpack.addEventListener("focusout", (event) => {
     if (!el.backpack.contains(event.relatedTarget)) showPackDetail(null);
@@ -288,7 +320,54 @@ export function createHud({ root, registry, onAction }) {
     `;
   }
 
+  function buildLoadout() {
+    const abilityButtons = [0, 1].map(
+      (i) => `<button type="button" class="loadout-slot" data-hud-action="${i === 0 ? "ability" : "ability2"}">
+        <span class="slot-key">${i + 1}</span>
+        <span class="slot-icon"></span>
+        <span class="slot-text"></span>
+        <span class="slot-overlay" hidden></span>
+      </button>`
+    );
+    const potionButtons = [
+      { action: "health_potion", key: "3" },
+      { action: "mana_potion", key: "4" },
+    ].map(
+      (pot) => `<button type="button" class="loadout-slot" data-hud-action="${pot.action}">
+        <span class="slot-key">${pot.key}</span>
+        <span class="slot-icon"></span>
+        <span class="slot-text"></span>
+        <span class="slot-count"></span>
+      </button>`
+    );
+    const gearButtons = [
+      { slot: "main_hand", tag: "MAIN" },
+      { slot: "off_hand", tag: "OFF" },
+      { slot: "armor", tag: "BODY" },
+      { slot: "relic", tag: "RELIC" },
+    ].map(
+      (g) => `<button type="button" class="loadout-slot gear-slot" data-unequip="${g.slot}">
+        <span class="slot-role">${g.tag}</span>
+        <span class="slot-auto">AUTO</span>
+        <span class="slot-icon"></span>
+        <span class="slot-text"></span>
+      </button>`
+    );
+    el.loadout.innerHTML = `<div class="section-title">Loadout <span class="muted">8 AUTO</span></div>
+      <div class="loadout-grid">${[...abilityButtons, ...potionButtons, ...gearButtons].join("")}</div>
+      <div class="loadout-hint"><kbd>Space</kbd> Attack <i>·</i> <kbd>E</kbd> Interact <i>·</i> <kbd>Tab</kbd> Target</div>`;
+    loadoutSlotEls = Array.from(el.loadout.querySelectorAll(".loadout-slot")).map((btn) => ({
+      btn,
+      icon: btn.querySelector(".slot-icon"),
+      text: btn.querySelector(".slot-text"),
+      overlay: btn.querySelector(".slot-overlay"),
+      count: btn.querySelector(".slot-count"),
+    }));
+    loadoutBuilt = true;
+  }
+
   function renderLoadout(state) {
+    if (!loadoutBuilt) buildLoadout();
     const p = state.player;
     const vdef = registry.get("vocations", p.vocation);
     const hpCount = countPotions(p, "health");
@@ -297,9 +376,10 @@ export function createHud({ root, registry, onAction }) {
     const nextManaId = selectPotionItem(p, "mana");
     const nextHeal = registry.get("items", nextHealthId)?.consumable?.healHp || 32;
     const nextRestore = registry.get("items", nextManaId)?.consumable?.restoreMp || 24;
-    const slots = [];
+
     const abilities = (vdef?.abilities || []).slice(0, 2);
     for (let i = 0; i < 2; i++) {
+      const ref = loadoutSlotEls[i];
       const abilityId = abilities[i];
       const ability = abilityId ? registry.get("abilities", abilityId) : null;
       const unlock = ability?.unlockLevel || 1;
@@ -313,57 +393,73 @@ export function createHud({ root, registry, onAction }) {
       if (ability) metaBits.push(ability.hitAllInRange ? "all in range" : `range ${ability.rangeTiles}`);
       const meta = locked ? `Unlocks at Lv ${unlock}` : cdTicks > 0 ? `Ready in ${(cdTicks * 0.1).toFixed(1)}s` : metaBits.join(" · ");
       const overlay = locked ? `Lv ${unlock}` : cdTicks > 0 ? `${(cdTicks * 0.1).toFixed(1)}s` : "";
-      slots.push(`<button type="button" class="loadout-slot ${canUse ? "ready" : ""} ${locked ? "locked" : ""}" data-hud-action="${i === 0 ? "ability" : "ability2"}" ${
-        canUse ? "" : "disabled"
-      } title="${esc(ability?.name || `Ability ${i + 1}`)} — ${esc(meta)}">
-        <span class="slot-key">${i + 1}</span>
-        <span class="slot-icon ${abilityIconClass(abilityId || "")}">${abilityIconSvg(abilityId || "")}</span>
-        <span class="slot-text">${esc(ability?.name || `Ability ${i + 1}`)}</span>
-        ${overlay ? `<span class="slot-overlay">${esc(overlay)}</span>` : ""}
-      </button>`);
+      ref.btn.classList.toggle("ready", canUse);
+      ref.btn.classList.toggle("locked", locked);
+      setDisabled(ref.btn, !canUse);
+      setTitle(ref.btn, `${ability?.name || `Ability ${i + 1}`} — ${meta}`);
+      setIcon(ref.icon, abilityIconClass(abilityId || ""), abilityIconSvg(abilityId || ""), `ability-${abilityId || i}`);
+      setText(ref.text, ability?.name || `Ability ${i + 1}`);
+      setText(ref.overlay, overlay);
+      ref.overlay.hidden = !overlay;
     }
+
     const potionSlots = [
-      { action: "health_potion", key: "3", label: "Health", count: hpCount, amount: nextHeal, unit: "HP", iconClass: "icon-health", item: registry.get("items", nextHealthId) },
-      { action: "mana_potion", key: "4", label: "Mana", count: mpCount, amount: nextRestore, unit: "MP", iconClass: "icon-mana", item: registry.get("items", nextManaId) },
+      { index: 2, label: "Health", count: hpCount, amount: nextHeal, unit: "HP", iconClass: "icon-health", item: registry.get("items", nextHealthId) },
+      { index: 3, label: "Mana", count: mpCount, amount: nextRestore, unit: "MP", iconClass: "icon-mana", item: registry.get("items", nextManaId) },
     ];
     for (const pot of potionSlots) {
+      const ref = loadoutSlotEls[pot.index];
       const usable = pot.count > 0 && !state.dead;
       const iconItem = pot.item || { type: "consumable", consumable: { [pot.unit === "HP" ? "healHp" : "restoreMp"]: pot.amount } };
-      slots.push(`<button type="button" class="loadout-slot ${usable ? "ready" : ""} ${pot.count <= 0 ? "empty-slot" : ""}" data-hud-action="${pot.action}" ${
-        usable ? "" : "disabled"
-      } title="${esc(pot.label)} Potion — x${pot.count} · +${pot.amount} ${pot.unit}">
-        <span class="slot-key">${pot.key}</span>
-        <span class="slot-icon ${pot.iconClass}">${itemIconSvg(iconItem)}</span>
-        <span class="slot-text">${pot.label}</span>
-        <span class="slot-count">x${pot.count}</span>
-      </button>`);
+      ref.btn.classList.toggle("ready", usable);
+      ref.btn.classList.toggle("empty-slot", pot.count <= 0);
+      setDisabled(ref.btn, !usable);
+      setTitle(ref.btn, `${pot.label} Potion — x${pot.count} · +${pot.amount} ${pot.unit}`);
+      setIcon(ref.icon, pot.iconClass, itemIconSvg(iconItem), `potion-${pot.iconClass}-${pot.item?.id || "default"}`);
+      setText(ref.text, pot.label);
+      setText(ref.count, `x${pot.count}`);
     }
-    const gear = [
-      { slot: "main_hand", tag: "MAIN" },
-      { slot: "off_hand", tag: "OFF" },
-      { slot: "armor", tag: "BODY" },
-      { slot: "relic", tag: "RELIC" },
-    ];
-    for (const g of gear) {
-      const itemId = p.equipment[g.slot];
+
+    const gear = ["main_hand", "off_hand", "armor", "relic"];
+    for (let i = 0; i < gear.length; i++) {
+      const ref = loadoutSlotEls[4 + i];
+      const slot = gear[i];
+      const itemId = p.equipment[slot];
       const item = itemId ? registry.get("items", itemId) : null;
       const stats = itemStatsText(item);
       const canUnequip = Boolean(item) && !state.dead;
-      slots.push(`<button type="button" class="loadout-slot gear-slot ${item ? "filled" : "empty-slot"}" data-unequip="${g.slot}" ${
-        canUnequip ? "" : "disabled"
-      } title="${esc(g.tag)}${item ? `: ${esc(item.name)}${stats ? ` — ${esc(stats)}` : ""} (click to unequip)` : " — empty"}">
-        <span class="slot-role">${g.tag}</span>
-        <span class="slot-auto">AUTO</span>
-        <span class="slot-icon ${itemIconClass(item)}">${item ? itemIconSvg(item) : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5z"/><path d="M8 7V5h8v2"/></svg>'}</span>
-        <span class="slot-text">${item ? esc(item.name) : "Empty"}</span>
-      </button>`);
+      ref.btn.classList.toggle("filled", Boolean(item));
+      ref.btn.classList.toggle("empty-slot", !item);
+      setDisabled(ref.btn, !canUnequip);
+      setTitle(
+        ref.btn,
+        item
+          ? `${slot.replace("_", " ").toUpperCase()}: ${item.name}${stats ? ` — ${stats}` : ""} (click to unequip)`
+          : `${slot.replace("_", " ").toUpperCase()} — empty`
+      );
+      setIcon(
+        ref.icon,
+        itemIconClass(item),
+        item ? itemIconSvg(item) : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5z"/><path d="M8 7V5h8v2"/></svg>',
+        item?.id || "empty"
+      );
+      setText(ref.text, item ? item.name : "Empty");
     }
-    el.loadout.innerHTML = `<div class="section-title">Loadout <span class="muted">8 AUTO</span></div>
-      <div class="loadout-grid">${slots.join("")}</div>
-      <div class="loadout-hint"><kbd>Space</kbd> Attack <i>·</i> <kbd>E</kbd> Interact <i>·</i> <kbd>Tab</kbd> Target</div>`;
+  }
+
+  function buildBackpack() {
+    el.backpack.innerHTML = `<div class="section-title">Backpack <span class="muted"></span></div>
+      <div class="backpack-grid" role="group" aria-label="Backpack"></div>
+      <div class="pack-detail"></div>`;
+    packCount = el.backpack.querySelector(".section-title .muted");
+    packGrid = el.backpack.querySelector(".backpack-grid");
+    packDetailEl = el.backpack.querySelector(".pack-detail");
+    packBuilt = true;
+    paintPackDetail(null);
   }
 
   function renderBackpack(state) {
+    if (!packBuilt) buildBackpack();
     const p = state.player;
     const cap = backpackSlots(registry);
     const cells = [];
@@ -392,9 +488,20 @@ export function createHud({ root, registry, onAction }) {
         <span class="slot-text">${esc(item.name)}</span>
       </button>`);
     }
-    el.backpack.innerHTML = `<div class="section-title">Backpack <span class="muted">${p.inventory.length}/${cap}</span></div>
-      <div class="backpack-grid" role="group" aria-label="Backpack">${cells.join("")}</div>
-      <div class="pack-detail">Click an item to use or equip · hover for details</div>`;
+    const gridHtml = cells.join("");
+    if (packSig !== gridHtml) {
+      packSig = gridHtml;
+      packGrid.innerHTML = gridHtml;
+      if (packActive) {
+        const stillHeld = p.inventory.some((entry) => entry.itemId === packActive.itemId);
+        if (!stillHeld) {
+          packActive = null;
+          paintPackDetail(null);
+        }
+      }
+    }
+    setText(packCount, `${p.inventory.length}/${cap}`);
+    if (packActive) paintPackDetail(packActive.itemId, packActive.hint);
   }
 
   function renderWorldPrompt(state) {

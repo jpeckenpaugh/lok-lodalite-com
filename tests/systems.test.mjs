@@ -991,3 +991,21 @@ test("area spawns are deterministic and unique spawns stay defeated", () => {
   assert.equal(ents.some((e) => e.defId === "alpha_wolf"), false);
   assert.equal(ents.length, 3, "only rock imps respawn");
 });
+
+test("blue fountain testing cache grants 1,000 gold once and has a testing note", () => {
+  const state = createGame(registry, { seed: 91, vocation: "magician" });
+  const d = createDriver(registry, state);
+  const before = state.player.gold;
+  const res = d.readObject("fountain_test_gold");
+  assert.equal(res.ok, true);
+  assert.ok(res.events.some((e) => e.type === "chest_opened" && e.gold === 1000));
+  assert.equal(state.player.gold, before + 1000);
+  const reopenBefore = state.player.gold;
+  const again = d.readObject("fountain_test_gold");
+  assert.equal(again.ok, true);
+  assert.equal(state.player.gold, reopenBefore, "testing cache cannot be claimed twice");
+  const note = d.readObject("fountain_test_note");
+  assert.equal(note.ok, true);
+  const read = note.events.find((e) => e.type === "sign_read");
+  assert.ok(read && read.lines.some((line) => /testing/i.test(line)));
+});

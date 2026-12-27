@@ -1117,5 +1117,13 @@
         "chance": 1.0
       }
     ]
+  },
+  {
+    "id": "fountain_test_gold",
+    "gold": {
+      "min": 1000,
+      "max": 1000
+    },
+    "entries": []
   }
 ]

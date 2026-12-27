@@ -198,6 +198,25 @@
           "TEMPLE OF THE DAWN \u2014 'Come in from the dark.'",
           "Sister Elowen offers healing to any traveler, without coin."
         ]
+      },
+      {
+        "id": "fountain_test_note",
+        "type": "sign",
+        "name": "Fountain Testing Note",
+        "x": 20,
+        "y": 13,
+        "lines": [
+          "TESTING NOTE \u2014 The blue fountain's coin pouch has been stocked with 1,000 gold for testing purchases.",
+          "Interact with the Blue Fountain Coins beside the fountain to collect them once. This is a testing aid, not part of the story."
+        ]
+      },
+      {
+        "id": "fountain_test_gold",
+        "type": "chest",
+        "name": "Blue Fountain Coins (Testing)",
+        "x": 21,
+        "y": 13,
+        "lootTable": "fountain_test_gold"
       }
     ],
     "transitions": [

@@ -1262,6 +1262,10 @@ button {
   word-break: break-word;
 }
 
+.loadout-slot .slot-overlay[hidden] {
+  display: none;
+}
+
 .loadout-slot .slot-overlay {
   position: absolute;
   inset: 0;
